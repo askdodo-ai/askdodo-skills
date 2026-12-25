@@ -4,7 +4,7 @@ Propose a focused change that improves a real Askdodo task. Read [AGENTS.md](AGE
 
 Copy [the authoring template](templates/skill.md.template) into `skills/askdodo-your-task/SKILL.md`, replace its fields, and add only resources the task actually needs. Put long contracts and examples in `references/`. Describe when the skill applies, required inputs, current official sources, authorization boundaries, result verification and recovery from uncertain submissions. Include Python and TypeScript examples only when supported by the real contract. Never put credentials, private material, invented responses or paid test results into examples.
 
-Run these from the repository root:
+The repository maintenance scripts require **Python 3.11+** (`repository.py` uses the standard-library `tomllib` parser). Run these from the repository root:
 
 ```sh
 python3 scripts/repository.py generate

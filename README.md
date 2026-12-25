@@ -6,10 +6,6 @@
 
 [Start with the public guide](docs/skills.md) · [Browse skills](#skills) · [Client plugins](docs/install.md) · [Optional OAuth MCP](docs/mcp.md) · [MIT license](LICENSE)
 
-Agent skills for choosing Askdodo models, checking costs and privacy, migrating existing integrations, and building text, image, video and audio workflows. Each skill is independently installable and contains its own API references and execution boundaries.
-
-These are instructions for your agent. They do not install an Askdodo SDK, provision an account, or make API requests by themselves.
-
 ## Install from GitHub
 
 With Node.js/npm and your agent client installed, run from your destination project:
@@ -25,16 +21,23 @@ Install all 34 skills for both clients:
 npx skills add fabledodo/askdodo-skills --skill '*' -a codex claude-code
 ```
 
-Choose one target (`-a codex`, `-a claude-code` or `-a cursor`) if you use a single client. To install the complete pack, replace `--skill askdodo-video-cost` with `--skill '*'`. Review destination and overwrite prompts. `npx` may download the Skills CLI package; use `DISABLE_TELEMETRY=1` before `npx` to opt out of its telemetry. Pin a reviewed source commit for reproducible installations. No Askdodo account, API key or MCP connection is needed to install skills or inspect public prices.
+Choose one target (`-a codex`, `-a claude-code` or `-a cursor`) if you use a single client. Review destination and overwrite prompts. `npx` may download the Skills CLI package; use `DISABLE_TELEMETRY=1` before `npx` to opt out of its telemetry. Pin a reviewed source commit for reproducible installations. No Askdodo account, API key or MCP connection is needed to install skills or inspect public prices.
 
-For the Claude Code plugin, enter inside Claude Code:
+**Codex plugin** — run in your shell:
+
+```sh
+codex plugin marketplace add fabledodo/askdodo-skills --ref main
+codex plugin add askdodo@askdodo-skills
+```
+
+**Claude Code plugin** — enter inside Claude Code:
 
 ```text
 /plugin marketplace add fabledodo/askdodo-skills
 /plugin install askdodo@askdodo-skills
 ```
 
-Plugin skills use the namespace `/askdodo:askdodo-video-cost`; direct skill installs use `/askdodo-video-cost`. Choose one distribution method to avoid duplicate skills. See [Codex and Cursor plugin installation](docs/install.md) and [the standalone guide](docs/skills.md).
+Claude plugin skills use `/askdodo:askdodo-video-cost`; direct Claude skill installs use `/askdodo-video-cost`. Choose one distribution method to avoid duplicate skills. See [client support, local installation and removal](docs/install.md).
 
 ## Try a task
 
@@ -287,4 +290,4 @@ Keep `ASKDODO_API_KEY` in server-side environment variables or your existing sec
 - [Migrate from OpenRouter](https://askdodo.com/askdodo-api/guides/migrate-from-openrouter/)
 - [Migrate from Venice](https://askdodo.com/askdodo-api/guides/migrate-from-venice/)
 
-This repository is licensed under [MIT](LICENSE). It is maintained by fabledodo and does not claim an official relationship with Askdodo, OpenAI, Anthropic or Cursor. The icon is an original package identifier. API access and upstream services retain their own terms.
+Maintained by fabledodo under [MIT](LICENSE). The icon is an original package identifier; third-party product names and trademarks belong to their respective owners. Client plugin manifests do not imply public marketplace approval. API access and upstream services retain their own terms.
