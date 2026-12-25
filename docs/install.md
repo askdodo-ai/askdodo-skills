@@ -54,6 +54,10 @@ For local plugin authoring, use your client's documented local-plugin folder or 
 
 If plugin loading is unavailable, use `npx skills add fabledodo/askdodo-skills --skill askdodo-video-cost -a cursor` or copy a complete skill directory into the client's supported skill discovery path. See [the current plugin format documentation](https://cursor.com/docs/plugins/building); this URL currently redirects to the vendor's Grok Build documentation while retaining `.cursor-plugin/plugin.json` compatibility.
 
+## Locate an installed skill
+
+If Codex guesses a personal skill path and cannot find `SKILL.md`, use the actual full installation path shown by the client or its installed-skill listing. A project skill normally lives under the destination project's `.agents/skills/<name>/`; a plugin can load its copy from a different cache path. Inspect that reported location and preserve the complete skill folder before considering reinstallation. A failed guessed path alone does not mean the skill is missing; avoid creating duplicate personal and project installations.
+
 ## Validation scope
 
 On 2026-12-25, isolated temporary client homes were used with Codex CLI 0.146.0 and Claude Code 2.1.340. Both clients registered the local marketplace and installed `askdodo@askdodo-skills` version 0.1.0 successfully. Codex listed it as installed/enabled; Claude Code reported all 34 skills and zero hooks or MCP servers. `claude plugin validate . --strict` passed. Temporary configuration/cache directories were removed afterward. Cursor plugin fields were checked against its format documentation; Cursor runtime loading was not exercised. Offline integrity verifies local links, names, index and versions; it does not prove a running model follows instructions. OAuth consent, authenticated account reads and paid generation are excluded from repository validation. [Optional MCP setup](mcp.md) is separate from plugin installation.
