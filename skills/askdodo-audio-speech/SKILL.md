@@ -9,7 +9,7 @@ Use this skill for speech synthesis, not voice design or music. Inspect the curr
 
 Choose chunk boundaries based on sentences and the actual `max_input_chars`; `qwen3-tts-1-7b` currently lists only 36 characters, while other routes differ. Recheck live limits instead of assuming a universal 4K limit. Do not add unsupported SSML or pronunciation dictionaries. A numeric speed control must lie within the exact row's bounds; null speed means no established control.
 
-Read-only arithmetic is available in `askdodo-audio` when installed: `python3 scripts/audio_cost.py --model chatterbox-hd --text-file narration.txt` from that skill directory. Standalone calculation: apply `billing_rule` to code points per request, multiply by `price_microusd / 1000`, ceil the final microUSD, divide by 1,000,000 for USD. Example checked 2026-12-25: 1,000 Chatterbox HD code points cost USD 0.0575. Kokoro English floors 1,999 characters to one 1,000-character block, minimum one block; do not round every route up to 1K.
+Read-only arithmetic is available in [askdodo-audio](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-audio) when installed: `python3 scripts/audio_cost.py --model chatterbox-hd --text-file narration.txt` from that skill directory. Standalone calculation: apply `billing_rule` to code points per request, multiply by `price_microusd / 1000`, ceil the final microUSD, divide by 1,000,000 for USD. Example checked 2026-12-25: 1,000 Chatterbox HD code points cost USD 0.0575. Kokoro English floors 1,999 characters to one 1,000-character block, minimum one block; do not round every route up to 1K.
 
 Python standard-library example after authorization (one paid synchronous call, no automatic retry):
 
@@ -48,4 +48,4 @@ Save returned job identifiers and settings privately immediately. Poll existing 
 
 ## Related skills
 
-`askdodo-create-audio` for delivery planning, `askdodo-audio` for the standalone cost script, `askdodo-audio-generation` for async retrieval, and `askdodo-voice-design` for custom-voice limits. These are optional navigation by installed skill name; the official links and REST instructions here remain usable when installed alone.
+[askdodo-create-audio](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-create-audio) for delivery planning, [askdodo-audio](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-audio) for the standalone cost script, [askdodo-audio-generation](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-audio-generation) for async retrieval, and [askdodo-voice-design](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-voice-design) for custom-voice limits. These are optional navigation by installed skill name; the official links and REST instructions here remain usable when installed alone.

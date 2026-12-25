@@ -9,7 +9,7 @@ Inspect the authorized source's duration, bytes, format and privacy needs. Use t
 
 Choose output deliberately. Whisper Large V3 currently lists SRT/VTT and segment timestamps, not word timestamps or diarization. Scribe v2 lists word/segment timestamps and diarization; Parakeet lists neither timestamps nor diarization. These are catalog capabilities, not quality rankings. Do not fabricate speakers or timecodes when unsupported. Preserve uncertainty and inaudible spans; speaker labels do not identify real people.
 
-Estimate from file-header duration including encoder padding, applying that row's seconds step and minimum, converting per-minute price by dividing by 60, then ceiling final microUSD. Snapshot 2026-12-25: 60 seconds Whisper costs USD 0.0069; Scribe bills 60-second steps, so 61 seconds bills 120. Each split upload has its own minimum/rounding. Optional read-only helper in `askdodo-audio`: `python3 scripts/audio_cost.py --model whisper-large-v3-p --seconds 60 --async`.
+Estimate from file-header duration including encoder padding, applying that row's seconds step and minimum, converting per-minute price by dividing by 60, then ceiling final microUSD. Snapshot 2026-12-25: 60 seconds Whisper costs USD 0.0069; Scribe bills 60-second steps, so 61 seconds bills 120. Each split upload has its own minimum/rounding. Optional read-only helper in [askdodo-audio](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-audio): `python3 scripts/audio_cost.py --model whisper-large-v3-p --seconds 60 --async`.
 
 Submit multipart only after upload/spend authorization (no JSON/base64 transcription body):
 
@@ -34,7 +34,7 @@ Save returned job identifiers and settings privately immediately. Poll existing 
 
 ## Related skills
 
-`askdodo-audio` for billing and general recovery, `askdodo-create-audio` for transcript delivery, `askdodo-explainer-video` for caption integration, and `askdodo-privacy` for recordings. These are optional navigation by installed skill name; the official links and REST instructions here remain usable when installed alone.
+[askdodo-audio](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-audio) for billing and general recovery, [askdodo-create-audio](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-create-audio) for transcript delivery, [askdodo-explainer-video](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-explainer-video) for caption integration, and [askdodo-privacy](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-privacy) for recordings. These are optional navigation by installed skill name; the official links and REST instructions here remain usable when installed alone.
 
 ## Timestamp and async format controls
 

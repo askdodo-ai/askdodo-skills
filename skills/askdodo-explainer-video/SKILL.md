@@ -11,10 +11,10 @@ Budget the complete deliverable: every generated shot, reference-image creation/
 
 After authorization, produce narration and measure it before locking shot timing. Generate a representative product shot first; inspect fidelity before expanding. Persist each queue/job ID with its storyboard row. Download completed approved outputs, preserving originals. Regenerate only rejected shots within the retry budget. Stop for factual mismatch, source restriction or unresolved job state instead of consuming the remaining budget.
 
-Assemble a consistent silent picture cut using the normalize/concat method in the standalone video section. This example adds only the approved narration and an existing, reviewed SRT; it intentionally adds no music. Ensure the picture cut covers the narration; `-shortest` is not a substitute for checking the planned duration.
+Assemble a consistent silent picture cut using the normalization/concat commands below. This example adds only the approved narration and an existing, reviewed SRT; it intentionally adds no music. Ensure the picture cut covers the complete narration and verify the planned runtime. `apad` extends a shorter narration with silence, and `-shortest` then ends at the picture duration; narration longer than the picture must be corrected before muxing.
 
 ```sh
-ffmpeg -i picture.mp4 -i narration.wav -map 0:v:0 -map 1:a:0 -c:v copy -c:a aac -b:a 192k -shortest narrated.mp4
+ffmpeg -i picture.mp4 -i narration.wav -map 0:v:0 -map 1:a:0 -c:v copy -c:a aac -b:a 192k -af apad -shortest narrated.mp4
 ffmpeg -i narrated.mp4 -i captions.srt -map 0:v:0 -map 0:a:0 -map 1:0 -c:v copy -c:a copy -c:s mov_text final.mp4
 ffprobe -v error -show_entries format=duration:stream=codec_name,width,height -of json final.mp4
 ```
@@ -66,4 +66,4 @@ Save returned job identifiers and settings privately immediately. Poll existing 
 
 ## Related skills
 
-`askdodo-create-video` for local normalization/concat, `askdodo-video-budget` for the ledger, `askdodo-audio-speech` for narration, `askdodo-audio-transcription` for timed captions, and `askdodo-product-photoshoot` for product fidelity. These are optional navigation by installed skill name; the official links and REST instructions here remain usable when installed alone.
+[askdodo-create-video](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-create-video) for local normalization/concat, [askdodo-video-budget](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-video-budget) for the ledger, [askdodo-audio-speech](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-audio-speech) for narration, [askdodo-audio-transcription](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-audio-transcription) for timed captions, and [askdodo-product-photoshoot](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-product-photoshoot) for product fidelity. These are optional navigation by installed skill name; the official links and REST instructions here remain usable when installed alone.

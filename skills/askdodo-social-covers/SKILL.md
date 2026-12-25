@@ -48,4 +48,4 @@ Save returned job identifiers and settings privately immediately. Poll existing 
 
 ## Related skills
 
-`askdodo-create-image` for end-to-end creation, `askdodo-image-editing` for frame edits, `askdodo-product-photoshoot` for product fidelity, and `askdodo-billing` for usage reconciliation. These are optional navigation by installed skill name; the official links and REST instructions here remain usable when installed alone.
+[askdodo-create-image](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-create-image) for end-to-end creation, [askdodo-image-editing](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-image-editing) for frame edits, [askdodo-product-photoshoot](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-product-photoshoot) for product fidelity, and [askdodo-billing](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-billing) for usage reconciliation. These are optional navigation by installed skill name; the official links and REST instructions here remain usable when installed alone.

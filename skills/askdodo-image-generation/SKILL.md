@@ -79,7 +79,7 @@ Stop polling at success, terminal failure, expiry, or the task's agreed waiting 
 
 If Askdodo MCP is connected, inspect the runtime tool list and schemas; use only a tool that actually supports the selected operation. Do not guess tool names or assume a free catalog call authorizes generation. The REST examples above remain the fallback.
 
-`askdodo-create-image` for creative delivery, `askdodo-image-editing` for source preservation, `askdodo-product-photoshoot` for product sets, and `askdodo-social-covers` for platform assets. Navigate by installed skill name; no sibling installation is required.
+[askdodo-create-image](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-create-image) for creative delivery, [askdodo-image-editing](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-image-editing) for source preservation, [askdodo-product-photoshoot](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-product-photoshoot) for product sets, and [askdodo-social-covers](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-social-covers) for platform assets. Navigate by installed skill name; no sibling installation is required.
 
 ## Read-only cost helper
 

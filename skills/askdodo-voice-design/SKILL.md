@@ -44,4 +44,4 @@ Save returned job identifiers and settings privately immediately. Poll existing 
 
 ## Related skills
 
-`askdodo-audio-speech` for listed built-in voices, `askdodo-audio` for per-voice estimation, `askdodo-privacy` for source handling, and `askdodo-billing` for separate charges. These are optional navigation by installed skill name; the official links and REST instructions here remain usable when installed alone.
+[askdodo-audio-speech](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-audio-speech) for listed built-in voices, [askdodo-audio](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-audio) for per-voice estimation, [askdodo-privacy](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-privacy) for source handling, and [askdodo-billing](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-billing) for separate charges. These are optional navigation by installed skill name; the official links and REST instructions here remain usable when installed alone.

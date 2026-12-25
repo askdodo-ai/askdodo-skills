@@ -45,4 +45,4 @@ Save returned job identifiers and settings privately immediately. Poll existing 
 
 ## Related skills
 
-`askdodo-video-generation` for API execution, `askdodo-video-cost` for exact text-only tiers, `askdodo-video-budget` for project totals, and `askdodo-explainer-video` for narration-led delivery. These are optional navigation by installed skill name; the official links and REST instructions here remain usable when installed alone.
+[askdodo-video-generation](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-video-generation) for API execution, [askdodo-video-cost](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-video-cost) for exact text-only tiers, [askdodo-video-budget](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-video-budget) for project totals, and [askdodo-explainer-video](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-explainer-video) for narration-led delivery. These are optional navigation by installed skill name; the official links and REST instructions here remain usable when installed alone.

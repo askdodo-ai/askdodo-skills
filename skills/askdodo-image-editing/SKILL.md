@@ -74,7 +74,7 @@ Inspect the actual result against the edit and preservation requirements. Delive
 
 If Askdodo MCP is connected, inspect the runtime tool list and schemas; use only a tool that actually supports the selected operation. Do not guess tool names or assume a free catalog call authorizes generation. The REST examples above remain the fallback.
 
-`askdodo-image-generation` for text-only work, `askdodo-create-image` for iterative delivery, `askdodo-product-photoshoot` for fidelity review, and `askdodo-privacy` for source handling. Navigate by installed skill name; no sibling installation is required.
+[askdodo-image-generation](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-image-generation) for text-only work, [askdodo-create-image](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-create-image) for iterative delivery, [askdodo-product-photoshoot](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-product-photoshoot) for fidelity review, and [askdodo-privacy](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-privacy) for source handling. Navigate by installed skill name; no sibling installation is required.
 
 ## Multi-image and mask requests
 
