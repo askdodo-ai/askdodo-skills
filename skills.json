@@ -1,0 +1,229 @@
+{
+  "name": "askdodo-skills",
+  "version": "0.1.0",
+  "repository": "https://github.com/fabledodo/askdodo-skills",
+  "skills": [
+    {
+      "name": "askdodo-api-keys",
+      "description": "Create, rotate, expire and limit Askdodo API keys through the public account UI; diagnose key spend limits without inventing a key-management API.",
+      "path": "skills/askdodo-api-keys/SKILL.md",
+      "resources": []
+    },
+    {
+      "name": "askdodo-audio",
+      "description": "Use the Askdodo audio API for text-to-speech, speech transcription, and supported asynchronous audio workflows, with model-specific voices, limits, billing estimates, and job recovery. Use when the user chooses Askdodo audio; discover the exact generation contract before sound or music submission.",
+      "path": "skills/askdodo-audio/SKILL.md",
+      "resources": [
+        "skills/askdodo-audio/scripts/audio_cost.py"
+      ]
+    },
+    {
+      "name": "askdodo-audio-generation",
+      "description": "Handle Askdodo asynchronous audio generation with verified model contracts, original-versus-requested duration billing, content downloads, and expiry recovery.",
+      "path": "skills/askdodo-audio-generation/SKILL.md",
+      "resources": []
+    },
+    {
+      "name": "askdodo-audio-speech",
+      "description": "Use Askdodo text-to-speech for narration with exact voice/format selection, Unicode billing, long-text planning, and binary output verification.",
+      "path": "skills/askdodo-audio-speech/SKILL.md",
+      "resources": []
+    },
+    {
+      "name": "askdodo-audio-transcription",
+      "description": "Transcribe authorized audio through Askdodo, including multipart upload, model-specific timestamps or diarization, async polling, and subtitle quality checks.",
+      "path": "skills/askdodo-audio-transcription/SKILL.md",
+      "resources": []
+    },
+    {
+      "name": "askdodo-auth",
+      "description": "Configure Askdodo API authentication, server environment variables, SDK base URLs and safe credential diagnostics. Use for first connection or 401/403 errors.",
+      "path": "skills/askdodo-auth/SKILL.md",
+      "resources": []
+    },
+    {
+      "name": "askdodo-billing",
+      "description": "Explain Askdodo Credits, token and media estimates, reservations, settlement, refunds and key spend limits using public billing rules and account Usage.",
+      "path": "skills/askdodo-billing/SKILL.md",
+      "resources": []
+    },
+    {
+      "name": "askdodo-chat",
+      "description": "Build or adapt Askdodo text chat requests, streaming responses, function tools, and supported message inputs using an existing HTTP or OpenAI-compatible client.",
+      "path": "skills/askdodo-chat/SKILL.md",
+      "resources": [
+        "skills/askdodo-chat/references/clients.md"
+      ]
+    },
+    {
+      "name": "askdodo-choose-model",
+      "description": "Choose current Askdodo text, image, video or audio API routes by operation, inputs, capabilities, privacy and budget. Use when selecting exact compatible model IDs before integration.",
+      "path": "skills/askdodo-choose-model/SKILL.md",
+      "resources": [
+        "skills/askdodo-choose-model/scripts/choose_model.py"
+      ]
+    },
+    {
+      "name": "askdodo-compare-prices",
+      "description": "Estimate and compare Askdodo text, image, video and audio API workload costs using exact model IDs and matching published units. Use for API budgets, route comparisons or provider cost comparisons.",
+      "path": "skills/askdodo-compare-prices/SKILL.md",
+      "resources": [
+        "skills/askdodo-compare-prices/scripts/compare_prices.py"
+      ]
+    },
+    {
+      "name": "askdodo-create-audio",
+      "description": "Deliver Askdodo narration or supported audio outputs from a brief, with script approval, model-specific billing, listening review, and exports.",
+      "path": "skills/askdodo-create-audio/SKILL.md",
+      "resources": []
+    },
+    {
+      "name": "askdodo-create-image",
+      "description": "Deliver finished images with Askdodo from a brief or supplied references, including bounded iteration, cost estimates, review, and export.",
+      "path": "skills/askdodo-create-image/SKILL.md",
+      "resources": []
+    },
+    {
+      "name": "askdodo-create-video",
+      "description": "Deliver Askdodo video clips or assembled sequences from a brief, with shot planning, exact quotes, recoverable jobs, and media quality review.",
+      "path": "skills/askdodo-create-video/SKILL.md",
+      "resources": []
+    },
+    {
+      "name": "askdodo-decisions",
+      "description": "Integrate Askdodo System One typed decisions for classification, probabilities and scores using state and named questions rather than Chat messages.",
+      "path": "skills/askdodo-decisions/SKILL.md",
+      "resources": []
+    },
+    {
+      "name": "askdodo-embeddings",
+      "description": "Build Askdodo text or multimodal embedding requests, batch document indexing and vector retrieval with exact dimensions, input limits and token pricing.",
+      "path": "skills/askdodo-embeddings/SKILL.md",
+      "resources": []
+    },
+    {
+      "name": "askdodo-explainer-video",
+      "description": "Produce an Askdodo product explainer with a factual script, shot-by-shot budget, narration, captions, recoverable generation, and local MP4 assembly.",
+      "path": "skills/askdodo-explainer-video/SKILL.md",
+      "resources": []
+    },
+    {
+      "name": "askdodo-image-editing",
+      "description": "Edit user-supplied images through the Askdodo API, including reference validation, model-specific input roles and limits, price estimation, and asynchronous edit retrieval. Use for Askdodo image-to-image work rather than text-only image creation.",
+      "path": "skills/askdodo-image-editing/SKILL.md",
+      "resources": []
+    },
+    {
+      "name": "askdodo-image-generation",
+      "description": "Generate new images from text through the Askdodo API, including current model discovery, per-image cost estimates, submission, and asynchronous result retrieval. Use when the user chooses Askdodo for image creation; use image editing for supplied source images.",
+      "path": "skills/askdodo-image-generation/SKILL.md",
+      "resources": [
+        "skills/askdodo-image-generation/scripts/image_cost.py"
+      ]
+    },
+    {
+      "name": "askdodo-mcp",
+      "description": "Connect an explicitly requested Askdodo remote MCP server through OAuth, discover its available tools, and plan authorized account or generation operations. Use for MCP setup or tool-backed Askdodo workflows; public model and price discovery can use HTTPS without connecting an account.",
+      "path": "skills/askdodo-mcp/SKILL.md",
+      "resources": []
+    },
+    {
+      "name": "askdodo-migrate-openrouter",
+      "description": "Migrate an existing OpenRouter API integration to Askdodo while mapping exact model IDs, removing provider-specific options, and preserving deliberate rollback.",
+      "path": "skills/askdodo-migrate-openrouter/SKILL.md",
+      "resources": []
+    },
+    {
+      "name": "askdodo-migrate-venice",
+      "description": "Migrate a Venice API integration to Askdodo, checking Venice-specific chat options, exact model operations, asynchronous media responses, and retention differences.",
+      "path": "skills/askdodo-migrate-venice/SKILL.md",
+      "resources": []
+    },
+    {
+      "name": "askdodo-models",
+      "description": "Discover Askdodo model IDs, detailed public capabilities and exact media configurations; inspect catalog revisions without spending Credits.",
+      "path": "skills/askdodo-models/SKILL.md",
+      "resources": []
+    },
+    {
+      "name": "askdodo-overview",
+      "description": "Explain how to connect to Askdodo APIs, discover endpoints, and plan a first integration when the user has not chosen a specific workflow.",
+      "path": "skills/askdodo-overview/SKILL.md",
+      "resources": []
+    },
+    {
+      "name": "askdodo-privacy",
+      "description": "Explain Askdodo Anonymous, Private, TEE and E2EE boundaries and inspect exact Developer API text route privacy fields. Use for route privacy screening without treating catalog claims as request verification.",
+      "path": "skills/askdodo-privacy/SKILL.md",
+      "resources": [
+        "skills/askdodo-privacy/scripts/inspect_privacy.py"
+      ]
+    },
+    {
+      "name": "askdodo-product-photoshoot",
+      "description": "Create an Askdodo product image set from authorized product photographs, preserving identity across backgrounds, details, and channel exports.",
+      "path": "skills/askdodo-product-photoshoot/SKILL.md",
+      "resources": []
+    },
+    {
+      "name": "askdodo-responses",
+      "description": "Integrate the catalog-supported Askdodo Responses translation route with explicit language options; distinguish limited translation from general Responses, tools or Codex backend support.",
+      "path": "skills/askdodo-responses/SKILL.md",
+      "resources": []
+    },
+    {
+      "name": "askdodo-social-covers",
+      "description": "Produce platform cover and thumbnail variants with Askdodo, including truthful visual hooks, readable copy, safe crops, and final exports.",
+      "path": "skills/askdodo-social-covers/SKILL.md",
+      "resources": []
+    },
+    {
+      "name": "askdodo-text-routing",
+      "description": "Filter and rank current Askdodo text routes by protocol, capabilities, privacy, context and workload cost; produce a structured capability matrix and explicit rejection reasons without inference.",
+      "path": "skills/askdodo-text-routing/SKILL.md",
+      "resources": [
+        "skills/askdodo-text-routing/scripts/route_text.py"
+      ]
+    },
+    {
+      "name": "askdodo-troubleshooting",
+      "description": "Diagnose failed or uncertain Askdodo API requests, streaming errors, asynchronous jobs, authentication, limits, and billing without blindly repeating paid submissions.",
+      "path": "skills/askdodo-troubleshooting/SKILL.md",
+      "resources": []
+    },
+    {
+      "name": "askdodo-video-budget",
+      "description": "Plan a complete Askdodo video project budget across shots, references, narration and explicit retries, with sourced USD totals and unknown-price blocking.",
+      "path": "skills/askdodo-video-budget/SKILL.md",
+      "resources": [
+        "skills/askdodo-video-budget/scripts/project_budget.py"
+      ]
+    },
+    {
+      "name": "askdodo-video-cost",
+      "description": "Estimate exact published Askdodo text-to-video duration tiers from the live public video catalog, or identify configurations requiring a quote. Use for model, resolution, audio, aspect ratio and clip-count budgets without generation.",
+      "path": "skills/askdodo-video-cost/SKILL.md",
+      "resources": [
+        "skills/askdodo-video-cost/scripts/video_cost.py"
+      ]
+    },
+    {
+      "name": "askdodo-video-generation",
+      "description": "Create or transform video through the Askdodo API using supported text, image, video, or reference operations. Use for Askdodo video model selection, exact duration pricing, free quotes, queue submission, and asynchronous retrieval.",
+      "path": "skills/askdodo-video-generation/SKILL.md",
+      "resources": []
+    },
+    {
+      "name": "askdodo-voice-design",
+      "description": "Assess Askdodo custom-voice and voice-design availability, published per-voice cost, consent requirements, and documented design requests and remaining lifecycle limits.",
+      "path": "skills/askdodo-voice-design/SKILL.md",
+      "resources": []
+    },
+    {
+      "name": "askdodo-web-search",
+      "description": "Integrate Askdodo gateway web search and page fetch through verified Anthropic Messages routes; distinguish server web tools from unsupported Chat search or translation-only Responses.",
+      "path": "skills/askdodo-web-search/SKILL.md",
+      "resources": []
+    }
+  ]
+}

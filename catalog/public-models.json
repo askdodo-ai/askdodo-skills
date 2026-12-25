@@ -1,0 +1,2423 @@
+{
+  "source": "https://gateway.askdodo.com/v1/api-models?type=all",
+  "retrieved_at": "2026-12-25T10:51:41.784475+00:00",
+  "records": [
+    {
+      "type": "audio",
+      "id": "chatterbox-hd",
+      "configurations": 1,
+      "contract_sha256": "3d2dfc8e340acee9d872cf44c5f49d80a640c94f271b61ba681c960df57dafa0",
+      "pricing_sha256": "413a21b5505f9d6104238a42a884363557fdb9a293b63e5e05d0d98572807515",
+      "capabilities_sha256": "586a29dac9d251180084b00a546c7c0f62db0c6cdcbcdfb59aa8e8843dceb72b",
+      "privacy_sha256": "b101827478c0455300f6ede18f53c15820b1156b3a59e5e31f80621ddb29a8ff"
+    },
+    {
+      "type": "audio",
+      "id": "eleven-v4-turbo",
+      "configurations": 1,
+      "contract_sha256": "0d892e2e28ad6426f13cdebbe28224f7296b34d1ab063f41471814cdf0be83eb",
+      "pricing_sha256": "6cc41259820632c8f1587f8fdaf5a88b0cbdc067e862e1b567253d44ab3fd3f9",
+      "capabilities_sha256": "007e572c4088b1b83fa12f65aae92db5be79195d08af3b6a2473ce17d1cb3d76",
+      "privacy_sha256": "b101827478c0455300f6ede18f53c15820b1156b3a59e5e31f80621ddb29a8ff"
+    },
+    {
+      "type": "audio",
+      "id": "elevenlabs-music-v2-5",
+      "configurations": 1,
+      "contract_sha256": "a75bd8fdf5365b19f59e640879552210dd28fd6ae6b469d61b1b4584dc4f192e",
+      "pricing_sha256": "e71ea53833e78e7283a3ab8e6ee907ae7f0812802f0a190ef143b0d70932de8b",
+      "capabilities_sha256": "efa24d04a7c8482a4eec09d1fab1da383bccb7932fa3ed72a8a3268f8dfcdce6",
+      "privacy_sha256": "b101827478c0455300f6ede18f53c15820b1156b3a59e5e31f80621ddb29a8ff"
+    },
+    {
+      "type": "audio",
+      "id": "elevenlabs-turbo-v2-5",
+      "configurations": 1,
+      "contract_sha256": "5877f4ad4fcef18b1c06773b0086f189e50aa4b7d718d6069d60ec7eaef97adf",
+      "pricing_sha256": "1a5b9228566ea245519e87ebf9f7b7ba632058afbba285095084b262852a086d",
+      "capabilities_sha256": "addeba160aefc5032ee07715795de37706558d6c18c56341da153a6c0c8fffc2",
+      "privacy_sha256": "b101827478c0455300f6ede18f53c15820b1156b3a59e5e31f80621ddb29a8ff"
+    },
+    {
+      "type": "audio",
+      "id": "gradium-tts",
+      "configurations": 1,
+      "contract_sha256": "83a98d5204dbb35f13006e4f6265027ef958a1fd446f5c3634e647a51d1b87c7",
+      "pricing_sha256": "43ce3e2891d38d2c2021add4fcb0ec9bd3040dc8ca3870ba9b1ef6124fac0024",
+      "capabilities_sha256": "1ae867daef614bb4f7c19ca6e4baf176a033aa9ce4a70e65389e324ebac63323",
+      "privacy_sha256": "b101827478c0455300f6ede18f53c15820b1156b3a59e5e31f80621ddb29a8ff"
+    },
+    {
+      "type": "audio",
+      "id": "inworld-tts-1-5-max",
+      "configurations": 1,
+      "contract_sha256": "be97b1480dd2b8672ee161fa1756ecb47ab0461545477c9ff37cd699f4608091",
+      "pricing_sha256": "d21cf60347a208a202dd45237198ffa515e028c9063221278d35cbeb4d3dfa6d",
+      "capabilities_sha256": "8b517c04f4f6692687f02efc6fd677880182cc09eaaed017c0edb228a070fb2c",
+      "privacy_sha256": "b101827478c0455300f6ede18f53c15820b1156b3a59e5e31f80621ddb29a8ff"
+    },
+    {
+      "type": "audio",
+      "id": "kokoro",
+      "configurations": 1,
+      "contract_sha256": "8087d258538f4befacb6e15888d4309869c68bb93b743846f77f716b147fc831",
+      "pricing_sha256": "8ea8c8e5bdfecfec5c2a7ffdf9110a256ab9e2a42382c29fc9165385f2ef32fa",
+      "capabilities_sha256": "252b359718155a40ef3d989ef9e181dded2d16e07d8f4e193806f44c52a8d12e",
+      "privacy_sha256": "b101827478c0455300f6ede18f53c15820b1156b3a59e5e31f80621ddb29a8ff"
+    },
+    {
+      "type": "audio",
+      "id": "kokoro-english",
+      "configurations": 1,
+      "contract_sha256": "5701fc5f41d7d427b68fd75305711e56442ded5cb989b4ec9f766f7ef929c993",
+      "pricing_sha256": "dfd18dfb906be8de89a246ecdef74d728df359eb71c447f13d5488c253e7173b",
+      "capabilities_sha256": "56b871e8a760a80cd6b4e9438e33550c02e7aadc690837b7380873e5a4a2f252",
+      "privacy_sha256": "b101827478c0455300f6ede18f53c15820b1156b3a59e5e31f80621ddb29a8ff"
+    },
+    {
+      "type": "audio",
+      "id": "minimax-music-2-6",
+      "configurations": 1,
+      "contract_sha256": "5609975ec1c72b35ecc63568e90a8329656c51e9b8924cd3de206c41f30761f7",
+      "pricing_sha256": "5a8ac59085acb089144d2fbc7d50778eb6ffb9216fa86af468f66a91487b2982",
+      "capabilities_sha256": "18653cd373024d0fe27414a50bcd4147ba1de824ad8d74596c99ff9015865b31",
+      "privacy_sha256": "b101827478c0455300f6ede18f53c15820b1156b3a59e5e31f80621ddb29a8ff"
+    },
+    {
+      "type": "audio",
+      "id": "minimax-speech-02-hd",
+      "configurations": 1,
+      "contract_sha256": "82fd5d55be0e54b64af514ed00064fadcfb0acdddc6e0847a506483758d8076d",
+      "pricing_sha256": "581b4fd58ea577e8a93f3e0b3a3dc74d3c2efee6abdfbd039cbea58df5d5daff",
+      "capabilities_sha256": "a24c377a26f4d7e1f84dcd9c75a3a11fa1195e1e9594669e25fa644a49fcec48",
+      "privacy_sha256": "b101827478c0455300f6ede18f53c15820b1156b3a59e5e31f80621ddb29a8ff"
+    },
+    {
+      "type": "audio",
+      "id": "minimax-speech-2-8-turbo",
+      "configurations": 1,
+      "contract_sha256": "e6bc7c368cb1c37db2018a9cc251b0e46553f6c287c6e5d144dfc2a4063acd53",
+      "pricing_sha256": "c10cbb74654269e73c5ce63f17607eafe602560d34b78ffac28b239c4c0eb7e1",
+      "capabilities_sha256": "13ef123de8f5d8b3761d9b19ac9cc9eb2344422b49e48fa1b905b3d8f1d621ad",
+      "privacy_sha256": "b101827478c0455300f6ede18f53c15820b1156b3a59e5e31f80621ddb29a8ff"
+    },
+    {
+      "type": "audio",
+      "id": "minimax-voice-design",
+      "configurations": 1,
+      "contract_sha256": "648ecd5ba7042d7bccddb084efba1d8cd9305ea05fdc8e61f9e186b32a71d642",
+      "pricing_sha256": "9397c103be7c7b13416ab19fca89d52618fe753f7431696a0e8ea10be4b82066",
+      "capabilities_sha256": "cba5e79da53021ae9c8cafdfa25bef30eca1d9d69132550ee11c57865ce382f6",
+      "privacy_sha256": "b101827478c0455300f6ede18f53c15820b1156b3a59e5e31f80621ddb29a8ff"
+    },
+    {
+      "type": "audio",
+      "id": "nvidia-parakeet-tdt-0-6b-v3-p",
+      "configurations": 1,
+      "contract_sha256": "bb13321acb3d5568cbda3bd9155feb0efb4bdb3810f3a35db86800a88d6f8715",
+      "pricing_sha256": "0da2cf733060d6eb56738b88c7f02835e3e58e6b31fa4c364c592c6712c72680",
+      "capabilities_sha256": "557cba550019810c16cfa9ce0d3737a1f9da75af9c34a28421f0b7846d1ef090",
+      "privacy_sha256": "a4dd3dc36834699fa4d8c4df81ea5886a57edc3ebce2aa2214356ba7596076f5"
+    },
+    {
+      "type": "audio",
+      "id": "qwen3-tts-1-7b",
+      "configurations": 1,
+      "contract_sha256": "13e77803751e5420fc674e59f36d0e9e8e0d6cfb5a6994cfb91988e22e648f2a",
+      "pricing_sha256": "5c636fa89024b31022c31614e49f6936b2604c2edcb33f07f0ce147e5994e292",
+      "capabilities_sha256": "65c06d485dde0aab8422881319da378b27e09eb802e27de3666ae3c84df3b2a0",
+      "privacy_sha256": "b101827478c0455300f6ede18f53c15820b1156b3a59e5e31f80621ddb29a8ff"
+    },
+    {
+      "type": "audio",
+      "id": "scribe-v2",
+      "configurations": 1,
+      "contract_sha256": "31ac8da2292c5b43baf774f123bf97ce7c08575c5f2a46b4735621de466d163d",
+      "pricing_sha256": "e2b329310c1c469808bbc331563f0f4b2d023796f2d85f829527f23cbb2e419a",
+      "capabilities_sha256": "d87baefc92fa164e4afed24cf8fc7b4d73e86bdb08aa93235bbd3a9f2228d5d1",
+      "privacy_sha256": "b101827478c0455300f6ede18f53c15820b1156b3a59e5e31f80621ddb29a8ff"
+    },
+    {
+      "type": "audio",
+      "id": "seed-audio-1-0",
+      "configurations": 1,
+      "contract_sha256": "08526b84710b0169c770c13cde7c5225fb4cb7416bc53367bdcb8d5970595bf9",
+      "pricing_sha256": "336311b5079ff18cc12f29438445fc95bd8768071dfa0f380d213d981579ade9",
+      "capabilities_sha256": "6701daf52af90d6d6b81a9ec45265ce73d83c47e42c1ae4d3841f66e2fd0c9df",
+      "privacy_sha256": "b101827478c0455300f6ede18f53c15820b1156b3a59e5e31f80621ddb29a8ff"
+    },
+    {
+      "type": "audio",
+      "id": "seed-audio-1-5",
+      "configurations": 1,
+      "contract_sha256": "e22e93fe26e90235b91cba0c644da0ad9df83435d82a754959c8d02d0d6bbfc7",
+      "pricing_sha256": "df68c62a85d898d1db69e47e58bd368091975568ab3579321df43f7b5d8d4126",
+      "capabilities_sha256": "fd6f02b6708881a5aed2e9861a77af9480788253f26f3d2741e84f59d3ec221d",
+      "privacy_sha256": "b101827478c0455300f6ede18f53c15820b1156b3a59e5e31f80621ddb29a8ff"
+    },
+    {
+      "type": "audio",
+      "id": "seed-tts-2-0",
+      "configurations": 1,
+      "contract_sha256": "813993e16859d6ec8fa1118e7cdf4ff971544daddba09b97469756659ff88989",
+      "pricing_sha256": "b6bedbc9fd221bfa65db568c6979c1011c550517dc05a91bfe0ad38f8b40697d",
+      "capabilities_sha256": "df026470102712b7e97de7a1642e48fd7d215d84192027219c99a471298a3589",
+      "privacy_sha256": "b101827478c0455300f6ede18f53c15820b1156b3a59e5e31f80621ddb29a8ff"
+    },
+    {
+      "type": "audio",
+      "id": "voxtral-small-24b-tee-p",
+      "configurations": 1,
+      "contract_sha256": "2cc84c87c963607a6ddfb67beecde434b6ea4101b1e766d9d50140e92921bc1d",
+      "pricing_sha256": "7ab5e673e74edacd65372a99e8dd0fbb465f8e80a53904933d72d68ccef6b7a7",
+      "capabilities_sha256": "3d504a6d2049c40c2ea694f3c2c24bc930f06c46ddd273e54db8bdf12b855686",
+      "privacy_sha256": "a4dd3dc36834699fa4d8c4df81ea5886a57edc3ebce2aa2214356ba7596076f5"
+    },
+    {
+      "type": "audio",
+      "id": "whisper-large-v3-p",
+      "configurations": 1,
+      "contract_sha256": "6e72c7369e5db3cbf7547d54eda38e7bc9d371a6a1f1b024126e776626693d87",
+      "pricing_sha256": "0da2cf733060d6eb56738b88c7f02835e3e58e6b31fa4c364c592c6712c72680",
+      "capabilities_sha256": "506af7c7dee712f9a7112055d486549918708bd065c244ad3969a577c0a31f2c",
+      "privacy_sha256": "a4dd3dc36834699fa4d8c4df81ea5886a57edc3ebce2aa2214356ba7596076f5"
+    },
+    {
+      "type": "audio",
+      "id": "xai-speech-to-text-v1-p",
+      "configurations": 1,
+      "contract_sha256": "25a9f1ec3b5e0e6dc82abdf9a3631a7c7cb20d812ecfbeaad79c72ebd9d75025",
+      "pricing_sha256": "a2e7509de8bec459348ee86580c7b176c5aaddfe31dddc296f1ac853a016e09b",
+      "capabilities_sha256": "feb41237498eb2786acff5fc77f7d0c32fd14dd6b515f2c90569bcffd84c0336",
+      "privacy_sha256": "a4dd3dc36834699fa4d8c4df81ea5886a57edc3ebce2aa2214356ba7596076f5"
+    },
+    {
+      "type": "audio",
+      "id": "xai-tts-v1",
+      "configurations": 1,
+      "contract_sha256": "b0fa829bc697eafe3536c3dee0730f7499e453aca6c635613c26c45e1dddbc03",
+      "pricing_sha256": "780cca211787b57ea9946b198204ac3231ab2ea226cdc639851d19b41b0cb3ee",
+      "capabilities_sha256": "07c3728e683b7da2f8d1d3eed474c1a8126475439a7a27b86152db10b0bc7a22",
+      "privacy_sha256": "b101827478c0455300f6ede18f53c15820b1156b3a59e5e31f80621ddb29a8ff"
+    },
+    {
+      "type": "decision",
+      "id": "kev-4b-tee-p",
+      "configurations": 1,
+      "contract_sha256": "44df2c71a476b7675956ebe56f490329d466d77d6e53e94d2c998d7059296b96",
+      "pricing_sha256": "ae816df823f898787a3e9ec2c67a1571c81aa806ba67c5db34f63ef1327f21f4",
+      "capabilities_sha256": "e5b81b06e8ac90a7fa8e9537096fd642829df63d766bdce5765e93560acee04c",
+      "privacy_sha256": "a4dd3dc36834699fa4d8c4df81ea5886a57edc3ebce2aa2214356ba7596076f5"
+    },
+    {
+      "type": "embedding",
+      "id": "all-minilm-l6-v2-tee-p",
+      "configurations": 1,
+      "contract_sha256": "2467490a485a8202e58553977b434e71db143a06250cd3119f423bfe615e97a5",
+      "pricing_sha256": "a83dafd2fee0ef1b39c388b46b99f04694b124f3a258c4849f9f8413ce6a6d5a",
+      "capabilities_sha256": "8e42a3449350e1d894b65623c69e6c7e60919c25db472023741caf394b688da1",
+      "privacy_sha256": "a4dd3dc36834699fa4d8c4df81ea5886a57edc3ebce2aa2214356ba7596076f5"
+    },
+    {
+      "type": "embedding",
+      "id": "bge-en-icl-p",
+      "configurations": 1,
+      "contract_sha256": "f4863d2a8db10bd73e44342c4d2fab3239f280ad88240639cfb883b66fb9361e",
+      "pricing_sha256": "d4ce4d9f552858199117b04909ed874dd848e3badc73804661ad08f9ca0b0016",
+      "capabilities_sha256": "f69787a5379dc7502534d6b34b8c759259dc50e2f442fdd68e8c5ceba684f68a",
+      "privacy_sha256": "a4dd3dc36834699fa4d8c4df81ea5886a57edc3ebce2aa2214356ba7596076f5"
+    },
+    {
+      "type": "embedding",
+      "id": "bge-m3-p",
+      "configurations": 1,
+      "contract_sha256": "54e8de30b22bb5a50ad4a4c9f46eecd77c820ecdf874d81f95a6040052463280",
+      "pricing_sha256": "dfc4cf92c22084620de303d2df47a0b2428c58b4713cdbe52027c72cc322926d",
+      "capabilities_sha256": "3021a9b63589ed043b916c7ea1806454e1a3169776d1798f49fb4e5e406a386a",
+      "privacy_sha256": "a4dd3dc36834699fa4d8c4df81ea5886a57edc3ebce2aa2214356ba7596076f5"
+    },
+    {
+      "type": "embedding",
+      "id": "multilingual-e5-large-instruct-p",
+      "configurations": 1,
+      "contract_sha256": "8fbd0527db11e9329befef8931313ec6dfb77fec613729404578c0ec4b82cb61",
+      "pricing_sha256": "d4ce4d9f552858199117b04909ed874dd848e3badc73804661ad08f9ca0b0016",
+      "capabilities_sha256": "443835ffe75b61de7c6bc0586138550c0cbb9945b647b91e8d25e8850addb5a5",
+      "privacy_sha256": "a4dd3dc36834699fa4d8c4df81ea5886a57edc3ebce2aa2214356ba7596076f5"
+    },
+    {
+      "type": "embedding",
+      "id": "nvidia-nemotron-embed-vl-1b-v2-p",
+      "configurations": 1,
+      "contract_sha256": "31a473f452d03db0c3ea54a312eba199c01a56a2a62e7b822ecc620518db324a",
+      "pricing_sha256": "d4ce4d9f552858199117b04909ed874dd848e3badc73804661ad08f9ca0b0016",
+      "capabilities_sha256": "5764af0f27b95f5e2ce4562ede7421c9549589e1942e06d12e801a5e371b5c56",
+      "privacy_sha256": "a4dd3dc36834699fa4d8c4df81ea5886a57edc3ebce2aa2214356ba7596076f5"
+    },
+    {
+      "type": "embedding",
+      "id": "qwen-3-embedding-0-6b-p",
+      "configurations": 1,
+      "contract_sha256": "114ff472463996e40f997dcf6854540af16c88a88e1144c55dfa5ddc992466a0",
+      "pricing_sha256": "d4ce4d9f552858199117b04909ed874dd848e3badc73804661ad08f9ca0b0016",
+      "capabilities_sha256": "89d5d941b7ac832477b94d7eec8e2ea3f352d83170cc6995ce81d435b1e62379",
+      "privacy_sha256": "a4dd3dc36834699fa4d8c4df81ea5886a57edc3ebce2aa2214356ba7596076f5"
+    },
+    {
+      "type": "embedding",
+      "id": "qwen-3-embedding-8b-p",
+      "configurations": 1,
+      "contract_sha256": "b8b79bf81030ee59bf613f48c1042eea6c016eaee5586ef372867b16f742891e",
+      "pricing_sha256": "d4ce4d9f552858199117b04909ed874dd848e3badc73804661ad08f9ca0b0016",
+      "capabilities_sha256": "965cba2d71b375a93087013938f6a651a53c6492bde35bf5e30873f0f35802a7",
+      "privacy_sha256": "a4dd3dc36834699fa4d8c4df81ea5886a57edc3ebce2aa2214356ba7596076f5"
+    },
+    {
+      "type": "embedding",
+      "id": "qwen-3-embedding-8b-tee-p",
+      "configurations": 1,
+      "contract_sha256": "95d98d4628d192ca53b97aafadf971f45e201e2476842a2d6a732e971d1fea8e",
+      "pricing_sha256": "f67610d4d6498d700c23a0ecbdb0687b377c984f120304ae2e8667162822fd3e",
+      "capabilities_sha256": "965cba2d71b375a93087013938f6a651a53c6492bde35bf5e30873f0f35802a7",
+      "privacy_sha256": "a4dd3dc36834699fa4d8c4df81ea5886a57edc3ebce2aa2214356ba7596076f5"
+    },
+    {
+      "type": "embedding",
+      "id": "skylark-embedding-vision-u",
+      "configurations": 1,
+      "contract_sha256": "34efdf1ca37c277a029ff32ab7f327e432a3e71a60e46c52e7c484cbc4a67c36",
+      "pricing_sha256": "cf647c77bf2c2ff87c98bdabd503411850a773bae60c6857d0d86a756b4f9a10",
+      "capabilities_sha256": "90815c190afe87d960e8087eca357c16f6a4f34ede06b5913608837fa63b8414",
+      "privacy_sha256": "c74e1183b9b09944a8052e5d67ba1dc84bfa09cc7f704668e6bc33961a79cbd1"
+    },
+    {
+      "type": "embedding",
+      "id": "text-embedding-3-small",
+      "configurations": 1,
+      "contract_sha256": "2fce5ecee5cfaf6a5640579cce9127f475f34ca6d106dd356535ea3cfca53409",
+      "pricing_sha256": "7e56291fcc20b1b8435687299554639770d9c9df4f35d5966b935cd22d5d27ee",
+      "capabilities_sha256": "672105c4143e9847dd869f45c63d7a374622860d31fa25830fe2cfcedb6f6163",
+      "privacy_sha256": "b101827478c0455300f6ede18f53c15820b1156b3a59e5e31f80621ddb29a8ff"
+    },
+    {
+      "type": "image",
+      "id": "chroma-u-p",
+      "configurations": 1,
+      "contract_sha256": "e489ec68052b534b2cd98a912fbe51c9a3b8f625fa619532c6eef0ce1af74122",
+      "pricing_sha256": "cd4a4b66cbdf1f549787c790b9d2c301c4558d787422c33eea8419e33795be04",
+      "capabilities_sha256": "0cb20077c60e983291cd5361d5a002912fc027db8de7c78af68124980d3c5e73",
+      "privacy_sha256": "ef51deb07bc580bd9b485f4897360aba86a1e48df3d432e4ee860467e3ff8328"
+    },
+    {
+      "type": "image",
+      "id": "face-swap-u",
+      "configurations": 1,
+      "contract_sha256": "b3510a5c05002ab219ef34afe518c02c4be2383a285102290a2a3b101630429b",
+      "pricing_sha256": "cd4a4b66cbdf1f549787c790b9d2c301c4558d787422c33eea8419e33795be04",
+      "capabilities_sha256": "23e6d3c0f0ed456c39703d169cf3bb296a09db94bdbfe211c8c8c2bfa95614b7",
+      "privacy_sha256": "57f2d35eeac2fccf67f8a7b64a989a04ba3d6249e975edf629a2e988ff736a79"
+    },
+    {
+      "type": "image",
+      "id": "flux-1-schnell",
+      "configurations": 1,
+      "contract_sha256": "0342042b5670e85dd7fc56d784e570f9b851f016f8e6d069ca97cf773403c84f",
+      "pricing_sha256": "f4619cb03c72b4084e57c2c1d6152a55bb7f89304d2862350e52bff47274eef8",
+      "capabilities_sha256": "80069611e4a760a9192c07270d6330c194d65807a5391feb897fa4220236c2d6",
+      "privacy_sha256": "5b9d1fd4b102352dffcdf756ea5b7c0b8c1220358a8a024c2ba7c4525a35e500"
+    },
+    {
+      "type": "image",
+      "id": "flux-2-flash-edit",
+      "configurations": 1,
+      "contract_sha256": "703fef688800b80468174e4b2a7a3be28368fdb0f5a2c3fd0b9985f46765195b",
+      "pricing_sha256": "757f27fe66d4f2e6f554fc890023dbdff21ce7acef473124cb99aa800e429278",
+      "capabilities_sha256": "a362050340a7cab4eca3496bdaea0b64a3cb595bdddfad97d27165a113c9ff48",
+      "privacy_sha256": "5b9d1fd4b102352dffcdf756ea5b7c0b8c1220358a8a024c2ba7c4525a35e500"
+    },
+    {
+      "type": "image",
+      "id": "flux-2-klein-4b-tee-p",
+      "configurations": 1,
+      "contract_sha256": "efc538a8551fbec238f23310aa11438aa336368758dd878351e26acd11ec3152",
+      "pricing_sha256": "cd4a4b66cbdf1f549787c790b9d2c301c4558d787422c33eea8419e33795be04",
+      "capabilities_sha256": "2a2c2b2ead6d569071cc9fd678af94bcb35bf1acd8c18bffdc75663744b9794c",
+      "privacy_sha256": "3b2e4513e72170522fd525202a98a5836cc33f5d8eb287c877dfee9301045f0e"
+    },
+    {
+      "type": "image",
+      "id": "flux-2-max",
+      "configurations": 2,
+      "contract_sha256": "80c7384a4be9ac473c7f981dd6794b71a9ee0852c8455f857afd67386897d6a0",
+      "pricing_sha256": "37291c5073b5f575b14d3cd9d918e93861c715fed57bcf43b12ea050bec65443",
+      "capabilities_sha256": "f23895a9229f38ab73afff9d69baf05e9c760dddc79a4913c09699eed9aa5bb1",
+      "privacy_sha256": "cfb7839819e860d2e1a99f7c7ffd4f42abd2acabc56fb64a4d94b4ec3b9a74a1"
+    },
+    {
+      "type": "image",
+      "id": "flux-3",
+      "configurations": 6,
+      "contract_sha256": "609a64db7b61803567b43e04045122524f2a3fc8894cbafe76208dff0f73ef2f",
+      "pricing_sha256": "dabcddad1d8c68a7a4ed753a5d2cead15fd3e16ceaae9e6811c0a3cc4d75fc06",
+      "capabilities_sha256": "f647b5b9529e43c86daf818e95eff5228ce08fb554e485853561ba61ea93e0bd",
+      "privacy_sha256": "c9f0084e89c9c7ad83bd22b76c947e078d4a3d2ac9f3e8b80e8e021f7b56998e"
+    },
+    {
+      "type": "image",
+      "id": "gpt-image-2",
+      "configurations": 8,
+      "contract_sha256": "daa16a52de81cbc293ef4ebfbf4d907c74cfaae7b77409a19f1076977d702aa7",
+      "pricing_sha256": "3f93b6e39a1bb360df4004cfc10d76bad21c2ca4c30db05491e8f07ca8e60f43",
+      "capabilities_sha256": "c5bbc911b3f466ee0dce0c1fcf63fb99b33ece0cba3de5a6beddd302effc5cba",
+      "privacy_sha256": "b7786a13fb4833f2b45d395c635b48ffbb7329e0988ee7bdee7e3434fcdafc13"
+    },
+    {
+      "type": "image",
+      "id": "gpt-image-2-5-flare",
+      "configurations": 10,
+      "contract_sha256": "73f9fd25911a4d7d5a219e42599574106e8f771bc76ed8f67b7003cf88c2e521",
+      "pricing_sha256": "c832d2fc6f26eb9b97f0e5420b190edd50d215a8264f6776cd28821ce25cf804",
+      "capabilities_sha256": "d09ecd40f5ee0b26010b84450dd60627fdbba51b909830bd7a3ec9c567d09320",
+      "privacy_sha256": "5c4e89521e64e3ae3f68647d685f7ee74368f5fbfb19a1a8792e68f8eba236d3"
+    },
+    {
+      "type": "image",
+      "id": "gpt-image-2-5-sunburst",
+      "configurations": 10,
+      "contract_sha256": "51ea655fe23d746dd49e6722602b31c5f673398b39c5d557389385ceb612d7da",
+      "pricing_sha256": "c832d2fc6f26eb9b97f0e5420b190edd50d215a8264f6776cd28821ce25cf804",
+      "capabilities_sha256": "d09ecd40f5ee0b26010b84450dd60627fdbba51b909830bd7a3ec9c567d09320",
+      "privacy_sha256": "5c4e89521e64e3ae3f68647d685f7ee74368f5fbfb19a1a8792e68f8eba236d3"
+    },
+    {
+      "type": "image",
+      "id": "gpt-image-2-6-flare",
+      "configurations": 10,
+      "contract_sha256": "ffb8b19704e0162bb79014f407de76e4f937cc35293f003c46fae7850158aedb",
+      "pricing_sha256": "850074f7d3142ac61a09e067d4ddfd516668ee862081816bdf4da42361f655b0",
+      "capabilities_sha256": "d09ecd40f5ee0b26010b84450dd60627fdbba51b909830bd7a3ec9c567d09320",
+      "privacy_sha256": "5c4e89521e64e3ae3f68647d685f7ee74368f5fbfb19a1a8792e68f8eba236d3"
+    },
+    {
+      "type": "image",
+      "id": "gpt-image-2-6-sunburst",
+      "configurations": 10,
+      "contract_sha256": "9b017eac5fd668ea99f91798d468d34a96262d439cd50f4ad32b673d952b99b5",
+      "pricing_sha256": "850074f7d3142ac61a09e067d4ddfd516668ee862081816bdf4da42361f655b0",
+      "capabilities_sha256": "d09ecd40f5ee0b26010b84450dd60627fdbba51b909830bd7a3ec9c567d09320",
+      "privacy_sha256": "5c4e89521e64e3ae3f68647d685f7ee74368f5fbfb19a1a8792e68f8eba236d3"
+    },
+    {
+      "type": "image",
+      "id": "grok-imagine-image",
+      "configurations": 3,
+      "contract_sha256": "aebe411b608a067d85dbae9013401ddb4deb25a352877ba09897c8de66a2d06b",
+      "pricing_sha256": "fde9d49ae346162021e07e1ed0f4f4d8e882180d10f44e590490cec5c815de8c",
+      "capabilities_sha256": "ca0f3ab6fb70ed4f6f98cab2aaacacac7878362190eb6853ad60b16a57dd4d63",
+      "privacy_sha256": "d902d6bf3c9f9631b3670bf378a486898bf823a094eb153ad5b8471eec0f0de8"
+    },
+    {
+      "type": "image",
+      "id": "head-swap-u",
+      "configurations": 1,
+      "contract_sha256": "16e9ec0b8a1d22abc8a7fc7742a94dac807c588c34669beb3273ca22c495ef3c",
+      "pricing_sha256": "cd4a4b66cbdf1f549787c790b9d2c301c4558d787422c33eea8419e33795be04",
+      "capabilities_sha256": "408445681f3f8c43725c94a73df54d180ac4643dd912f8c9a8000b3058a395f2",
+      "privacy_sha256": "57f2d35eeac2fccf67f8a7b64a989a04ba3d6249e975edf629a2e988ff736a79"
+    },
+    {
+      "type": "image",
+      "id": "ideogram-v4-6",
+      "configurations": 12,
+      "contract_sha256": "d7da3d6369c1671e0ade2afbe06658f141e0c1d9a51a5ab79fef8e3e8503aa30",
+      "pricing_sha256": "56004a229b5c14bf85b8d3117eb4861c60480f9398213733d26123cae94a2212",
+      "capabilities_sha256": "98c89527ac1043437673617c88a06af18d121f0ad1e936d1382ae6ea327d3e23",
+      "privacy_sha256": "cce116d870a9c5640f8f66aaf60343a7ea8fffeb9e25603c4eef6bc7b633f471"
+    },
+    {
+      "type": "image",
+      "id": "krea-2-turbo-u-p",
+      "configurations": 2,
+      "contract_sha256": "474ee46eda88b9849c3fc57f0ae1608222007409dbbf8a8816f772216ef7ebcf",
+      "pricing_sha256": "ed3e73452a5f38f6080b5b09cbe0658deefcd3e692aa24b1599c1dc6eddb5b0d",
+      "capabilities_sha256": "035795c92856c35aa5a26e8ba8e056ffa80c9a9a61cde311deb91fdfffded491",
+      "privacy_sha256": "ec48e907bd7db7ce73173643d02e98bd805dbcfea3c5f9920b9f8ffd1ac98ddd"
+    },
+    {
+      "type": "image",
+      "id": "lustify-sdxl-u-p",
+      "configurations": 1,
+      "contract_sha256": "0f23601a2e4dd6456555f05bb632b61f9a5253be1b3fd53fb0090cb41fdf3529",
+      "pricing_sha256": "cd4a4b66cbdf1f549787c790b9d2c301c4558d787422c33eea8419e33795be04",
+      "capabilities_sha256": "d29dca7911dec11ad48d1d844263756a553a658ef6c18bbfc2b5dac48e19e100",
+      "privacy_sha256": "ef51deb07bc580bd9b485f4897360aba86a1e48df3d432e4ee860467e3ff8328"
+    },
+    {
+      "type": "image",
+      "id": "lustify-v7-u-p",
+      "configurations": 1,
+      "contract_sha256": "726de1a9b4f8d1c89fd006baa016c57db1b9b4e8b6975d6717884defbc6d741b",
+      "pricing_sha256": "cd4a4b66cbdf1f549787c790b9d2c301c4558d787422c33eea8419e33795be04",
+      "capabilities_sha256": "d29dca7911dec11ad48d1d844263756a553a658ef6c18bbfc2b5dac48e19e100",
+      "privacy_sha256": "ef51deb07bc580bd9b485f4897360aba86a1e48df3d432e4ee860467e3ff8328"
+    },
+    {
+      "type": "image",
+      "id": "lustify-v8-u-p",
+      "configurations": 1,
+      "contract_sha256": "7b02d1f9fe840303f21ebc81d7025d70401e5f804f03eae61a01ea8f0b3cb1be",
+      "pricing_sha256": "cd4a4b66cbdf1f549787c790b9d2c301c4558d787422c33eea8419e33795be04",
+      "capabilities_sha256": "d29dca7911dec11ad48d1d844263756a553a658ef6c18bbfc2b5dac48e19e100",
+      "privacy_sha256": "ef51deb07bc580bd9b485f4897360aba86a1e48df3d432e4ee860467e3ff8328"
+    },
+    {
+      "type": "image",
+      "id": "nano-banana-2",
+      "configurations": 6,
+      "contract_sha256": "a1d95781d7de4272503cee45396c79ede208efc4582b0a2be8aa2a6623d5dc31",
+      "pricing_sha256": "046d38438ff951d52ab13903db86255b745e837191945ebdcfd8c59bb613f7ed",
+      "capabilities_sha256": "14009e4eb3f74314a0fd5bfff6f88c1d8359178b8fde1c07a079e7845101ec42",
+      "privacy_sha256": "c9f0084e89c9c7ad83bd22b76c947e078d4a3d2ac9f3e8b80e8e021f7b56998e"
+    },
+    {
+      "type": "image",
+      "id": "nano-banana-2-1",
+      "configurations": 6,
+      "contract_sha256": "ac8bad14b60f34c0de12e73cb15a3a6ccaf3ff1f177c2e9086ced8fbbd12a488",
+      "pricing_sha256": "da03e915c422afeb7a06963a24a247a856615d9160a3d49bc8b9acd737da18b1",
+      "capabilities_sha256": "e7a3be40cb4f2b1d7ff632680bfc7e282ad877311a5381412224d7f7e59babdb",
+      "privacy_sha256": "c9f0084e89c9c7ad83bd22b76c947e078d4a3d2ac9f3e8b80e8e021f7b56998e"
+    },
+    {
+      "type": "image",
+      "id": "nano-banana-3",
+      "configurations": 6,
+      "contract_sha256": "0aec93da4b8abd8087b4835dde155370a9c7e25bc1d4b478fbf39f09b90c34d8",
+      "pricing_sha256": "b8e11c064847730bf835b5687fbf1f29bac766a4cee22ab46a6e183b514e2b12",
+      "capabilities_sha256": "39fde6651497d3d221e181c9009bf239f641fc861cfbefa1c419674c9088f6b6",
+      "privacy_sha256": "c9f0084e89c9c7ad83bd22b76c947e078d4a3d2ac9f3e8b80e8e021f7b56998e"
+    },
+    {
+      "type": "image",
+      "id": "nano-banana-3-cutout",
+      "configurations": 2,
+      "contract_sha256": "92216c94885707096f1c08f11b9ca6cc4b53556e97ecd407a94dfdd384e1a68e",
+      "pricing_sha256": "c651fdc7350e1379297fede6f8a850e0472bc38c8c511e4b6dea61251557d950",
+      "capabilities_sha256": "d1f5982b4f94db557d2e2716b0138ba41e7a1bb0845ff037bca004c0bf1bf5fc",
+      "privacy_sha256": "cfb7839819e860d2e1a99f7c7ffd4f42abd2acabc56fb64a4d94b4ec3b9a74a1"
+    },
+    {
+      "type": "image",
+      "id": "nano-banana-3-depth",
+      "configurations": 2,
+      "contract_sha256": "4b97099fd01e3019f7d4580925a83d4344a4a00e9615ed36b50246bc2c03bffa",
+      "pricing_sha256": "7876717a8dd237bf6a9a7325e8b356b0bb439c243dab69841c7af677c3078f3f",
+      "capabilities_sha256": "e5ad2b507208f7d15132a8376ce008bb0c6a2166cc51f1e45d0c2f7406480aa7",
+      "privacy_sha256": "cfb7839819e860d2e1a99f7c7ffd4f42abd2acabc56fb64a4d94b4ec3b9a74a1"
+    },
+    {
+      "type": "image",
+      "id": "nano-banana-3-layers",
+      "configurations": 8,
+      "contract_sha256": "3d9adf64523b4630c283afec8d3da9aef722f59be6a3911619bdd110427802a4",
+      "pricing_sha256": "1497ae9438c1dc5f08b9fa428d3f0f4c7dfeeddfae9c724bbbeadec04a0ff257",
+      "capabilities_sha256": "c6057874ae52d8911675ce021496d9f9e3558576eda35c198ab96e3f2b85edcd",
+      "privacy_sha256": "b7786a13fb4833f2b45d395c635b48ffbb7329e0988ee7bdee7e3434fcdafc13"
+    },
+    {
+      "type": "image",
+      "id": "nano-banana-3-svg",
+      "configurations": 4,
+      "contract_sha256": "d28543c5c4b1b4a1fb4b491df09c5ffac1ef3e39fdca44ad6d1fd58d1f34b2b9",
+      "pricing_sha256": "86983647ef10aa23c88f732ad6690ad51586a4d58b20c00d329667c0f3a5bfa6",
+      "capabilities_sha256": "d76ef35fc9afdb5e9d3c80f44d54a31da916c9e379758bb8031773edb97953ea",
+      "privacy_sha256": "069d5cb5720f2646175da5c3531c03f32c14a24d78a7ef47b5f1346e0f50309a"
+    },
+    {
+      "type": "image",
+      "id": "nano-banana-3-upscale",
+      "configurations": 2,
+      "contract_sha256": "6a6863d16f66989dff863c339c9992a52d09880290ee15017256a308b340d6dd",
+      "pricing_sha256": "357febd9c9a4faa531c4d080f09975642d7151e83f92b2564e70e25e709890b6",
+      "capabilities_sha256": "466962f44acd77dd844d64dfc106e1f699b32ea6bf087e52cf6d0db04400c9cb",
+      "privacy_sha256": "cfb7839819e860d2e1a99f7c7ffd4f42abd2acabc56fb64a4d94b4ec3b9a74a1"
+    },
+    {
+      "type": "image",
+      "id": "nano-banana-3-video-to-image",
+      "configurations": 3,
+      "contract_sha256": "519c98c9347a178dc3677603b5a27fa53a654b5f74fe6cbea0b3020a42d286bb",
+      "pricing_sha256": "479b24244ddd79d628cdbc31431e80bc6b84cfd7b8ad10b440e952f951efac53",
+      "capabilities_sha256": "7b5f0570622a49d8da98eb101bf327938a1dd1ba04f96c02e60e5cb3b8b82ac5",
+      "privacy_sha256": "d902d6bf3c9f9631b3670bf378a486898bf823a094eb153ad5b8471eec0f0de8"
+    },
+    {
+      "type": "image",
+      "id": "nano-banana-lite",
+      "configurations": 2,
+      "contract_sha256": "1adee99f2c6a728cef1fcad414e2619def0184b79c2ea26251ae36ae6d6c0f89",
+      "pricing_sha256": "17b04e8dc03b8276fe7e424b0b39fbb092041d5bd0a656d29c327e743c7b1e5e",
+      "capabilities_sha256": "555b0968afe31cb8ded1bc930c6a49cd4ca8e6964beba0789097ce65ea97e237",
+      "privacy_sha256": "cfb7839819e860d2e1a99f7c7ffd4f42abd2acabc56fb64a4d94b4ec3b9a74a1"
+    },
+    {
+      "type": "image",
+      "id": "nano-banana-pro",
+      "configurations": 6,
+      "contract_sha256": "ccc7e3aae45fde6f78b48c77b80598cb13a04f0c15ce76e12aa3b71d45304b69",
+      "pricing_sha256": "99ec1b7366eac5bb6d2623f7409e91b78e0615dc5547fd4f5c42e120784724fd",
+      "capabilities_sha256": "a148eff32c98f6d28c8ae8ac6854352b120f7c283fc607c3fd319340cd2e7cdd",
+      "privacy_sha256": "c9f0084e89c9c7ad83bd22b76c947e078d4a3d2ac9f3e8b80e8e021f7b56998e"
+    },
+    {
+      "type": "image",
+      "id": "qwen-image-2-0-pro-u",
+      "configurations": 4,
+      "contract_sha256": "47d69f960c5238e131a91aec613242dcba48f653e008a208a442517d57ab3922",
+      "pricing_sha256": "607374209dd5dc1580b102d3605d6a9c12320c6e4c837d4e4d7aa2bf8d8b399d",
+      "capabilities_sha256": "790ecce01b0b84c44627d3a0fc82f91ac103bb74dc4bc0f51a1465ccf12a4085",
+      "privacy_sha256": "9d981f98aef0d65f1443fe26b28cbb15056820291d7547ec4dd9fa059d9b6d15"
+    },
+    {
+      "type": "image",
+      "id": "qwen-image-2-0-u",
+      "configurations": 4,
+      "contract_sha256": "17a94805243955e54e178d1f7220363944355e91cbee6397d5b13eaae29e8ea7",
+      "pricing_sha256": "a916c7c757d96556ef0acaee42cf4c0128ff691c51f33f048a0dce41400627e7",
+      "capabilities_sha256": "790ecce01b0b84c44627d3a0fc82f91ac103bb74dc4bc0f51a1465ccf12a4085",
+      "privacy_sha256": "9d981f98aef0d65f1443fe26b28cbb15056820291d7547ec4dd9fa059d9b6d15"
+    },
+    {
+      "type": "image",
+      "id": "qwen-image-2-1-pro",
+      "configurations": 4,
+      "contract_sha256": "381192c99ea6d0d60f6aaa27915ce325a9bc9077b933e57ac982573b488c040f",
+      "pricing_sha256": "a916c7c757d96556ef0acaee42cf4c0128ff691c51f33f048a0dce41400627e7",
+      "capabilities_sha256": "8e50de04f7937c01473c87bf7bfed7b8251ad529eb9143c65513bef62766cc41",
+      "privacy_sha256": "069d5cb5720f2646175da5c3531c03f32c14a24d78a7ef47b5f1346e0f50309a"
+    },
+    {
+      "type": "image",
+      "id": "qwen-image-2-1-pro-u",
+      "configurations": 4,
+      "contract_sha256": "b580714d945f0125d75c15770fa65a02bd3158daacfb04533bc54887728e19ee",
+      "pricing_sha256": "a916c7c757d96556ef0acaee42cf4c0128ff691c51f33f048a0dce41400627e7",
+      "capabilities_sha256": "790ecce01b0b84c44627d3a0fc82f91ac103bb74dc4bc0f51a1465ccf12a4085",
+      "privacy_sha256": "9d981f98aef0d65f1443fe26b28cbb15056820291d7547ec4dd9fa059d9b6d15"
+    },
+    {
+      "type": "image",
+      "id": "qwen-image-2-1-turbo",
+      "configurations": 4,
+      "contract_sha256": "debb45371af45526edd4d7940550f5abac9d384e6e24a51e3ffc4dfc687e6987",
+      "pricing_sha256": "516dc5bdffda68b87e5caf7a47573b3a72c6ea51352a8661bdddd381fe644d24",
+      "capabilities_sha256": "8e50de04f7937c01473c87bf7bfed7b8251ad529eb9143c65513bef62766cc41",
+      "privacy_sha256": "069d5cb5720f2646175da5c3531c03f32c14a24d78a7ef47b5f1346e0f50309a"
+    },
+    {
+      "type": "image",
+      "id": "qwen-image-2-1-turbo-u",
+      "configurations": 4,
+      "contract_sha256": "ee81e59868b18aadb7e250909ed79d458ef62a3216e36435c85ef4dc49abdeec",
+      "pricing_sha256": "516dc5bdffda68b87e5caf7a47573b3a72c6ea51352a8661bdddd381fe644d24",
+      "capabilities_sha256": "790ecce01b0b84c44627d3a0fc82f91ac103bb74dc4bc0f51a1465ccf12a4085",
+      "privacy_sha256": "9d981f98aef0d65f1443fe26b28cbb15056820291d7547ec4dd9fa059d9b6d15"
+    },
+    {
+      "type": "image",
+      "id": "qwen-image-3-0",
+      "configurations": 4,
+      "contract_sha256": "360ed8ad082a9d39a6c0b54779d4ff058817ea4431804657db2b3417ddb33dc9",
+      "pricing_sha256": "cf73e893d8acddb7e6e106664da997308e7b1d9d9ab4d2a250a097bc0d0ee501",
+      "capabilities_sha256": "8e50de04f7937c01473c87bf7bfed7b8251ad529eb9143c65513bef62766cc41",
+      "privacy_sha256": "069d5cb5720f2646175da5c3531c03f32c14a24d78a7ef47b5f1346e0f50309a"
+    },
+    {
+      "type": "image",
+      "id": "qwen-image-3-0-pro",
+      "configurations": 4,
+      "contract_sha256": "c001d067e2c8bdbafe3ded37e0faab961fa6882e3eb1375bc581dba89531afe0",
+      "pricing_sha256": "66a2cf451e4644816e3d659c02dec273de1b3766a922c724e30960a01c9fa404",
+      "capabilities_sha256": "8e50de04f7937c01473c87bf7bfed7b8251ad529eb9143c65513bef62766cc41",
+      "privacy_sha256": "069d5cb5720f2646175da5c3531c03f32c14a24d78a7ef47b5f1346e0f50309a"
+    },
+    {
+      "type": "image",
+      "id": "qwen-image-3-0-pro-u",
+      "configurations": 4,
+      "contract_sha256": "d8b001de3472a9e88086edb91db7834f2207e44cee933dfae42da1b2170215a8",
+      "pricing_sha256": "66a2cf451e4644816e3d659c02dec273de1b3766a922c724e30960a01c9fa404",
+      "capabilities_sha256": "790ecce01b0b84c44627d3a0fc82f91ac103bb74dc4bc0f51a1465ccf12a4085",
+      "privacy_sha256": "9d981f98aef0d65f1443fe26b28cbb15056820291d7547ec4dd9fa059d9b6d15"
+    },
+    {
+      "type": "image",
+      "id": "qwen-image-3-0-u",
+      "configurations": 4,
+      "contract_sha256": "4ea86d7438afbd5a18522309ddd41523a60c4c2a0526e5c43440679b149cc6f0",
+      "pricing_sha256": "cf73e893d8acddb7e6e106664da997308e7b1d9d9ab4d2a250a097bc0d0ee501",
+      "capabilities_sha256": "790ecce01b0b84c44627d3a0fc82f91ac103bb74dc4bc0f51a1465ccf12a4085",
+      "privacy_sha256": "9d981f98aef0d65f1443fe26b28cbb15056820291d7547ec4dd9fa059d9b6d15"
+    },
+    {
+      "type": "image",
+      "id": "qwen-image-edit-2-1-pro-u",
+      "configurations": 1,
+      "contract_sha256": "2ce9beaeb85e8cdf94803c9731bd01517e1a251c409530b6f0314b6b05153f84",
+      "pricing_sha256": "73d3ee5679f6c26aec307b3e10df546ccb713dbe51aa3fa43a9c94c3ca4a3f28",
+      "capabilities_sha256": "eab1a9f37ccdf5b101adfe79bc4e3233b081894b78a862e641b56a55d42fdfc7",
+      "privacy_sha256": "57f2d35eeac2fccf67f8a7b64a989a04ba3d6249e975edf629a2e988ff736a79"
+    },
+    {
+      "type": "image",
+      "id": "qwen-image-edit-pro-u",
+      "configurations": 1,
+      "contract_sha256": "8f6d3198a184a452f851b9ecf1ae329600e601f160e21f81600b64f04ec14d4f",
+      "pricing_sha256": "33c6aaaabaebf4010c2ed74069ebf9febb39f3620b931ec97409064a6d08dd9d",
+      "capabilities_sha256": "eab1a9f37ccdf5b101adfe79bc4e3233b081894b78a862e641b56a55d42fdfc7",
+      "privacy_sha256": "57f2d35eeac2fccf67f8a7b64a989a04ba3d6249e975edf629a2e988ff736a79"
+    },
+    {
+      "type": "image",
+      "id": "qwen-mt-image-2-0",
+      "configurations": 1,
+      "contract_sha256": "ae19258abf71464fd7556b1afd680c865dc86966a47068973b634be21cb3c6cc",
+      "pricing_sha256": "f4619cb03c72b4084e57c2c1d6152a55bb7f89304d2862350e52bff47274eef8",
+      "capabilities_sha256": "a2c154d6483f9c2a44a8aed3c1f37141e25615c9a89e4459676a07ed2a1b0a58",
+      "privacy_sha256": "5b9d1fd4b102352dffcdf756ea5b7c0b8c1220358a8a024c2ba7c4525a35e500"
+    },
+    {
+      "type": "image",
+      "id": "seedream-4-0-u",
+      "configurations": 2,
+      "contract_sha256": "07ad5f05eecc4cb7c821d46e75c6ec0903eb2ace24bc128f20ab65ace6630b67",
+      "pricing_sha256": "6d286de4527ea9535074e855a18822d93b5e9ebddc1f7b16615f3dae8cfbb142",
+      "capabilities_sha256": "3741ead41bdd1f8eafd176b598f6cba20c4f795b780a977444b3ce810e79559f",
+      "privacy_sha256": "0642fb4ca43b4b8d2596fe27383437a563e649004910d3a7b06b445023c74114"
+    },
+    {
+      "type": "image",
+      "id": "seedream-4-5-u",
+      "configurations": 2,
+      "contract_sha256": "13d82a3e756c578627872efcd698364ff84c06f79dffeaeffdc0bca3944a1c9f",
+      "pricing_sha256": "7501eb04031b242e5715ef7fe7323725642760cd476567a09d1e69de918b27ed",
+      "capabilities_sha256": "e68fa3dcad07c44e5bc64b7863cbfdb1e55f19b528c452af0af2e3ab8497e3bf",
+      "privacy_sha256": "0642fb4ca43b4b8d2596fe27383437a563e649004910d3a7b06b445023c74114"
+    },
+    {
+      "type": "image",
+      "id": "seedream-5-0-flash-u",
+      "configurations": 2,
+      "contract_sha256": "32b964287bdbff9976e4b634550366e5de428d49e556a435552f865564b73fb6",
+      "pricing_sha256": "d5c9828fefc71d368bb040b1c7432a8a88e784b3bf150eacbea26e04eb5c156c",
+      "capabilities_sha256": "e340fc95941c107117f8b342d8ba79165f29a09e4a8ca18c84e5f7c4f8349dab",
+      "privacy_sha256": "0642fb4ca43b4b8d2596fe27383437a563e649004910d3a7b06b445023c74114"
+    },
+    {
+      "type": "image",
+      "id": "seedream-5-0-lite-u",
+      "configurations": 2,
+      "contract_sha256": "b497b7f980074820ee0592f25a3f6737bca45512107a99d307dc064e1f2843fc",
+      "pricing_sha256": "d5c9828fefc71d368bb040b1c7432a8a88e784b3bf150eacbea26e04eb5c156c",
+      "capabilities_sha256": "f9a7e7ba9ce1aa70501be5b06e040c240fe0ce60e935fa28e1b0e1726869e426",
+      "privacy_sha256": "0642fb4ca43b4b8d2596fe27383437a563e649004910d3a7b06b445023c74114"
+    },
+    {
+      "type": "image",
+      "id": "seedream-5-0-pro-u",
+      "configurations": 4,
+      "contract_sha256": "242650947e4ce984bf9dfbd8292b0b9c370a927e43b97d2cc3ddaf21fc2904d4",
+      "pricing_sha256": "4522128c8ba9a8b1ff9308ae4b83687e9f02cc34cb0a962504092cf3b9243322",
+      "capabilities_sha256": "de4e35290cdae9bf099a59ebdcf53aef180e605d81c7adecc246cc706dc1a272",
+      "privacy_sha256": "7941dda957408d8efba659bfcf1d1673b78a914cb44cd6380953b07507beeae0"
+    },
+    {
+      "type": "image",
+      "id": "wai-illustrious-u-p",
+      "configurations": 1,
+      "contract_sha256": "776032e6e1e5b81bf04ece04d0d8558f1302acdcf73d6d3ed952faa0692f17d3",
+      "pricing_sha256": "cd4a4b66cbdf1f549787c790b9d2c301c4558d787422c33eea8419e33795be04",
+      "capabilities_sha256": "d29dca7911dec11ad48d1d844263756a553a658ef6c18bbfc2b5dac48e19e100",
+      "privacy_sha256": "ef51deb07bc580bd9b485f4897360aba86a1e48df3d432e4ee860467e3ff8328"
+    },
+    {
+      "type": "image",
+      "id": "wan-2-6-image",
+      "configurations": 3,
+      "contract_sha256": "f9d7486d084a023d0c956f0ca6b404545eb7e36221d466d0a772fbde71d87e1f",
+      "pricing_sha256": "36ba218d05f7e63bae32a493941f5d9628860dd2ae1b63e7af9a089ddff53de3",
+      "capabilities_sha256": "8f05050d71ce2cd02a6565f6a220ee7b91b1f710f96a3d6069863cb9aa4e1b4b",
+      "privacy_sha256": "d902d6bf3c9f9631b3670bf378a486898bf823a094eb153ad5b8471eec0f0de8"
+    },
+    {
+      "type": "image",
+      "id": "wan-2-7-image",
+      "configurations": 4,
+      "contract_sha256": "22975f6764154a2745f31807501a7b006c2123f9d6d83dd18d31adba54479c1c",
+      "pricing_sha256": "516dc5bdffda68b87e5caf7a47573b3a72c6ea51352a8661bdddd381fe644d24",
+      "capabilities_sha256": "55efe2d80b86341730bd80fe9d78927c58a1cb8d429506b4bb6aa2e209f6a116",
+      "privacy_sha256": "069d5cb5720f2646175da5c3531c03f32c14a24d78a7ef47b5f1346e0f50309a"
+    },
+    {
+      "type": "image",
+      "id": "wan-2-7-image-pro",
+      "configurations": 4,
+      "contract_sha256": "0c511965d203f93f0a6cb05bc960f1344d78231354c4dd6ddfd356e9097c968c",
+      "pricing_sha256": "a916c7c757d96556ef0acaee42cf4c0128ff691c51f33f048a0dce41400627e7",
+      "capabilities_sha256": "55efe2d80b86341730bd80fe9d78927c58a1cb8d429506b4bb6aa2e209f6a116",
+      "privacy_sha256": "069d5cb5720f2646175da5c3531c03f32c14a24d78a7ef47b5f1346e0f50309a"
+    },
+    {
+      "type": "image",
+      "id": "z-image-1-0-pro-u",
+      "configurations": 1,
+      "contract_sha256": "a572c3764f9f442deac5d9ce3c26fe819923e299cbf5d5a1eb28bc095f7570e7",
+      "pricing_sha256": "cd4a4b66cbdf1f549787c790b9d2c301c4558d787422c33eea8419e33795be04",
+      "capabilities_sha256": "e5ff37cbd8fed1b9003ab300ad82a72012716a39daa01ecf27c1d6253a9646cb",
+      "privacy_sha256": "57f2d35eeac2fccf67f8a7b64a989a04ba3d6249e975edf629a2e988ff736a79"
+    },
+    {
+      "type": "image",
+      "id": "z-image-2-0-pro-u",
+      "configurations": 2,
+      "contract_sha256": "5a8f7560ec3085d3015e78249191accadac7f460cef03fbc0b9619aaf1e454eb",
+      "pricing_sha256": "d5c9828fefc71d368bb040b1c7432a8a88e784b3bf150eacbea26e04eb5c156c",
+      "capabilities_sha256": "c1332872ecd0da171770f60037edc75bfd3729f5b0600a32db8a2e72a24ab534",
+      "privacy_sha256": "30b9ba3a4327bdec0904cbdb40029c25ee9da7a3ce2226b277a69d45f31f43e9"
+    },
+    {
+      "type": "text",
+      "id": "abliterated-large-v2-u",
+      "configurations": 1,
+      "contract_sha256": "1e75a2180cef9890e355365f11af0fa79d6db6ede77947249c873b09776f8331",
+      "pricing_sha256": "f1569d39f2793bcd5b1e5c737502eb4410d824813a8e67ff851cf3780cae5c96",
+      "capabilities_sha256": "c7964d30bf1bd44d1b1daf8db65c61080a0a61e0d33908cc465a3fc0cef3c8f1",
+      "privacy_sha256": "00a070cf271d69a76697de7cf367818a4eacc6307e70df1d97666b9e981101b1"
+    },
+    {
+      "type": "text",
+      "id": "claude-fable-5-1",
+      "configurations": 1,
+      "contract_sha256": "e5979448bf94d498c103d02a83fec16057eb3ddd380ec122737ec1d3fa63f3ec",
+      "pricing_sha256": "7795a7664d93ad41024289a2492b925f10307d6e8b31bc07e01eb2cea1978a64",
+      "capabilities_sha256": "44862cf7f255c7ba9fe0816e8452eaded246dcb7c98199d53116e1acd5775096",
+      "privacy_sha256": "d9246c58ca745a84d2ede5ebe96b457180752578588157623bb762e07e5e5202"
+    },
+    {
+      "type": "text",
+      "id": "claude-fable-5-2",
+      "configurations": 1,
+      "contract_sha256": "6750e5045fd9193e4fdf09d01113c4d28abe7e18cc7f8e382a44fea294d95360",
+      "pricing_sha256": "722fefd9a8286e0978b0ef494d6d3c0e9beebf80421b92dc9f16a984fa8ec0c0",
+      "capabilities_sha256": "44862cf7f255c7ba9fe0816e8452eaded246dcb7c98199d53116e1acd5775096",
+      "privacy_sha256": "d9246c58ca745a84d2ede5ebe96b457180752578588157623bb762e07e5e5202"
+    },
+    {
+      "type": "text",
+      "id": "claude-haiku-4-5",
+      "configurations": 1,
+      "contract_sha256": "e94e0932c514c078f9882fc11fafdfa2c1b8099da6de3ce384c202ba2c90a3b5",
+      "pricing_sha256": "034fae5388aaea99fda3f1d78d7336b559763fbc490d9400be3b2ac9d0ff4cf8",
+      "capabilities_sha256": "e3ee03218b5b00925969260f48c2083b1093ea87b8b14c7e1eea26b02fcfd490",
+      "privacy_sha256": "d9246c58ca745a84d2ede5ebe96b457180752578588157623bb762e07e5e5202"
+    },
+    {
+      "type": "text",
+      "id": "claude-haiku-5-5",
+      "configurations": 1,
+      "contract_sha256": "d9c05bd9e3fd1c06bbc02de641d43d62fc3a59cc02632cb188d6a236f3da9977",
+      "pricing_sha256": "a467a1c839045c2f74f8073db66c367080996545943ea66e6498a8adbcd0efde",
+      "capabilities_sha256": "eebff039587a0b10d1d4d276386247c8faca5997044d678d6cebbbf1d4e07b09",
+      "privacy_sha256": "d9246c58ca745a84d2ede5ebe96b457180752578588157623bb762e07e5e5202"
+    },
+    {
+      "type": "text",
+      "id": "claude-opus-4-7",
+      "configurations": 1,
+      "contract_sha256": "3d3a95f55aa0f3a6824fdad4008f7f6962747014f7d4f8406e56765007ccf71f",
+      "pricing_sha256": "3cb6d7278bb2d706c7c35e8ade3b084d871b88c520020ca20f56a6e05b33f95c",
+      "capabilities_sha256": "44862cf7f255c7ba9fe0816e8452eaded246dcb7c98199d53116e1acd5775096",
+      "privacy_sha256": "d9246c58ca745a84d2ede5ebe96b457180752578588157623bb762e07e5e5202"
+    },
+    {
+      "type": "text",
+      "id": "claude-opus-4-8",
+      "configurations": 1,
+      "contract_sha256": "f3bd6e2cf52c2e481703da777075de25d480e633209d6e316e91517eb430c4a4",
+      "pricing_sha256": "3cb6d7278bb2d706c7c35e8ade3b084d871b88c520020ca20f56a6e05b33f95c",
+      "capabilities_sha256": "44862cf7f255c7ba9fe0816e8452eaded246dcb7c98199d53116e1acd5775096",
+      "privacy_sha256": "d9246c58ca745a84d2ede5ebe96b457180752578588157623bb762e07e5e5202"
+    },
+    {
+      "type": "text",
+      "id": "claude-opus-5",
+      "configurations": 1,
+      "contract_sha256": "cedcf0c7be8948a1a5d95fd86e0828b6db286a40424552b72e96e079337cc5e2",
+      "pricing_sha256": "3cb6d7278bb2d706c7c35e8ade3b084d871b88c520020ca20f56a6e05b33f95c",
+      "capabilities_sha256": "44862cf7f255c7ba9fe0816e8452eaded246dcb7c98199d53116e1acd5775096",
+      "privacy_sha256": "d9246c58ca745a84d2ede5ebe96b457180752578588157623bb762e07e5e5202"
+    },
+    {
+      "type": "text",
+      "id": "claude-opus-5-5",
+      "configurations": 1,
+      "contract_sha256": "9e8726e5c12dd4da497fa6d061ab0b8ba7c79631999ea8cbdbc5255e3fb512d1",
+      "pricing_sha256": "c4e2511674a7344f2371789b2ec42b006dba403f046a8f977bd40457b6d4b354",
+      "capabilities_sha256": "44862cf7f255c7ba9fe0816e8452eaded246dcb7c98199d53116e1acd5775096",
+      "privacy_sha256": "d9246c58ca745a84d2ede5ebe96b457180752578588157623bb762e07e5e5202"
+    },
+    {
+      "type": "text",
+      "id": "claude-sonnet-5",
+      "configurations": 1,
+      "contract_sha256": "0d3709f3e1d9e43a446b15b56e396808d28919c8ff2e8946eac56a0023961d0d",
+      "pricing_sha256": "9bbdb22668ea23b169c11b7bbf790c12158fcd3fd43d7993c7e719ea4f614413",
+      "capabilities_sha256": "44862cf7f255c7ba9fe0816e8452eaded246dcb7c98199d53116e1acd5775096",
+      "privacy_sha256": "d9246c58ca745a84d2ede5ebe96b457180752578588157623bb762e07e5e5202"
+    },
+    {
+      "type": "text",
+      "id": "claude-sonnet-5-5",
+      "configurations": 1,
+      "contract_sha256": "7ce1a6c2af6849e69d4539b011788c3bc51acf302e09274d671038875ff16cbc",
+      "pricing_sha256": "9bbdb22668ea23b169c11b7bbf790c12158fcd3fd43d7993c7e719ea4f614413",
+      "capabilities_sha256": "44862cf7f255c7ba9fe0816e8452eaded246dcb7c98199d53116e1acd5775096",
+      "privacy_sha256": "d9246c58ca745a84d2ede5ebe96b457180752578588157623bb762e07e5e5202"
+    },
+    {
+      "type": "text",
+      "id": "deepseek-flash",
+      "configurations": 1,
+      "contract_sha256": "9bf1bd17551245097eae541cd9b070f64a21a81a41967be44115ac730f9ce058",
+      "pricing_sha256": "cefe9f9e17bc5270efe41fd928cace89eed7f2e81e190d98014febc7fc7521b3",
+      "capabilities_sha256": "0f9da3dd71e9fa22b2a1a07e7951b347f6f72ce9ab8ad02c01020c1701ce8327",
+      "privacy_sha256": "d9246c58ca745a84d2ede5ebe96b457180752578588157623bb762e07e5e5202"
+    },
+    {
+      "type": "text",
+      "id": "deepseek-v4-1-flash",
+      "configurations": 1,
+      "contract_sha256": "e6d2e9b756bd189f7e763b1570318f8c58e565f4bd5a2de28b612bfe2e733549",
+      "pricing_sha256": "5de42c55e08779f946c810fafb38b120a6fc706311f9b4c670ee57a876d85558",
+      "capabilities_sha256": "4aba4b25de64c1d0c1e5af821ec8cf14a84b0ed3c8554ef85078a7a5fb52fb36",
+      "privacy_sha256": "d9246c58ca745a84d2ede5ebe96b457180752578588157623bb762e07e5e5202"
+    },
+    {
+      "type": "text",
+      "id": "deepseek-v4-1-flash-1214",
+      "configurations": 1,
+      "contract_sha256": "66876a3d22509f51684bd9a93aa564ff2c5b927deb2f15139efea198fdf07de8",
+      "pricing_sha256": "f826e1eaa0f7e2439490f5a7e500ee4df78b52f67e7c99295dc36b0c89e6e348",
+      "capabilities_sha256": "e77732e75e3a55ea12b3139dde4c5ba3d73d174fbb220aaea453c995d1ac4d43",
+      "privacy_sha256": "d9246c58ca745a84d2ede5ebe96b457180752578588157623bb762e07e5e5202"
+    },
+    {
+      "type": "text",
+      "id": "deepseek-v4-1-flash-1214-u",
+      "configurations": 1,
+      "contract_sha256": "c3f3ef69db10a3133762003c1c68d30ac42da815386e624c8227ddd6ae4e120f",
+      "pricing_sha256": "a0a7ef314d453a8f67cbf1c5b09bbe9efa2f0c09e046112cd67a0904164eda72",
+      "capabilities_sha256": "83f4e62e15098c510d11df5e08fa3f6db1223adc886b99f0acd32614631619dd",
+      "privacy_sha256": "00a070cf271d69a76697de7cf367818a4eacc6307e70df1d97666b9e981101b1"
+    },
+    {
+      "type": "text",
+      "id": "deepseek-v4-1-flash-economy",
+      "configurations": 1,
+      "contract_sha256": "e25448cf41d0aaaca15e0d0a4e3449dc3361ca0704de9777966f4dc1ae177602",
+      "pricing_sha256": "8f8ef0ff15de3163dc007862371863e9b5a7d792a911acaa3f24ba486c94a2de",
+      "capabilities_sha256": "de81c77630ef232e12e94b1094757d8bb1dd0e753aa172f7fd71a0f9765ac408",
+      "privacy_sha256": "d9246c58ca745a84d2ede5ebe96b457180752578588157623bb762e07e5e5202"
+    },
+    {
+      "type": "text",
+      "id": "deepseek-v4-1-flash-tee-p",
+      "configurations": 1,
+      "contract_sha256": "3b87a3abcb088207f24c51f83e0a6833e5dd98dc8847384ecc26b3b8c52aa3c6",
+      "pricing_sha256": "2534686a4299280479f076de51f3ddb2c6810582fe8eb32e46aebe44ecdbd07d",
+      "capabilities_sha256": "a7210f5d6a673ca4f93e0a084413ee87ab852112743a0132c58a614e4a9f0c36",
+      "privacy_sha256": "157fc2702bd4bd21adbb998555236459e08cae6f28ce675e45fe1d0508745b49"
+    },
+    {
+      "type": "text",
+      "id": "deepseek-v4-1-flash-u-p",
+      "configurations": 1,
+      "contract_sha256": "c5307104eb0e31610d315a62c799dde3bf04ad2272e8887a5babb34fca394463",
+      "pricing_sha256": "ff7ae835db3008e0efc5efdf699eac7c6e194d95246bf09f5e6ece287d504828",
+      "capabilities_sha256": "d8829d8b3fea5d232aeb9fccfaf510f3540100f55603a89806475648c4fc80d4",
+      "privacy_sha256": "98ee2d646df482576e3deb95b4d655dfe6e25fbad0d37f847f1c3503241711ec"
+    },
+    {
+      "type": "text",
+      "id": "deepseek-v4-flash",
+      "configurations": 1,
+      "contract_sha256": "a1507a0451d2f6b1e6bc507c6956d2ac0b8243d2ac9174839c94000e7c7c5da1",
+      "pricing_sha256": "c17b462c9e5947fea06782d3f7486e537dc3982f93c14fe94314feaf1c71a7c5",
+      "capabilities_sha256": "de81c77630ef232e12e94b1094757d8bb1dd0e753aa172f7fd71a0f9765ac408",
+      "privacy_sha256": "d9246c58ca745a84d2ede5ebe96b457180752578588157623bb762e07e5e5202"
+    },
+    {
+      "type": "text",
+      "id": "deepseek-v4-flash-ga-u",
+      "configurations": 1,
+      "contract_sha256": "1cb1a292b8d6162e998c45c474c854d7451a672a5712c75e0429d44e6187d724",
+      "pricing_sha256": "5baa3f06009741edd34730ec0d9983afa8e89763a41e64c77b16a45b6b6ec4d1",
+      "capabilities_sha256": "7f320dce7f94b0c45b220f4c2a6eff5154a3c98367021363ba87c2d2c81a31c2",
+      "privacy_sha256": "b7dcef3dbc5e30e3f796f0bbd4a4fa6f5429183b7fe64bb9f86f54b5c7970cd2"
+    },
+    {
+      "type": "text",
+      "id": "deepseek-v4-pro",
+      "configurations": 1,
+      "contract_sha256": "9046bf7a415f8c21e9af547d242b61eb1d0b278395f8f6222abfceadb46131a0",
+      "pricing_sha256": "f9b8c4f26bd436657da966e85eb5634ac03a4415e76a8773a4af7db8a98d827b",
+      "capabilities_sha256": "2aaed2d6b4407be4c82a65deef67f5bb1717e427d1c9b7eead0454079134b4b3",
+      "privacy_sha256": "d9246c58ca745a84d2ede5ebe96b457180752578588157623bb762e07e5e5202"
+    },
+    {
+      "type": "text",
+      "id": "deepseek-v4-pro-ga-u",
+      "configurations": 1,
+      "contract_sha256": "847d5d51926a98b3fd7f54b81f606173c3d2496f665a4ec17bf6c81adba34820",
+      "pricing_sha256": "6c0d586e607dd5e3ce0c54b165968e90d86046bda8a5aed5c48bc6ce9259eccf",
+      "capabilities_sha256": "7f320dce7f94b0c45b220f4c2a6eff5154a3c98367021363ba87c2d2c81a31c2",
+      "privacy_sha256": "b7dcef3dbc5e30e3f796f0bbd4a4fa6f5429183b7fe64bb9f86f54b5c7970cd2"
+    },
+    {
+      "type": "text",
+      "id": "deepseek-v4-pro-u",
+      "configurations": 1,
+      "contract_sha256": "d89571f3aad896cd57494be0797eb962295f8e9669f0e184eea59aeb6e2066eb",
+      "pricing_sha256": "b9a2e262e981d75440a69c1d883c15f645b905e6561513c744702b748c09ec81",
+      "capabilities_sha256": "7f320dce7f94b0c45b220f4c2a6eff5154a3c98367021363ba87c2d2c81a31c2",
+      "privacy_sha256": "b7dcef3dbc5e30e3f796f0bbd4a4fa6f5429183b7fe64bb9f86f54b5c7970cd2"
+    },
+    {
+      "type": "text",
+      "id": "dolphin-24b-role-play-u-p",
+      "configurations": 1,
+      "contract_sha256": "ac8e1a1ea10528a2be605d8a3a3c1e597747c45d9dc2ddc97ce4ca0e976fa061",
+      "pricing_sha256": "67245013411716fd028d15576b7d1458f469135ba555ab277ed0d274fa37c803",
+      "capabilities_sha256": "7117e4efa5b5e869f8729f4a2a34076cca0b841dd45ee028d1d6f9e85f3f4b3f",
+      "privacy_sha256": "98ee2d646df482576e3deb95b4d655dfe6e25fbad0d37f847f1c3503241711ec"
+    },
+    {
+      "type": "text",
+      "id": "dolphin-mistral-24b-u-p",
+      "configurations": 1,
+      "contract_sha256": "2f465530a7eeaeac40baaf551af0266798441cbd806695c9832825b28936b1d7",
+      "pricing_sha256": "6add23a64e0cad11e6082e5ac9d6b8ea9fe08b44da3e11be73c888e5e78e0b5d",
+      "capabilities_sha256": "dc5cdd9406d4b332a0c313b92eaba30194fd6f73b0a7e4a1ae219333af7fdc20",
+      "privacy_sha256": "98ee2d646df482576e3deb95b4d655dfe6e25fbad0d37f847f1c3503241711ec"
+    },
+    {
+      "type": "text",
+      "id": "gemini-3-1-flash-lite",
+      "configurations": 1,
+      "contract_sha256": "73b7651516993d9bc26be62a8168a65c8736a9634be5e000f97cf20937c18c09",
+      "pricing_sha256": "d984b3c7df30e29ca0d0f63e3fd06dad0df14172d042bf936902a49fcd04e8e6",
+      "capabilities_sha256": "0a60754cfe25e92df5863f38d2ab2b7b5539bb05913f330e9a6b758194eede8a",
+      "privacy_sha256": "d9246c58ca745a84d2ede5ebe96b457180752578588157623bb762e07e5e5202"
+    },
+    {
+      "type": "text",
+      "id": "gemini-4-carbon",
+      "configurations": 1,
+      "contract_sha256": "5f01c711c1a3054867072def91b56e7bc22ce8ef986d36fbe43811a95e0c84e2",
+      "pricing_sha256": "837745e04f155f8ffe4024cce178dd5234b81c180c19f1ee9bef1c7fbbf07268",
+      "capabilities_sha256": "a22a938f503239b5fecd7ed6ba98a9122f24e34c5a9e31a07c92f55891fb4dc2",
+      "privacy_sha256": "d9246c58ca745a84d2ede5ebe96b457180752578588157623bb762e07e5e5202"
+    },
+    {
+      "type": "text",
+      "id": "gemini-4-hydrogen",
+      "configurations": 1,
+      "contract_sha256": "b69f93efd551cc2cab2b348cecb567efa9281c134d65626bedceaaa9d805b793",
+      "pricing_sha256": "3ad92bcde07beb2c837133a3404c014862330a24d9d378b75b04502a9f2fca4f",
+      "capabilities_sha256": "0a60754cfe25e92df5863f38d2ab2b7b5539bb05913f330e9a6b758194eede8a",
+      "privacy_sha256": "d9246c58ca745a84d2ede5ebe96b457180752578588157623bb762e07e5e5202"
+    },
+    {
+      "type": "text",
+      "id": "gemini-4-neon",
+      "configurations": 1,
+      "contract_sha256": "a376562af3103d70e35c06acf1b6303a2d397c019e68bb4ad4b6c2beeaf4023a",
+      "pricing_sha256": "65913c42b38847f9da6e603582b6b8f81f26f497e5f77d61ebc5ee443eda9660",
+      "capabilities_sha256": "0a60754cfe25e92df5863f38d2ab2b7b5539bb05913f330e9a6b758194eede8a",
+      "privacy_sha256": "d9246c58ca745a84d2ede5ebe96b457180752578588157623bb762e07e5e5202"
+    },
+    {
+      "type": "text",
+      "id": "gemini-helium",
+      "configurations": 1,
+      "contract_sha256": "c5112af53860697e3ee41659ef1959fa884d73e1ce2151e33e958333a2060c7b",
+      "pricing_sha256": "3ad92bcde07beb2c837133a3404c014862330a24d9d378b75b04502a9f2fca4f",
+      "capabilities_sha256": "0a60754cfe25e92df5863f38d2ab2b7b5539bb05913f330e9a6b758194eede8a",
+      "privacy_sha256": "d9246c58ca745a84d2ede5ebe96b457180752578588157623bb762e07e5e5202"
+    },
+    {
+      "type": "text",
+      "id": "gemma-4-26b-a4b-tee-u-p",
+      "configurations": 1,
+      "contract_sha256": "21f2dd16aa1962ab41bb503b0a1f15d669fddb96ba9242baff489d460cb9b3de",
+      "pricing_sha256": "cd9a5b66b4f5c118e2bbfb8717cd6f88879547259f78420b98c46c6dc43d36d7",
+      "capabilities_sha256": "cd0d48d2ad732d63ff116eb62b99cd8b76e1b2e8b9b0506a199e75713335589b",
+      "privacy_sha256": "3bfaee6e9833e0ee2f6736ca543c0fdd40308a7bba62297a96803d45e220c489"
+    },
+    {
+      "type": "text",
+      "id": "gemma-4-31b-tee-p",
+      "configurations": 1,
+      "contract_sha256": "02c62477d82742796df5af9ed0f67c13a7adf2d6f904cd6b39cc5f849d00a26b",
+      "pricing_sha256": "c56bcee385585227c447571461df644e13174b70e86d9363c5394a430a65cf29",
+      "capabilities_sha256": "a54f8ebb6e0c167376f26a0e4c7564de3ccb8a202f88757d2d454ff35af5636a",
+      "privacy_sha256": "157fc2702bd4bd21adbb998555236459e08cae6f28ce675e45fe1d0508745b49"
+    },
+    {
+      "type": "text",
+      "id": "glm-5-1-tee-p",
+      "configurations": 1,
+      "contract_sha256": "ab3a833437f9a0b7d1a08a8e52ce390c6f0eb00e7d89436bb507d5341a6244dc",
+      "pricing_sha256": "75db42d23a4ade56d1a96a74db1a6dcdc2e6e986231d858529a42f2872e157c2",
+      "capabilities_sha256": "e4521b7ee80c0d4932a17f0fe9e4602f5639c5a66d1846ac6c2e7fe3cb209ada",
+      "privacy_sha256": "157fc2702bd4bd21adbb998555236459e08cae6f28ce675e45fe1d0508745b49"
+    },
+    {
+      "type": "text",
+      "id": "glm-5-2",
+      "configurations": 1,
+      "contract_sha256": "b65c35c6decf86e30067ceb325f3844ccfa4a49aecc65ecd976eea2760d14d02",
+      "pricing_sha256": "604e6a44ccc1bb71997d7e3d45c3a4b2ff13ae7f3bd9f1a363a169a3a9c8af15",
+      "capabilities_sha256": "0c1060f97fd5ef40e295d752fba43c11a1fc19ce8330656715371add583a1b03",
+      "privacy_sha256": "d9246c58ca745a84d2ede5ebe96b457180752578588157623bb762e07e5e5202"
+    },
+    {
+      "type": "text",
+      "id": "glm-5-2-tee-p",
+      "configurations": 1,
+      "contract_sha256": "d9a2f4fa5e80183c9bcd8ccee09ce8dceebcdcd4368e4034312d7df918545ead",
+      "pricing_sha256": "fc9bb46a34f25755dbffbc2ae9f19e7a9053addbf69a8df8dd7ccf8c05a87b96",
+      "capabilities_sha256": "90b217ecde89904e1fad95e001d74c994a763a4f5ded97b060903a754912a0f2",
+      "privacy_sha256": "157fc2702bd4bd21adbb998555236459e08cae6f28ce675e45fe1d0508745b49"
+    },
+    {
+      "type": "text",
+      "id": "glm-5-3",
+      "configurations": 1,
+      "contract_sha256": "be5a5c03a557c83f27fcbb7323856dbf4a394f0d09f55d05367511f19078562e",
+      "pricing_sha256": "709b0caca24b47f3ff43392b906f54590aadcae4d0d4ffc4e2b03bdaa7ea6b8c",
+      "capabilities_sha256": "0c1060f97fd5ef40e295d752fba43c11a1fc19ce8330656715371add583a1b03",
+      "privacy_sha256": "d9246c58ca745a84d2ede5ebe96b457180752578588157623bb762e07e5e5202"
+    },
+    {
+      "type": "text",
+      "id": "glm-5-3-abliterated-u",
+      "configurations": 1,
+      "contract_sha256": "387126dcd26c4a4e5f2ea01311f67ad4085f58825e22a633f78b62d37a37b9ab",
+      "pricing_sha256": "30b9b3d4ae8a3b91e58377e062590fb9052febe4bcf4ad087bfac901fa4f5173",
+      "capabilities_sha256": "515a7ae925852fd683b29a3c7f748862c32fbabd31489fd3d3ebf6cd412a2bec",
+      "privacy_sha256": "00a070cf271d69a76697de7cf367818a4eacc6307e70df1d97666b9e981101b1"
+    },
+    {
+      "type": "text",
+      "id": "glm-5-3-flash",
+      "configurations": 1,
+      "contract_sha256": "0967125d3d635f778cbe23facb61259e264b3ee27f04495650520608e4f61cb1",
+      "pricing_sha256": "13052d1801fadf44b21269eff2f1381ce87e6d55177ae9b28e573f4822c72c1f",
+      "capabilities_sha256": "e77732e75e3a55ea12b3139dde4c5ba3d73d174fbb220aaea453c995d1ac4d43",
+      "privacy_sha256": "d9246c58ca745a84d2ede5ebe96b457180752578588157623bb762e07e5e5202"
+    },
+    {
+      "type": "text",
+      "id": "glm-5-3-flash-abliterated-u",
+      "configurations": 1,
+      "contract_sha256": "b2f09d6b7ce1c158f9deb58ed73611066361acb41072ada76599951deda2dbb7",
+      "pricing_sha256": "54daaaebf62728e99f0b8642735ae9bde94a6a818c26ecf9d18f8103284da9f9",
+      "capabilities_sha256": "4b956f43637773d4102a4e4911e73ffd1d2e3269b1731fe75458eb1e017f74b1",
+      "privacy_sha256": "00a070cf271d69a76697de7cf367818a4eacc6307e70df1d97666b9e981101b1"
+    },
+    {
+      "type": "text",
+      "id": "glm-5-3-flash-u",
+      "configurations": 1,
+      "contract_sha256": "307f7b3a6eeb966f1a9533a904646071939684ca3f64c6ead97c7fe3f9e5da06",
+      "pricing_sha256": "d84a1db2a617ea7da5ec8b881e5071e5da79d4fcd4f1898cbf452d47d3cfc27d",
+      "capabilities_sha256": "7077a3ce1efdf05f647f26288ed39ddb77cd35777f4a0a83b6a206883bc06388",
+      "privacy_sha256": "b7dcef3dbc5e30e3f796f0bbd4a4fa6f5429183b7fe64bb9f86f54b5c7970cd2"
+    },
+    {
+      "type": "text",
+      "id": "glm-5-3-tee-p",
+      "configurations": 1,
+      "contract_sha256": "466d5f28183cef84c921f3c07b1c914a27a9ccfa8f07189a5bb69517ca1a0d2e",
+      "pricing_sha256": "e5e4134334bce2d29891f430bf166b9b7994dee9443129ff2b32bbb34d7d3e29",
+      "capabilities_sha256": "15680ebbefadf09e886e2b86accd2a2f51b550b6fad646bac3695e52d4ecdba6",
+      "privacy_sha256": "157fc2702bd4bd21adbb998555236459e08cae6f28ce675e45fe1d0508745b49"
+    },
+    {
+      "type": "text",
+      "id": "glm-5-4-u",
+      "configurations": 1,
+      "contract_sha256": "35c9bdbbad24aad9777ddf6c05ba0b946c5af1e4252516662c333aee528c38d7",
+      "pricing_sha256": "e5e4134334bce2d29891f430bf166b9b7994dee9443129ff2b32bbb34d7d3e29",
+      "capabilities_sha256": "7077a3ce1efdf05f647f26288ed39ddb77cd35777f4a0a83b6a206883bc06388",
+      "privacy_sha256": "b7dcef3dbc5e30e3f796f0bbd4a4fa6f5429183b7fe64bb9f86f54b5c7970cd2"
+    },
+    {
+      "type": "text",
+      "id": "gpt-5-6-luna",
+      "configurations": 1,
+      "contract_sha256": "c386042b5fcccb59cf6c21e6d9f1ca8273729431f5bf11cf0ed10bdafcf75a2b",
+      "pricing_sha256": "46469b3c899560151f4e073e993e6c055295b3344d41c7a7a3622d942b39a664",
+      "capabilities_sha256": "841490954275b4083f75712668c16920f05f5a4e2e00d11e02cf7b9b5be7a10e",
+      "privacy_sha256": "d9246c58ca745a84d2ede5ebe96b457180752578588157623bb762e07e5e5202"
+    },
+    {
+      "type": "text",
+      "id": "gpt-5-6-sol",
+      "configurations": 1,
+      "contract_sha256": "91b47a6ab7d2fcf399bd6d2256207a1cfbba5f4cbf46ec7b6509c5074e5ce2f5",
+      "pricing_sha256": "1b8e4f99f91837a29ae114fea241372f829d407dc412ea721ebaaac13b9a86ab",
+      "capabilities_sha256": "841490954275b4083f75712668c16920f05f5a4e2e00d11e02cf7b9b5be7a10e",
+      "privacy_sha256": "d9246c58ca745a84d2ede5ebe96b457180752578588157623bb762e07e5e5202"
+    },
+    {
+      "type": "text",
+      "id": "gpt-5-6-terra",
+      "configurations": 1,
+      "contract_sha256": "60936e71ba0e8180af10e70992ae9e01945d33a4819aa05233a494130a971404",
+      "pricing_sha256": "8497eca13d0f787c4a75bc6d5e809cf27a417526f441a2a001c3c81cdd32ca60",
+      "capabilities_sha256": "841490954275b4083f75712668c16920f05f5a4e2e00d11e02cf7b9b5be7a10e",
+      "privacy_sha256": "d9246c58ca745a84d2ede5ebe96b457180752578588157623bb762e07e5e5202"
+    },
+    {
+      "type": "text",
+      "id": "gpt-6-1-sol",
+      "configurations": 1,
+      "contract_sha256": "6cf1bf6e3794ed53b9ac3ae2856747c2e29ef914fc09925149b848de8b24a34f",
+      "pricing_sha256": "56857813a83f9f7840c2fd06d6a08e2642c52c085bda927ccc7e37acae0bd84f",
+      "capabilities_sha256": "841490954275b4083f75712668c16920f05f5a4e2e00d11e02cf7b9b5be7a10e",
+      "privacy_sha256": "d9246c58ca745a84d2ede5ebe96b457180752578588157623bb762e07e5e5202"
+    },
+    {
+      "type": "text",
+      "id": "gpt-6-1-terra",
+      "configurations": 1,
+      "contract_sha256": "2c71545258abbb9e36bce940e94917e83eefcdcecbb413d464f2121db8aa8ff0",
+      "pricing_sha256": "28d1604b7389cb5d8506dc61f6c31a430d53c6950b0226dff61bddf4024efc1d",
+      "capabilities_sha256": "841490954275b4083f75712668c16920f05f5a4e2e00d11e02cf7b9b5be7a10e",
+      "privacy_sha256": "d9246c58ca745a84d2ede5ebe96b457180752578588157623bb762e07e5e5202"
+    },
+    {
+      "type": "text",
+      "id": "gpt-6-2-astra",
+      "configurations": 1,
+      "contract_sha256": "95f8474e475e0e35c9b225bfdc7c54b1206105fd334511e2e9f5081c7e2d0167",
+      "pricing_sha256": "2e16346cd51c3d63bf9df28e4df667da067381ae5196d0e70b0dbc45afa81d1e",
+      "capabilities_sha256": "841490954275b4083f75712668c16920f05f5a4e2e00d11e02cf7b9b5be7a10e",
+      "privacy_sha256": "d9246c58ca745a84d2ede5ebe96b457180752578588157623bb762e07e5e5202"
+    },
+    {
+      "type": "text",
+      "id": "gpt-6-2-sol",
+      "configurations": 1,
+      "contract_sha256": "7918e41008f4574ff9686ac3afc3d97401e7f2a95d6b1be5e52276edbaaeee91",
+      "pricing_sha256": "38fbfd28e1c1890591563b491c41c90a79dd6c79d08dffacec5938a6a8642aba",
+      "capabilities_sha256": "841490954275b4083f75712668c16920f05f5a4e2e00d11e02cf7b9b5be7a10e",
+      "privacy_sha256": "d9246c58ca745a84d2ede5ebe96b457180752578588157623bb762e07e5e5202"
+    },
+    {
+      "type": "text",
+      "id": "gpt-6-3-astra",
+      "configurations": 1,
+      "contract_sha256": "7af74c78f3c980b205abef377bb1c3193f2639beac8f6358914c199820800335",
+      "pricing_sha256": "642e322d6a3a22b54c3bf571569a2e00599396a7babc04a1c1dbd719d851c794",
+      "capabilities_sha256": "841490954275b4083f75712668c16920f05f5a4e2e00d11e02cf7b9b5be7a10e",
+      "privacy_sha256": "d9246c58ca745a84d2ede5ebe96b457180752578588157623bb762e07e5e5202"
+    },
+    {
+      "type": "text",
+      "id": "gpt-6-astra",
+      "configurations": 1,
+      "contract_sha256": "b0659b475578375543b665e4af815356e59ba141cec667ce0b10d55a989e9634",
+      "pricing_sha256": "5f8ad2bb68d8220fc65b8b4ab163f39e6a97f61b893507419ba892f29ea28f27",
+      "capabilities_sha256": "841490954275b4083f75712668c16920f05f5a4e2e00d11e02cf7b9b5be7a10e",
+      "privacy_sha256": "d9246c58ca745a84d2ede5ebe96b457180752578588157623bb762e07e5e5202"
+    },
+    {
+      "type": "text",
+      "id": "gpt-6-luna",
+      "configurations": 1,
+      "contract_sha256": "431a000551acaf29618f90e41c2d61b7d89063e83e4ec5f363bbdde799cfd81e",
+      "pricing_sha256": "59268457940d3fcd6d7f4885cb47b1e2dcbae913097fe3a9fe1a23fd1f9e1e02",
+      "capabilities_sha256": "841490954275b4083f75712668c16920f05f5a4e2e00d11e02cf7b9b5be7a10e",
+      "privacy_sha256": "d9246c58ca745a84d2ede5ebe96b457180752578588157623bb762e07e5e5202"
+    },
+    {
+      "type": "text",
+      "id": "gpt-6-sol",
+      "configurations": 1,
+      "contract_sha256": "fd42ccfd6009f5133b57e8f16f7d81ff3fa5e12a7215ff8a0c92c571a7587cec",
+      "pricing_sha256": "38fbfd28e1c1890591563b491c41c90a79dd6c79d08dffacec5938a6a8642aba",
+      "capabilities_sha256": "841490954275b4083f75712668c16920f05f5a4e2e00d11e02cf7b9b5be7a10e",
+      "privacy_sha256": "d9246c58ca745a84d2ede5ebe96b457180752578588157623bb762e07e5e5202"
+    },
+    {
+      "type": "text",
+      "id": "gpt-oss-120b-tee-p",
+      "configurations": 1,
+      "contract_sha256": "34b1ffbe8942dee04a68c5fabba16388bd343cab825b1aae1665c4bad015481f",
+      "pricing_sha256": "146e8ac50f0cd6dc86b996251646231c025b3d8d50f662b59a6301cbdd6a8dd3",
+      "capabilities_sha256": "a800f55633bb304dcce9a267456e7a01c35e266af618791cda521b1ec6968859",
+      "privacy_sha256": "157fc2702bd4bd21adbb998555236459e08cae6f28ce675e45fe1d0508745b49"
+    },
+    {
+      "type": "text",
+      "id": "grok-4-20",
+      "configurations": 1,
+      "contract_sha256": "fc89dd5d41428d9f9ef123ee7105ad7da07dfdb47cc5a64c5086118e26ef1e48",
+      "pricing_sha256": "8d99d63e554ed3526cb496b9038442824a3999b324eb48770466051f29a721a1",
+      "capabilities_sha256": "bf67f64401dcf3bf76951f2d96d647d17b122da0b1df60c1085192358bfb60bd",
+      "privacy_sha256": "d9246c58ca745a84d2ede5ebe96b457180752578588157623bb762e07e5e5202"
+    },
+    {
+      "type": "text",
+      "id": "grok-4-20-multi-agent-p",
+      "configurations": 1,
+      "contract_sha256": "620ad29b65a98918c7d443d3363895b8203087edf2cb9d39719053a60c7bb2c4",
+      "pricing_sha256": "20508a7289f25570272d896f53eb47f96b087f2eb096fc19c79378ae1bac26cb",
+      "capabilities_sha256": "749776eaafc5787354c30a16788b0d6c67d7acdf74a93ee2529e1f671d27c34c",
+      "privacy_sha256": "498a1eaf3b67e4744191d7e7ecce6eb4e857b5324a21d7a0d954e6682922967a"
+    },
+    {
+      "type": "text",
+      "id": "grok-4-20-non-reasoning",
+      "configurations": 1,
+      "contract_sha256": "42348d1b29bc51dd8cbc6220d4dda9704b880ab8229c04507ee5a73d5d1f97fc",
+      "pricing_sha256": "2ad6dc3509c7a6df0f455058bdd70c64a76f44949ad9c88e65000ce1741d4c60",
+      "capabilities_sha256": "bf67f64401dcf3bf76951f2d96d647d17b122da0b1df60c1085192358bfb60bd",
+      "privacy_sha256": "d9246c58ca745a84d2ede5ebe96b457180752578588157623bb762e07e5e5202"
+    },
+    {
+      "type": "text",
+      "id": "grok-4-20-p",
+      "configurations": 1,
+      "contract_sha256": "209d9f52808fd1a08e54f017bce22e5362a0787c8e5e31dfc7a5fbb91fbfa72b",
+      "pricing_sha256": "bef441e6f4c883488ebf2f845738026193b36763fa48c8e177ee5530cfae556b",
+      "capabilities_sha256": "bfc389a68461b2465b4a27fb57390520e4eddcf2c68928f621b20fae9ab2c347",
+      "privacy_sha256": "498a1eaf3b67e4744191d7e7ecce6eb4e857b5324a21d7a0d954e6682922967a"
+    },
+    {
+      "type": "text",
+      "id": "grok-4-3",
+      "configurations": 1,
+      "contract_sha256": "b49555b9b63d6ef7f8897b3b064b3b9293c30d01a0cebfd521a3d7ab636d5143",
+      "pricing_sha256": "8d99d63e554ed3526cb496b9038442824a3999b324eb48770466051f29a721a1",
+      "capabilities_sha256": "bf67f64401dcf3bf76951f2d96d647d17b122da0b1df60c1085192358bfb60bd",
+      "privacy_sha256": "d9246c58ca745a84d2ede5ebe96b457180752578588157623bb762e07e5e5202"
+    },
+    {
+      "type": "text",
+      "id": "grok-4-3-p",
+      "configurations": 1,
+      "contract_sha256": "97f9f23991b7cda5291d6ce02cad28c758f8955c9a24c79ee21317dded018257",
+      "pricing_sha256": "bef441e6f4c883488ebf2f845738026193b36763fa48c8e177ee5530cfae556b",
+      "capabilities_sha256": "2a6452bceed0689666fcf80d19ba394cd62222b43ca7abf38a3e367ce7f17fa7",
+      "privacy_sha256": "498a1eaf3b67e4744191d7e7ecce6eb4e857b5324a21d7a0d954e6682922967a"
+    },
+    {
+      "type": "text",
+      "id": "grok-4-5",
+      "configurations": 1,
+      "contract_sha256": "8630dc78530daa58909af105f9e516f9645323b85670b06327f952603067fdcd",
+      "pricing_sha256": "70a2de006d37656ae68b9e3bf16e137a3439225aaa4d4efb38b9b76b1bbf1c86",
+      "capabilities_sha256": "49e67f54c6d0618ee78c24686a8ff528ffe6a37092220640c873fa0f3dccbac5",
+      "privacy_sha256": "d9246c58ca745a84d2ede5ebe96b457180752578588157623bb762e07e5e5202"
+    },
+    {
+      "type": "text",
+      "id": "grok-4-5-p",
+      "configurations": 1,
+      "contract_sha256": "6cff93e45b5529c65bceedc2ea99c2738bd8f2836632ae83490d58f2f931873b",
+      "pricing_sha256": "42181e4e969a8711e1d8cf007cf321aa73631222e2adde3771b89c684da41cdc",
+      "capabilities_sha256": "72a1228a67021f654e2a0d3ab3c7a6b6257c098babac1c4bcdff3994d2d9d11f",
+      "privacy_sha256": "498a1eaf3b67e4744191d7e7ecce6eb4e857b5324a21d7a0d954e6682922967a"
+    },
+    {
+      "type": "text",
+      "id": "grok-4-6",
+      "configurations": 1,
+      "contract_sha256": "f8ec117bef952b52739b42046dec61e5842d73fbbb6cca5a944fad1658ffefb0",
+      "pricing_sha256": "ea08569616deb9ad9bb3af14901c3a4d0f7dea1325c4b80935c3d60669f6af42",
+      "capabilities_sha256": "f48d3420079bd8d3700cad42d9702a77fc15625d15506b720e48da4852154b93",
+      "privacy_sha256": "d9246c58ca745a84d2ede5ebe96b457180752578588157623bb762e07e5e5202"
+    },
+    {
+      "type": "text",
+      "id": "grok-4-6-p",
+      "configurations": 1,
+      "contract_sha256": "93c5bd0cbe03d8b60438c6bbedd177dbe7d25b9a8ddc5457acbed4120396acd5",
+      "pricing_sha256": "7540358999c73781b72f4270c4b58d9cc886fbafc3671246fc73f92ae6cac494",
+      "capabilities_sha256": "72a1228a67021f654e2a0d3ab3c7a6b6257c098babac1c4bcdff3994d2d9d11f",
+      "privacy_sha256": "498a1eaf3b67e4744191d7e7ecce6eb4e857b5324a21d7a0d954e6682922967a"
+    },
+    {
+      "type": "text",
+      "id": "grok-4-7",
+      "configurations": 1,
+      "contract_sha256": "ffcdc95584b79f5f3edf2afeb33aa2400576b74b7eb1bdaea799b3a6d3d43d23",
+      "pricing_sha256": "16a0efa2a60be43ad0bf33cb1958a648407f6442e359eb528cc115e3fc822a7f",
+      "capabilities_sha256": "f48d3420079bd8d3700cad42d9702a77fc15625d15506b720e48da4852154b93",
+      "privacy_sha256": "d9246c58ca745a84d2ede5ebe96b457180752578588157623bb762e07e5e5202"
+    },
+    {
+      "type": "text",
+      "id": "hy4-abliterated-u",
+      "configurations": 1,
+      "contract_sha256": "2cdba0509a1e39807bb1f17e6a3703161a4adce44d3ee547fef72499be1a31c1",
+      "pricing_sha256": "82e784df7e00e49cea81610a6881f1cfaa4e6ff963fad6a82dce6fcb9060a57c",
+      "capabilities_sha256": "83f4e62e15098c510d11df5e08fa3f6db1223adc886b99f0acd32614631619dd",
+      "privacy_sha256": "00a070cf271d69a76697de7cf367818a4eacc6307e70df1d97666b9e981101b1"
+    },
+    {
+      "type": "text",
+      "id": "inkling-2-mini-p",
+      "configurations": 1,
+      "contract_sha256": "b0644400e6d498a24cc4b36c58876a986963962cbe4c5254bec6e9624457a982",
+      "pricing_sha256": "998dc9e2889f872f9933b51df0cec45e164b19529a3dd4408d678bc2b8a79ef5",
+      "capabilities_sha256": "6d0d1418a73ab6224404d1ea7ea41dff41d79cde9f8c6d8f8ad13eb35e0c3066",
+      "privacy_sha256": "498a1eaf3b67e4744191d7e7ecce6eb4e857b5324a21d7a0d954e6682922967a"
+    },
+    {
+      "type": "text",
+      "id": "kimi-k2-6",
+      "configurations": 1,
+      "contract_sha256": "4b7f77f15cf5c781c608cd23f242fb1004a09e08cf70ece04fb8ababe0d495f8",
+      "pricing_sha256": "9b966ec05fdf8358c0d4aaddf61f02496b4da346ffbfc4fe566e3782a565e2fb",
+      "capabilities_sha256": "bf67f64401dcf3bf76951f2d96d647d17b122da0b1df60c1085192358bfb60bd",
+      "privacy_sha256": "d9246c58ca745a84d2ede5ebe96b457180752578588157623bb762e07e5e5202"
+    },
+    {
+      "type": "text",
+      "id": "kimi-k3",
+      "configurations": 1,
+      "contract_sha256": "4bed1589addd18496edd60a7587014766dc905d958aefc41992cf5e6b181dc8a",
+      "pricing_sha256": "9aa91919eeceaa0e078daa7e232d10224e1a0cead2ba5906ca25bb7b97af0d5b",
+      "capabilities_sha256": "0a60754cfe25e92df5863f38d2ab2b7b5539bb05913f330e9a6b758194eede8a",
+      "privacy_sha256": "d9246c58ca745a84d2ede5ebe96b457180752578588157623bb762e07e5e5202"
+    },
+    {
+      "type": "text",
+      "id": "kimi-k3-1-pro-abliterated-u",
+      "configurations": 1,
+      "contract_sha256": "20940e2b0fc04fbd8d6fccc660ff256bbfb3ffaef89a336656f1500e923f4168",
+      "pricing_sha256": "692fb343d54117b3714eaa3249f6f4e84d473bc56b8f173777fd5ad64bc8117d",
+      "capabilities_sha256": "4b956f43637773d4102a4e4911e73ffd1d2e3269b1731fe75458eb1e017f74b1",
+      "privacy_sha256": "00a070cf271d69a76697de7cf367818a4eacc6307e70df1d97666b9e981101b1"
+    },
+    {
+      "type": "text",
+      "id": "kimi-k3-1-pro-highspeed",
+      "configurations": 1,
+      "contract_sha256": "06639dd9fdbcf014ca18fe0808d089a39e821f989e216a72ba6955c5c8a8d592",
+      "pricing_sha256": "72bc1a9c53786a8f794ad9ea48074c0d32b7e8934fe31c634ddf839c54666230",
+      "capabilities_sha256": "93e1caf7759347abb9ff906ac2bbeaca0689f4ba4b107777b0c8eb5d721ea892",
+      "privacy_sha256": "d9246c58ca745a84d2ede5ebe96b457180752578588157623bb762e07e5e5202"
+    },
+    {
+      "type": "text",
+      "id": "kimi-k3-1-pro-p",
+      "configurations": 1,
+      "contract_sha256": "510e157e5515e734ba7998701c9d091b3925feb867f465f326a363471aee1707",
+      "pricing_sha256": "64ddff29fc4c264094f4250c81bb74bf04e16f591e66e26c96466e7a9f01976c",
+      "capabilities_sha256": "bc3ad99b6a7c18a7fb6430bbc6fc601a7cde57a6090ac4ff2e5f5c708d5bc5ec",
+      "privacy_sha256": "498a1eaf3b67e4744191d7e7ecce6eb4e857b5324a21d7a0d954e6682922967a"
+    },
+    {
+      "type": "text",
+      "id": "kimi-k3-tee-p",
+      "configurations": 1,
+      "contract_sha256": "c48238b33e5ef9bb258f635c12e22c22d720fb96ee22d04e018746330a8a98e5",
+      "pricing_sha256": "a4aec21d0c527ac7cc1cd022b07fb750a6a6dbe2b9ba28a9be5466257df42144",
+      "capabilities_sha256": "118467966b470953334837a2677bc0261003b7ff61086d1131e063546cd7b002",
+      "privacy_sha256": "157fc2702bd4bd21adbb998555236459e08cae6f28ce675e45fe1d0508745b49"
+    },
+    {
+      "type": "text",
+      "id": "llama-3-3-70b-instruct-tee-p",
+      "configurations": 1,
+      "contract_sha256": "b52b940355d2a7adb3e6babe2601131ba0ca2dba0ad46166319335c620fe1aec",
+      "pricing_sha256": "25f70fb96fbe9ace3b25b0c3a18189398f04dcc0bdec096e75e6f45b0cc417bd",
+      "capabilities_sha256": "06e5d2a68861b920d5a20f51b132fa2b788b2efe04a04010989072f7bd6adc7e",
+      "privacy_sha256": "157fc2702bd4bd21adbb998555236459e08cae6f28ce675e45fe1d0508745b49"
+    },
+    {
+      "type": "text",
+      "id": "mimo-v2-6-flash",
+      "configurations": 1,
+      "contract_sha256": "d491927431cd0ec17fd5516619202e6b47e3b2d062aa7c27de16ee48ad53c1ff",
+      "pricing_sha256": "37d05002d81ca96390c75da6a9414670faf577d56ba9539a3ead916d8cd28668",
+      "capabilities_sha256": "2b185ffc9f5774b1fa92337658a41a36d718b4ce16dab911812e27d5e9e461c9",
+      "privacy_sha256": "d9246c58ca745a84d2ede5ebe96b457180752578588157623bb762e07e5e5202"
+    },
+    {
+      "type": "text",
+      "id": "mimo-v2-6-pro",
+      "configurations": 1,
+      "contract_sha256": "098ef7e41aeb4a943909e988122312b7a956dbe106e10f483200094dda038693",
+      "pricing_sha256": "5354a3a1b3a98aeb53be9b8da27d52835d4314413c9a806fe25733d5ef8effde",
+      "capabilities_sha256": "2b185ffc9f5774b1fa92337658a41a36d718b4ce16dab911812e27d5e9e461c9",
+      "privacy_sha256": "d9246c58ca745a84d2ede5ebe96b457180752578588157623bb762e07e5e5202"
+    },
+    {
+      "type": "text",
+      "id": "minimax-m3",
+      "configurations": 1,
+      "contract_sha256": "7cac5d3bad33f02a8b9cf76edbb56d922a01bfcb81f103ab9076dfd13da10210",
+      "pricing_sha256": "2ffa0f328fdf7b55a6b6ca7c8635a7359b30de255124d0dde7afa94265bc2d72",
+      "capabilities_sha256": "46e130c0f8036daa1c94d4a8a5235cb490d423123d950bd10850a87bb83fab53",
+      "privacy_sha256": "d9246c58ca745a84d2ede5ebe96b457180752578588157623bb762e07e5e5202"
+    },
+    {
+      "type": "text",
+      "id": "minimax-m4",
+      "configurations": 1,
+      "contract_sha256": "7725ad8d6dc6d0abc879253437fa6abcb619e7ba603a0c1b25042560571b05e8",
+      "pricing_sha256": "0e7259520f7473b4aadee0634bb1115c7808231ad0b62a1bb6ceef594a7cd71f",
+      "capabilities_sha256": "2c4c0f91b1413cc285e1560a21a3c0a36e917a1900bc532f08c34ec0983d1443",
+      "privacy_sha256": "d9246c58ca745a84d2ede5ebe96b457180752578588157623bb762e07e5e5202"
+    },
+    {
+      "type": "text",
+      "id": "nvidia-nemotron-3-5-lightning-30b-p",
+      "configurations": 1,
+      "contract_sha256": "b39a4963d90c5ce5add08901d135300ddd4a2577cc3452d46d81610dea592477",
+      "pricing_sha256": "615fa6aee226853664ae7b850f479da5af732a61b06d43710785aa26e54e25d9",
+      "capabilities_sha256": "2a0eb605ea8f69910e60c331f6319b13b4ae2b0c5e88b3848e46843a02390a2f",
+      "privacy_sha256": "498a1eaf3b67e4744191d7e7ecce6eb4e857b5324a21d7a0d954e6682922967a"
+    },
+    {
+      "type": "text",
+      "id": "nvidia-nemotron-3-5-super-vl-120b-p",
+      "configurations": 1,
+      "contract_sha256": "a2931c2135770680c454bb1cc02955e5afd4d93b9a7e26503532d8d780fedb93",
+      "pricing_sha256": "8ab648bf12441a0a00cc461c8cd5827ca8b2be37f071fed90dc9bc4b2299583c",
+      "capabilities_sha256": "e4c1e5d040ee932cec2ecb334d4ce05598b486e8ab423c512baedad889631bf8",
+      "privacy_sha256": "498a1eaf3b67e4744191d7e7ecce6eb4e857b5324a21d7a0d954e6682922967a"
+    },
+    {
+      "type": "text",
+      "id": "qwen-2-5-7b-instruct-tee-p",
+      "configurations": 1,
+      "contract_sha256": "2a2ca5c464bddc984a3e7e375e0b8cec0653597838f944150817e5c5ce55cc89",
+      "pricing_sha256": "014430bee28129ac8d4c2348f398e039d7ff39c49905c0dcb599ad56d6af1147",
+      "capabilities_sha256": "71a9c78b18a1b2c926d5560046e8ff1dbb1a43a3ea0db3631de659440ce80b49",
+      "privacy_sha256": "157fc2702bd4bd21adbb998555236459e08cae6f28ce675e45fe1d0508745b49"
+    },
+    {
+      "type": "text",
+      "id": "qwen-3-5-27b-tee-p",
+      "configurations": 1,
+      "contract_sha256": "5d5dd5f3cf175791b57d0cc64051e848e3d8a13f48d022fd551d266838234c8d",
+      "pricing_sha256": "01b3f4dd22ff77c9b279fa4e1f2a27086cac13efc23b497dcf137456d8929f51",
+      "capabilities_sha256": "2f4d0bf7d8b497ec25c78cd8148f5adfa41fb2b3f267ccc0950491aa178994e6",
+      "privacy_sha256": "157fc2702bd4bd21adbb998555236459e08cae6f28ce675e45fe1d0508745b49"
+    },
+    {
+      "type": "text",
+      "id": "qwen-3-6-27b-tee-p",
+      "configurations": 1,
+      "contract_sha256": "c3ed17f1cdf046a59e287ba64d4ebc3b08d97298a74e7282c857d226dece5c7e",
+      "pricing_sha256": "db9bb3319f042287d4b731a6ef87d86198af776f1a92378be1acffd020b9e05b",
+      "capabilities_sha256": "1ae1b3ddb7d49bef3e8e7856606e4300f4b21f92437b5d39420ff61a3a990504",
+      "privacy_sha256": "157fc2702bd4bd21adbb998555236459e08cae6f28ce675e45fe1d0508745b49"
+    },
+    {
+      "type": "text",
+      "id": "qwen-3-7-flash",
+      "configurations": 1,
+      "contract_sha256": "474365b582dd56189c3687f2e4d8f64c4765bd81faab00fbd11f5955d056e056",
+      "pricing_sha256": "6702c5365e490a5a3fa4d2ac4ce08d0d1ef9923c21dfed044ebd919d10b61489",
+      "capabilities_sha256": "03afc8cb8e2a0d1773db24625371b1f70f56f0e95cb4012b3f5f1093fff9b540",
+      "privacy_sha256": "d9246c58ca745a84d2ede5ebe96b457180752578588157623bb762e07e5e5202"
+    },
+    {
+      "type": "text",
+      "id": "qwen-3-7-plus",
+      "configurations": 1,
+      "contract_sha256": "5afb387eed54219203efbbaa519218973a0ee40a39a2b50bd098993e2a9d9d44",
+      "pricing_sha256": "e599acb24a70f79b60ea36820ddece5a1379e271ba921b9351336add7c5411f5",
+      "capabilities_sha256": "03afc8cb8e2a0d1773db24625371b1f70f56f0e95cb4012b3f5f1093fff9b540",
+      "privacy_sha256": "d9246c58ca745a84d2ede5ebe96b457180752578588157623bb762e07e5e5202"
+    },
+    {
+      "type": "text",
+      "id": "qwen-3-8-27b",
+      "configurations": 1,
+      "contract_sha256": "132868ab188f92e38c8a734e7f7483737ca15204da5073a6e7d9c50db77ceffe",
+      "pricing_sha256": "e77ed5cfb3d8a094e76783f033670f20b20bc8482a16b1585ac88c5013f4f490",
+      "capabilities_sha256": "f48d3420079bd8d3700cad42d9702a77fc15625d15506b720e48da4852154b93",
+      "privacy_sha256": "d9246c58ca745a84d2ede5ebe96b457180752578588157623bb762e07e5e5202"
+    },
+    {
+      "type": "text",
+      "id": "qwen-3-8-27b-tee-u-p",
+      "configurations": 1,
+      "contract_sha256": "f93e5b366055e098aebcd016edc9e79fb189496c92bdc8d0609d6eb06e6bed7f",
+      "pricing_sha256": "d29d40b906272ea44ac2c36331fc9080a913c1657292d962380354788986633b",
+      "capabilities_sha256": "cd0d48d2ad732d63ff116eb62b99cd8b76e1b2e8b9b0506a199e75713335589b",
+      "privacy_sha256": "3bfaee6e9833e0ee2f6736ca543c0fdd40308a7bba62297a96803d45e220c489"
+    },
+    {
+      "type": "text",
+      "id": "qwen-4-max",
+      "configurations": 1,
+      "contract_sha256": "b09939c5c3ca990be6edcef758fff3e61ade8d1580eeb65c31561c54d0882a83",
+      "pricing_sha256": "8c670e7d1eebf43253d1dfc631bcd5d47f76a9b22537c2dd71ad0e74ecee34a1",
+      "capabilities_sha256": "93e1caf7759347abb9ff906ac2bbeaca0689f4ba4b107777b0c8eb5d721ea892",
+      "privacy_sha256": "d9246c58ca745a84d2ede5ebe96b457180752578588157623bb762e07e5e5202"
+    },
+    {
+      "type": "text",
+      "id": "qwen-flash-character",
+      "configurations": 1,
+      "contract_sha256": "6ebb7d2016b2c3efba32283b316b7308bfa2061da09852c88f6735112f9ef71e",
+      "pricing_sha256": "cc9db7b99f765d1a9678f1ae501a160ba342a7f0175e4da92809f13612a40234",
+      "capabilities_sha256": "e6468c11feaa8893834c987f48591eb4d07df8fe97ad8151749d4e728fc4aee8",
+      "privacy_sha256": "d9246c58ca745a84d2ede5ebe96b457180752578588157623bb762e07e5e5202"
+    },
+    {
+      "type": "text",
+      "id": "qwen-max",
+      "configurations": 1,
+      "contract_sha256": "1f1b5eaf48be03f4691bc5b83a2e487c8040559ebc93b2c3467bef1526a3b63b",
+      "pricing_sha256": "6dfba11d5f839e72db0119f650519b0bce32168893422bdf3a0d63ea1cb755f7",
+      "capabilities_sha256": "c68f37d734967a30add842cdd5d30c693a8790fb5cb29a5cf0e167668fce3b27",
+      "privacy_sha256": "d9246c58ca745a84d2ede5ebe96b457180752578588157623bb762e07e5e5202"
+    },
+    {
+      "type": "text",
+      "id": "qwen-mt-flash",
+      "configurations": 1,
+      "contract_sha256": "5941a3c3b4d95a5998b8d160bf78deecd42f0957bf9fb27794de787139111f1d",
+      "pricing_sha256": "905b45f9bbd30fc3b3a8c73d282b1e0a3cd61303b348eba06a85d4af3ab26581",
+      "capabilities_sha256": "3143fa54fb2f9c66c151906abf463eda076aa0a84136d2742e5418eff2a4857f",
+      "privacy_sha256": "d9246c58ca745a84d2ede5ebe96b457180752578588157623bb762e07e5e5202"
+    },
+    {
+      "type": "text",
+      "id": "qwen-mt-lite",
+      "configurations": 1,
+      "contract_sha256": "82d36700474f836756a04e91d27d4fd7d46de31e0b98e4c08ad4191727157796",
+      "pricing_sha256": "4c19d9c2f9a2825cc30acc0248654118c09dd2ab73f5365c89802551b713bcda",
+      "capabilities_sha256": "3143fa54fb2f9c66c151906abf463eda076aa0a84136d2742e5418eff2a4857f",
+      "privacy_sha256": "d9246c58ca745a84d2ede5ebe96b457180752578588157623bb762e07e5e5202"
+    },
+    {
+      "type": "text",
+      "id": "qwen-plus-character",
+      "configurations": 1,
+      "contract_sha256": "b72b7a7cec2e83a661f89ea3663ffae7baf17c88b0de33f2e72eccdd0fbfbcdc",
+      "pricing_sha256": "84f13a8b6170c8046c20ac7ac6ab50804dbe057af568d45a059fc064e56601dc",
+      "capabilities_sha256": "e6468c11feaa8893834c987f48591eb4d07df8fe97ad8151749d4e728fc4aee8",
+      "privacy_sha256": "d9246c58ca745a84d2ede5ebe96b457180752578588157623bb762e07e5e5202"
+    },
+    {
+      "type": "text",
+      "id": "qwen-vl-ocr",
+      "configurations": 1,
+      "contract_sha256": "7ab9583f3177493170eaf1286250f6eb7ac72ebebe348c484535d04a2b6764ab",
+      "pricing_sha256": "670ae3f5aec30e408c7058d3355d3b2bc925b37e5c39b1d5d885b1261b3e0c61",
+      "capabilities_sha256": "06539530f725df6c4dddfcfcef1c6bd3869a524cf98e991cd58eab71b32e4dc5",
+      "privacy_sha256": "d9246c58ca745a84d2ede5ebe96b457180752578588157623bb762e07e5e5202"
+    },
+    {
+      "type": "text",
+      "id": "qwen3-coder-flash",
+      "configurations": 1,
+      "contract_sha256": "fc2f9678e1b82c754fb8ed2ff495ebf64e2ed47eb64b7f109d4333e08e77c559",
+      "pricing_sha256": "c78e457368dfbc81a5d9cddd965d9e362e3015ab27659534cfa164857558bd1d",
+      "capabilities_sha256": "a804216e8075081f6284402817674763aedc3f4d7fa08c4617e5e7417ab3341e",
+      "privacy_sha256": "d9246c58ca745a84d2ede5ebe96b457180752578588157623bb762e07e5e5202"
+    },
+    {
+      "type": "text",
+      "id": "seed-2-0-lite",
+      "configurations": 1,
+      "contract_sha256": "d7628acfd5021b3aae4bbc49281a963666eb1f97d06faf75169794e51e918591",
+      "pricing_sha256": "57e29470ac07b24cbec6e9694b04f2ec5069cdb71a80a7e52734d758e3246563",
+      "capabilities_sha256": "2eff56f51ef7b3af7c876f92a0031e35e256119b2cfc600548675c435f3c4870",
+      "privacy_sha256": "d9246c58ca745a84d2ede5ebe96b457180752578588157623bb762e07e5e5202"
+    },
+    {
+      "type": "text",
+      "id": "seed-2-0-mini",
+      "configurations": 1,
+      "contract_sha256": "988d171d7147b7da54894b830c80212a1b1a0f8dde7a91717fb0a4e140abcfc6",
+      "pricing_sha256": "218d0c8bdae03508f0bc8c0e5718147273fd89456efed5e49a722842617f1f65",
+      "capabilities_sha256": "2eff56f51ef7b3af7c876f92a0031e35e256119b2cfc600548675c435f3c4870",
+      "privacy_sha256": "d9246c58ca745a84d2ede5ebe96b457180752578588157623bb762e07e5e5202"
+    },
+    {
+      "type": "text",
+      "id": "seed-2-0-pro",
+      "configurations": 1,
+      "contract_sha256": "7870786ff25ccaa38682aec930633234382d33a048b1936a8b13754cec3591ad",
+      "pricing_sha256": "6fe78961c946087d5d0b904dde6fdb9c015a0d15a08acfbaa0dfee90971f3ebb",
+      "capabilities_sha256": "2eff56f51ef7b3af7c876f92a0031e35e256119b2cfc600548675c435f3c4870",
+      "privacy_sha256": "d9246c58ca745a84d2ede5ebe96b457180752578588157623bb762e07e5e5202"
+    },
+    {
+      "type": "text",
+      "id": "seed-2-1-turbo",
+      "configurations": 1,
+      "contract_sha256": "5f1a0f274bf47e4d9176713bbf56aac57cdfb0a42f682444d4fb0e87c1de1c52",
+      "pricing_sha256": "8285968a8391bdc04b8d149a851d7ec75f0e863f86b887cc51914128bce1a157",
+      "capabilities_sha256": "699c9e76386137fd48244594f3d504bd0c5525d279a61b92e51e1655ccf7feaa",
+      "privacy_sha256": "d9246c58ca745a84d2ede5ebe96b457180752578588157623bb762e07e5e5202"
+    },
+    {
+      "type": "translation",
+      "id": "seed-translation-u",
+      "configurations": 1,
+      "contract_sha256": "b1bd5ee62c395de72381ec3853c5e8d99a3d8822f2d27640cd29a4058ffe4987",
+      "pricing_sha256": "557909fb9cdccc88e645ab1973ca1e89d3761e34e0ffcebe144c81014ac9ddda",
+      "capabilities_sha256": "933171b526d9563100aac5ec5e9907e114213c32dbc2bc8d52f94b73d172e0f7",
+      "privacy_sha256": "c74e1183b9b09944a8052e5d67ba1dc84bfa09cc7f704668e6bc33961a79cbd1"
+    },
+    {
+      "type": "video",
+      "id": "flashvsr-u",
+      "configurations": 4,
+      "contract_sha256": "a27aaeffb591214c83cca96ccade9254d0f67dbe3a71343f4fe24550d2115695",
+      "pricing_sha256": "a73c6e62d560595e5bb2a5a362343dc7c9a9187b62bcaeccc3cb86856abdc3e3",
+      "capabilities_sha256": "0af0db928e32045d6ba162243370cc8e12d03d39be51c55851b12997d94556b4",
+      "privacy_sha256": "9d981f98aef0d65f1443fe26b28cbb15056820291d7547ec4dd9fa059d9b6d15"
+    },
+    {
+      "type": "video",
+      "id": "gemini-omni-flash-1-2",
+      "configurations": 12,
+      "contract_sha256": "563d96a2a700b8ab4159532bf0ce9ad0591fe06e6b9774b1af95ad09b968d779",
+      "pricing_sha256": "bb0d72d478fce00443649e60ec6dd78875e709db4a65f476bb07c3a6aff79c1b",
+      "capabilities_sha256": "06f28f04b5e6384d3ab81a99fabaad973f8dcb5c2f2ffecf141190461b8cc212",
+      "privacy_sha256": "cce116d870a9c5640f8f66aaf60343a7ea8fffeb9e25603c4eef6bc7b633f471"
+    },
+    {
+      "type": "video",
+      "id": "gemini-omni-flash-1-2-extend",
+      "configurations": 4,
+      "contract_sha256": "4d2507515d9324a3e0fa9535a26828f4e6babaac92aeec05729b58835c448ad8",
+      "pricing_sha256": "a819448c51d313c4bb13842df9dd2615cc2a90de5c3f52e7d63bab24997bbc16",
+      "capabilities_sha256": "08d18926cbdb579be9264b4a6d86158aa4793d95d2405f571cdc22ff1b2476a5",
+      "privacy_sha256": "069d5cb5720f2646175da5c3531c03f32c14a24d78a7ef47b5f1346e0f50309a"
+    },
+    {
+      "type": "video",
+      "id": "gemini-omni-flash-1-2-reference",
+      "configurations": 8,
+      "contract_sha256": "16659dbc56bb0bb6e29116e632297ad7c54cbfcb904b45136ae70a6da19a856d",
+      "pricing_sha256": "7cc392e8e9d937f51a2233cf33d6e44280e35b06080eeca3a1453954473506aa",
+      "capabilities_sha256": "17f735eb6ec54cb0cb5352e662fbcef1a023a14d6cff3de41b337ecd25ee0d3b",
+      "privacy_sha256": "b7786a13fb4833f2b45d395c635b48ffbb7329e0988ee7bdee7e3434fcdafc13"
+    },
+    {
+      "type": "video",
+      "id": "grok-imagine-video",
+      "configurations": 4,
+      "contract_sha256": "bcea1cecadbb148fdae3df09a8707a21f3f19dbb170b1953f350ca827ef2a967",
+      "pricing_sha256": "8dd8b998c82edea4a06fea1e9e622dec2dd41cbcb11670d2a85cc89fdf2ca807",
+      "capabilities_sha256": "3a2e18c18822b0c3f337d19e1ad3653581193cad0d7670ab6e4ce53669ad244a",
+      "privacy_sha256": "069d5cb5720f2646175da5c3531c03f32c14a24d78a7ef47b5f1346e0f50309a"
+    },
+    {
+      "type": "video",
+      "id": "happyhorse-1-1-i2v-u",
+      "configurations": 3,
+      "contract_sha256": "6e4d361754c3b76439be80d527255704d5505ca5f8ac42de0a604929f5564c5f",
+      "pricing_sha256": "0ad3a6e317cc40c2607daab725fd4cb6bcf5c9298e7c21ceeed89ce5d0423929",
+      "capabilities_sha256": "06b16da95b5de1546bc9926c2af5b785ff1190a252528c5d98d83f49325ccaa7",
+      "privacy_sha256": "de34b70a5b7bde817f855feb100bc2c582eed995a43d754372efcd9afd7a5a58"
+    },
+    {
+      "type": "video",
+      "id": "happywan",
+      "configurations": 9,
+      "contract_sha256": "512911f79b2a0271a1b058241e3f4b60c254fd5d453bbc5a7f6cb8cddec9340c",
+      "pricing_sha256": "26713ce0bb0d236fecb82bacdce172829fd7459873c1018d462b8f11b74b9600",
+      "capabilities_sha256": "4e689501a4df1891a6f6ba708126f15ae5a50e76171d986d00e9544ed074caf2",
+      "privacy_sha256": "9561646d7d85fbe3fb87900af94cb006a530e896e8a93b12e508320aa9ba5e1e"
+    },
+    {
+      "type": "video",
+      "id": "happywan-fhd-turbo-u",
+      "configurations": 4,
+      "contract_sha256": "9ef43da98cbd40888971d06c4e20c1679dec45dfb11afbb485efcbfe6d766990",
+      "pricing_sha256": "528d393a1444f9ff98f2bbfcd1d3c5795db0dc783e315522ba9ebeb3cc4355d5",
+      "capabilities_sha256": "f843af4f4a9fdf8aedf83c55f9fb1c0ac9b139b4b2ea38a0c6b3ea1c0af4ed00",
+      "privacy_sha256": "9d981f98aef0d65f1443fe26b28cbb15056820291d7547ec4dd9fa059d9b6d15"
+    },
+    {
+      "type": "video",
+      "id": "happywan-fhd-u",
+      "configurations": 4,
+      "contract_sha256": "6da6776a1e1f73a3d339046602df8f8a606676e013ad7182dff3246d44c7b968",
+      "pricing_sha256": "699de5ceff444b1c8b9b21e4df4e3baaf2fa0b4543c1c7ed968bb51c99af7061",
+      "capabilities_sha256": "c2f41cd3e7a8104b761b6b70d7580ddbfd6a46b787d5598cffc37018ca09f8a1",
+      "privacy_sha256": "9d981f98aef0d65f1443fe26b28cbb15056820291d7547ec4dd9fa059d9b6d15"
+    },
+    {
+      "type": "video",
+      "id": "happywan-hd-turbo-u",
+      "configurations": 6,
+      "contract_sha256": "b72bf7903d79cc5d00c55adb48f92c1e6a028a447c01f7981b26c34a9ab5ae9e",
+      "pricing_sha256": "6ba580314168aac11e798b16cf21f06aefa66408a2b65b3b9679dc448209bfe7",
+      "capabilities_sha256": "c21d00f8313539cc177cd985f0de9b66065197e95509033c5372cbcb17150016",
+      "privacy_sha256": "c7fd29ce326b615257be816fed70e424b30a006c672d663fe8120b21eeb3e60b"
+    },
+    {
+      "type": "video",
+      "id": "happywan-hd-u",
+      "configurations": 6,
+      "contract_sha256": "f9b88ef40dfcfc9a8b9fcdbcacb6182abf4847c269adeb7c5413dc4e9f6be0a0",
+      "pricing_sha256": "96e0417abb3054d9623e482f3887dfab39e4059b2d2d4065042090c034b17a6c",
+      "capabilities_sha256": "4b5052219c77b3cc0b6291e783f224db3c2f882c17e30396d0a0f1f75f671d15",
+      "privacy_sha256": "c7fd29ce326b615257be816fed70e424b30a006c672d663fe8120b21eeb3e60b"
+    },
+    {
+      "type": "video",
+      "id": "happywan-prime",
+      "configurations": 9,
+      "contract_sha256": "1c6f8c68f00af4314b5d258dd1b9cbe06cebd32692246ee0f37b4017132177e5",
+      "pricing_sha256": "7c81995735c77b1a7973ed4c65976f82b8765c8bc5b6618a41aef371a18d621b",
+      "capabilities_sha256": "fc122750ca2cad96f87a5f4d3b76073b1627b7874b3006e905ba5412c9191f3c",
+      "privacy_sha256": "9561646d7d85fbe3fb87900af94cb006a530e896e8a93b12e508320aa9ba5e1e"
+    },
+    {
+      "type": "video",
+      "id": "happywan-sd-turbo-u",
+      "configurations": 8,
+      "contract_sha256": "980c9d7a50f491c63e4a50a496ebd21c819106678995e965935041239ac436e7",
+      "pricing_sha256": "1caee9e202ed641f1d7ef786a62d457fb2d321b143c0320ed85229be2a3c90e2",
+      "capabilities_sha256": "ba0e47d53cb8f32528ec79ae451ea919273f4786d499bde4b2c98a8925e3c6f7",
+      "privacy_sha256": "3b2e081d2dbf8b2100e0a76036d2f78d3d564443436276fc71fcf19d5666a247"
+    },
+    {
+      "type": "video",
+      "id": "happywan-sd-u",
+      "configurations": 8,
+      "contract_sha256": "e47e3959d9bd3b5db12d94092b44ae04d1950dd90e772715bfba78e51c18ae55",
+      "pricing_sha256": "b69e8f8188d2845f00496a4a4d2565ce9c4b8195d89822489a8153a9f3c8bf2d",
+      "capabilities_sha256": "efcffea1c7ab8348b158040e05ef1a5b792810dc27437c070b058c4578ebca2c",
+      "privacy_sha256": "3b2e081d2dbf8b2100e0a76036d2f78d3d564443436276fc71fcf19d5666a247"
+    },
+    {
+      "type": "video",
+      "id": "happywan-turbo-u",
+      "configurations": 6,
+      "contract_sha256": "827f224d843d24f0eacd96c8786e9e359c329606e99b75f93d806fd421c6a5d3",
+      "pricing_sha256": "be5fb1c7520dff42ac5f122fe4d3797744f16b825bea79eb10a825f65edce13f",
+      "capabilities_sha256": "18e75dd99ec06b76331e3cd0a11c0652650536cc91028e1c8e177db5c38ede85",
+      "privacy_sha256": "c7fd29ce326b615257be816fed70e424b30a006c672d663fe8120b21eeb3e60b"
+    },
+    {
+      "type": "video",
+      "id": "happywan-u",
+      "configurations": 6,
+      "contract_sha256": "e25bbeb53774fdee639df9a1a365b6ac0c15f799c6aedd3a667730fd3f9e05bb",
+      "pricing_sha256": "241602b5075faaca5afff8b88de93afbd959c4d210724ffb7ffc15ca19e36b30",
+      "capabilities_sha256": "731897584f394142ce701d25eb47353badf41e7f2c6cb32415c8bb916be0dcf6",
+      "privacy_sha256": "c7fd29ce326b615257be816fed70e424b30a006c672d663fe8120b21eeb3e60b"
+    },
+    {
+      "type": "video",
+      "id": "heygen-lipsync-precision",
+      "configurations": 1,
+      "contract_sha256": "cb409478883e42e4ede4cc86acab825cc269c81100cd881521fba9fadc68770a",
+      "pricing_sha256": "dd7f406aa21cf93e321ad7d9e11d2b7b884d24c497ef2908a43f87d52b73abdb",
+      "capabilities_sha256": "6aa0e6ccf18f3eb7b1bc103675b24633d28844f047fe9dcb0eb3d4f272fd46bb",
+      "privacy_sha256": "5b9d1fd4b102352dffcdf756ea5b7c0b8c1220358a8a024c2ba7c4525a35e500"
+    },
+    {
+      "type": "video",
+      "id": "kling-4-0",
+      "configurations": 7,
+      "contract_sha256": "60cf1468ac1432dd1eae343ecacd69398e83fdad7d3bd0b796924d6e5e4270f9",
+      "pricing_sha256": "d2d4e158aff32ecb422fd843fc540cdca6a8aaf853498276beee1f8264d978f7",
+      "capabilities_sha256": "e3f5111037c6d0e71535beceabba8e86e481877a49567c77a7d3e247c37bd229",
+      "privacy_sha256": "22b02f33848af7c9998e243a57b33edb41b5d81b7fc60445d74315f086ce69bb"
+    },
+    {
+      "type": "video",
+      "id": "kling-4-0-flash",
+      "configurations": 3,
+      "contract_sha256": "41ba1817cac476a36e73f06c9a627085545105569a1911b2d94ed25a7d2750d4",
+      "pricing_sha256": "0f4dc518e3b44b3ada87fd6072b3be7708e2a7346fc8a92d303547162bdda70d",
+      "capabilities_sha256": "3acfb8c6d582bef4329532e50d574957c512e6470b2202f586271fc3b1f45a0e",
+      "privacy_sha256": "d902d6bf3c9f9631b3670bf378a486898bf823a094eb153ad5b8471eec0f0de8"
+    },
+    {
+      "type": "video",
+      "id": "kling-4-5-preview",
+      "configurations": 4,
+      "contract_sha256": "f9efdc7b30b7285bfc56534466fb83b90860148ffccafd9310a56125e223e89f",
+      "pricing_sha256": "b8a860d2aabaa330cca47e35a177d159ae890917ac423fe93c12e0980f467fe8",
+      "capabilities_sha256": "bbe089fbc671e5a36257591861c9fb870b2a6e676836a386ece0ec0ef9f552c7",
+      "privacy_sha256": "069d5cb5720f2646175da5c3531c03f32c14a24d78a7ef47b5f1346e0f50309a"
+    },
+    {
+      "type": "video",
+      "id": "kling-lipsync",
+      "configurations": 1,
+      "contract_sha256": "9d5bb6b3289736b27236e25908e44a3e5aa0e41eddf33d3ffa73e801fa3529ed",
+      "pricing_sha256": "df65ebc51f4e191e43138db71128e71d9040f9e27b97ce2b177f2456f8d74f44",
+      "capabilities_sha256": "927d187dbfd34bcec7b5a95cdbd0657c058a32c8a207584fc38ec3878a6aa936",
+      "privacy_sha256": "5b9d1fd4b102352dffcdf756ea5b7c0b8c1220358a8a024c2ba7c4525a35e500"
+    },
+    {
+      "type": "video",
+      "id": "latentsync",
+      "configurations": 1,
+      "contract_sha256": "9d0da19eeeb6547a5e818acb587e4ea7aed3ee802e6353f178240906e7b13888",
+      "pricing_sha256": "39f0c58e4519e0a072f3ed0a1a70af848c12ee97cb1e8d2e562507bf4d2f0be2",
+      "capabilities_sha256": "97c0aeacc28539c37a1d1bd161d8e0cf5b0b011250afadc8b3c18ff18d804220",
+      "privacy_sha256": "5b9d1fd4b102352dffcdf756ea5b7c0b8c1220358a8a024c2ba7c4525a35e500"
+    },
+    {
+      "type": "video",
+      "id": "ltx-2-3-distilled",
+      "configurations": 9,
+      "contract_sha256": "2e7c83885dc88a8be5c69c9b15c3f804315d483054288e1033ba30ab214fd07c",
+      "pricing_sha256": "bb3822341c69c4f2585f0714c618fe080371f4969423aa52b5c400b32a5b44d6",
+      "capabilities_sha256": "d22ee008376ac463dbc2cb503d2ff1b6a713f6e41a4ef3fdcbacd85b415add36",
+      "privacy_sha256": "9561646d7d85fbe3fb87900af94cb006a530e896e8a93b12e508320aa9ba5e1e"
+    },
+    {
+      "type": "video",
+      "id": "magi-2",
+      "configurations": 2,
+      "contract_sha256": "4c1149880956d2d74da080dfdd377dd55a1b26eca5474d666aca809adc033266",
+      "pricing_sha256": "50c0f754e5be63075148fb69186d8a4c9e7b1d41eb117bfcb8caf17d1beb33d2",
+      "capabilities_sha256": "d60da4e388713c14d375a944813f6d217e81163ec4b5b199e249fcd5d803ef93",
+      "privacy_sha256": "cfb7839819e860d2e1a99f7c7ffd4f42abd2acabc56fb64a4d94b4ec3b9a74a1"
+    },
+    {
+      "type": "video",
+      "id": "magi-2-reference",
+      "configurations": 1,
+      "contract_sha256": "d88c1689113a168aaeb769975f109a43748d212917995fd86f9de132832d5d03",
+      "pricing_sha256": "12b581d18ca7caaa2a418cca55ea0e089d03c98ec106053884c1da05cc97afb5",
+      "capabilities_sha256": "a9a12a1b046a8952a97c755650c8b5d3c04de06b69706af9cdfc6b76c27d3451",
+      "privacy_sha256": "5b9d1fd4b102352dffcdf756ea5b7c0b8c1220358a8a024c2ba7c4525a35e500"
+    },
+    {
+      "type": "video",
+      "id": "minimax-h3-max",
+      "configurations": 9,
+      "contract_sha256": "4905ffa0ddd19d3ad522be7f73cd28664c78e975da54199ab4979884e43b4040",
+      "pricing_sha256": "0578021e2e513449fbed64bbdaf71d04afd40e8cd438f583c5c9715ea478c567",
+      "capabilities_sha256": "c782ed301be64949118134534c6c5c3a1d12e3e9ae76482d9431bbd8ac524d09",
+      "privacy_sha256": "9561646d7d85fbe3fb87900af94cb006a530e896e8a93b12e508320aa9ba5e1e"
+    },
+    {
+      "type": "video",
+      "id": "minimax-h3-max-extend",
+      "configurations": 4,
+      "contract_sha256": "ec4ad70df60904a4759ab09144afca9a6dbde73339f65257e4320b3b56c42cf6",
+      "pricing_sha256": "c2ae8aefa60284fae162d8f963e5baaa67c15d9cab8e923fbe86a0a33c741fa9",
+      "capabilities_sha256": "6daf0dfe81cb353b6c31dcb0efce2c7da5d25c716370e31dfc66f2e544c894cb",
+      "privacy_sha256": "069d5cb5720f2646175da5c3531c03f32c14a24d78a7ef47b5f1346e0f50309a"
+    },
+    {
+      "type": "video",
+      "id": "minimax-h3-max-p",
+      "configurations": 6,
+      "contract_sha256": "209887ac1a21994dc941c94ac3038a55c8e079a794a3415857864dc0b6991242",
+      "pricing_sha256": "26e255db51224384251891c1c4fbada7288eb46bafbba4b82359781906d69e8e",
+      "capabilities_sha256": "4ff7a26982aeb9d185d482c562b11281dcad92c0debdee0e96c51f3c7fa01bfa",
+      "privacy_sha256": "d947beea796544f488cd55af1f8852177e476923198485082f82f78343602986"
+    },
+    {
+      "type": "video",
+      "id": "minimax-h3-max-recast-u-p",
+      "configurations": 2,
+      "contract_sha256": "3d4345fdf5b384e44c2144e7117aa074ffdecf0a36de53661557e7a960328c94",
+      "pricing_sha256": "8869b0192e80a789aaf8967246d2ee4f38561ecfa08233bb18025d8fc9bdb065",
+      "capabilities_sha256": "874d824e822670b2190848a625d969bcb667061771b597ec255b7d1b377be6a9",
+      "privacy_sha256": "b034c4f1ac98dbac9b3cf844bda4529aeb71a1aacb81339c1bd47d2a3ecfadaf"
+    },
+    {
+      "type": "video",
+      "id": "minimax-h3-max-turbo",
+      "configurations": 9,
+      "contract_sha256": "f942d8e460cca49955988ad0aaff74452a5c86dc58f8b4b7e9c1c363f5e0d5af",
+      "pricing_sha256": "71f10a1dfac11f7b1d8c8c3cefd45d01e53203cbfce8c410c293ba280133cf79",
+      "capabilities_sha256": "8deb0abf2b0fc1e339174e8d748f3b689799fb8c12597a5fcd3a32679aa450fe",
+      "privacy_sha256": "9561646d7d85fbe3fb87900af94cb006a530e896e8a93b12e508320aa9ba5e1e"
+    },
+    {
+      "type": "video",
+      "id": "minimax-h3-max-turbo-extend",
+      "configurations": 4,
+      "contract_sha256": "62d81af7b837267b7fa52f8d091ca8c323dc1bbf6e22caad9444ce28c9c0f298",
+      "pricing_sha256": "a96d0a9a65a309a1b39bccad4bcb917941ef0f796c4804fa9583ed6987a635a9",
+      "capabilities_sha256": "e3612f34f952ad89604f3fb71f7d30c72d316d8084bc32624b13ddd236ed0c9e",
+      "privacy_sha256": "069d5cb5720f2646175da5c3531c03f32c14a24d78a7ef47b5f1346e0f50309a"
+    },
+    {
+      "type": "video",
+      "id": "minimax-h3-max-turbo-p",
+      "configurations": 6,
+      "contract_sha256": "294f2388b24cce501b556d64cacce2c5131158ee2e3a5f9afe73b7a4c22ab2d4",
+      "pricing_sha256": "409191f0cfe88a9bad72764232bcb3111103c561327b239b5ebc59204d43d421",
+      "capabilities_sha256": "57735d52cb1303fe7fe96c8b5cfed7de5e3aaecd9f7518024745f231c130e636",
+      "privacy_sha256": "d947beea796544f488cd55af1f8852177e476923198485082f82f78343602986"
+    },
+    {
+      "type": "video",
+      "id": "muse-video-2",
+      "configurations": 2,
+      "contract_sha256": "f4a514199738976555f4a4e954b566291e122921026f01774a2a6133804de760",
+      "pricing_sha256": "20f47bffa3ccc3bb79fc6fc99b7a0680cf8b3e9815bc74cb8717e837b567a74b",
+      "capabilities_sha256": "21702908683b155e1af44c4cf36dab39a01e6dd63f5be1fde7d6465591028f0e",
+      "privacy_sha256": "cfb7839819e860d2e1a99f7c7ffd4f42abd2acabc56fb64a4d94b4ec3b9a74a1"
+    },
+    {
+      "type": "video",
+      "id": "pixverse-c1",
+      "configurations": 8,
+      "contract_sha256": "bdc156386246674be5cfbb7b06eda19b569de08fd84c529f99cd43fc19c1725e",
+      "pricing_sha256": "75a068c22e7b59822d91f396632fa22331efe8ce3842fb1f92f85e4d0776bc7d",
+      "capabilities_sha256": "d9ff53410ee3ea2d4f93ab8796bfc0f5db62ced4bde7e3faf41334d995578c5c",
+      "privacy_sha256": "b7786a13fb4833f2b45d395c635b48ffbb7329e0988ee7bdee7e3434fcdafc13"
+    },
+    {
+      "type": "video",
+      "id": "pixverse-v5-6",
+      "configurations": 8,
+      "contract_sha256": "fff9669cd343425f31c8259c48d9919c83e1088ff87a4a5cc1f9ac2c0908b099",
+      "pricing_sha256": "d02f5233e3a0ba507641ad4ee8ad5e96c2833a7fa41cacb1a5c0da9646015981",
+      "capabilities_sha256": "0a26f8fed265aa1c05b806d584dbfbd71d6666e7fc45d12f1cdbc0e94997e3b3",
+      "privacy_sha256": "b7786a13fb4833f2b45d395c635b48ffbb7329e0988ee7bdee7e3434fcdafc13"
+    },
+    {
+      "type": "video",
+      "id": "runway-gen-4-5",
+      "configurations": 2,
+      "contract_sha256": "b97df9a182b0ccf5c687af1a6b0d1fe512f7495ecdf1efd815612768502ca859",
+      "pricing_sha256": "e990a80eb1b6e94bee66439398d6d0f514ebf23bf89138992f52b9ed1f2a1655",
+      "capabilities_sha256": "d78667fdc4396673e9ed0a1df578bef78c3985488174e866c98cbc755d59f010",
+      "privacy_sha256": "cfb7839819e860d2e1a99f7c7ffd4f42abd2acabc56fb64a4d94b4ec3b9a74a1"
+    },
+    {
+      "type": "video",
+      "id": "seedance-1-0-pro-fast-u",
+      "configurations": 6,
+      "contract_sha256": "d5b67222b2ea240e6b422070abaa927a1680623c2c031bf8b2ac9bd6084eb11f",
+      "pricing_sha256": "087a9f3b90bfd34a8e8a158d680236be3ed723d562a26a9928e87fc0d4621aa4",
+      "capabilities_sha256": "b788a59393914e7ece38e5398674cb2759c5bc6e7b5b9cee2d27b08c49088706",
+      "privacy_sha256": "80d221efc7bd10b8c8bcf466b48d4771f8e259a53ed8cd22a6e8e644f7503cef"
+    },
+    {
+      "type": "video",
+      "id": "seedance-1-0-pro-u",
+      "configurations": 6,
+      "contract_sha256": "0c499700ebeb1bfd81a733ed4bce9e3b8f10e688a27cf3cff3c8c5f7b5518e59",
+      "pricing_sha256": "3958ea3f25ffab68946cffff78d91633e3b4ffa8ec7b8cb4fcea2a054a34eb6c",
+      "capabilities_sha256": "0c163265009655b669530371fc0b15107a549e939c3a5a0f2e17196da93b5d74",
+      "privacy_sha256": "80d221efc7bd10b8c8bcf466b48d4771f8e259a53ed8cd22a6e8e644f7503cef"
+    },
+    {
+      "type": "video",
+      "id": "seedance-2-0-fast-u",
+      "configurations": 6,
+      "contract_sha256": "5e45194fc9fbf84b2e8c2b362f3514f275a5d1f05a0d326a93fe39c8ba8cf588",
+      "pricing_sha256": "b823cc43a0cf63deb03f7cf58a314c08fecc676550b5b169dd47a155c6025771",
+      "capabilities_sha256": "01257d165eba48880b5de5dc99516556bd17134ce626692463d00212100f69c4",
+      "privacy_sha256": "80d221efc7bd10b8c8bcf466b48d4771f8e259a53ed8cd22a6e8e644f7503cef"
+    },
+    {
+      "type": "video",
+      "id": "seedance-2-0-mini-u",
+      "configurations": 6,
+      "contract_sha256": "adcde0f9842e0f0c8f62dbaadaefffe2691904e3de92ead9444c68c9664deea7",
+      "pricing_sha256": "304ae8bce5f4e0927ea09bc7037b02f1d6b81490bc5de1ab80c6dbb87a5b1905",
+      "capabilities_sha256": "cfb1166ad064e51a6f43c5455943f160ff701690e02019b948e8a2d6d53d41e2",
+      "privacy_sha256": "80d221efc7bd10b8c8bcf466b48d4771f8e259a53ed8cd22a6e8e644f7503cef"
+    },
+    {
+      "type": "video",
+      "id": "seedance-2-0-u",
+      "configurations": 12,
+      "contract_sha256": "2d6dc3456d2a319d5043890df805e1a012233a8df264e0e1ab4720275317ae1a",
+      "pricing_sha256": "2a524911e2c05e6877c3faa5a9595e394646d6d0597dc442192d788880c0b749",
+      "capabilities_sha256": "9b031cf58130af5657b383206895238d5b47f8b7ce15d3f657bcda334183926a",
+      "privacy_sha256": "49d5c085053c1e1ed8fc2edac9abbfa23e121f69a04f25fcc56c5011d3a77244"
+    },
+    {
+      "type": "video",
+      "id": "seedance-2-5-flash-u",
+      "configurations": 6,
+      "contract_sha256": "6ff7a84e4ef81420d08e2591f63e51de7c5529f3cb465f0ec36c79ec90dcf17d",
+      "pricing_sha256": "f3d31d18706f49a0a4d9782ed1dfe97374ed4e797b1f8ac50930c12747d472bf",
+      "capabilities_sha256": "1252265489d48323e6f6160eb1411d17b0587d5fae3324b2810d6121cf25baba",
+      "privacy_sha256": "80d221efc7bd10b8c8bcf466b48d4771f8e259a53ed8cd22a6e8e644f7503cef"
+    },
+    {
+      "type": "video",
+      "id": "seedance-2-5-u",
+      "configurations": 12,
+      "contract_sha256": "3d8f9363a10f42904025de7fef987e54afc78e1006ad133b8261270f563c3e18",
+      "pricing_sha256": "4dbbd56d5499ca63154274807041fd6b8008c3e305e0d134308773fd382c5496",
+      "capabilities_sha256": "c7bedc58f75ffff51cc3b7c386321afeac544500246d51d5d1422c19d007edbe",
+      "privacy_sha256": "49d5c085053c1e1ed8fc2edac9abbfa23e121f69a04f25fcc56c5011d3a77244"
+    },
+    {
+      "type": "video",
+      "id": "seedance-2-6-u",
+      "configurations": 9,
+      "contract_sha256": "d319028e319a14a49918e1c2401d52a92ad3bc6f0f3a139f8e0aad673a3e7672",
+      "pricing_sha256": "56c1afc0b647d1862886ae881633e2535eb9bcfdd5f80a0b25727aa57a2f69a1",
+      "capabilities_sha256": "ddd10db786e0901f77dbfa3088e86b6ad56eeb3cd4f476d4487e3aabb9f3491d",
+      "privacy_sha256": "c9b54e9e7d97c603fc84c2d2104436e3ed76d95866de218e4cb23997ec885bdf"
+    },
+    {
+      "type": "video",
+      "id": "sync-lipsync-2-pro",
+      "configurations": 1,
+      "contract_sha256": "6fc732e6ec697aeb27078d55d176c813c6d2851842f87cb8bd249def2f0b6fd1",
+      "pricing_sha256": "d2b98ec257f7f48d6a2d5adc57fbb79af66dcbed600a4d5f45aa9abb85c6833a",
+      "capabilities_sha256": "6aa0e6ccf18f3eb7b1bc103675b24633d28844f047fe9dcb0eb3d4f272fd46bb",
+      "privacy_sha256": "5b9d1fd4b102352dffcdf756ea5b7c0b8c1220358a8a024c2ba7c4525a35e500"
+    },
+    {
+      "type": "video",
+      "id": "sync-lipsync-3",
+      "configurations": 1,
+      "contract_sha256": "087888ec46cf83dd02a504659baa697135ed7fe77d9cf97580adf45d15e5a312",
+      "pricing_sha256": "4240846e5a677fb2b2dcc1c356c34a24ae31598f404ec63bfb1b4e63cea130e6",
+      "capabilities_sha256": "6aa0e6ccf18f3eb7b1bc103675b24633d28844f047fe9dcb0eb3d4f272fd46bb",
+      "privacy_sha256": "5b9d1fd4b102352dffcdf756ea5b7c0b8c1220358a8a024c2ba7c4525a35e500"
+    },
+    {
+      "type": "video",
+      "id": "topaz-video-upscale",
+      "configurations": 1,
+      "contract_sha256": "c7f11f643bd718526fd7dacac9610473214e98af59c2381af818b02d7f3cb289",
+      "pricing_sha256": "424936b18a782b384d8d93d71883fdc88dd85e75a76a47ebf36cfac3024a58c1",
+      "capabilities_sha256": "54d50c3b03d99b3f201c4577817d72de7abb826640ec48270fa8f19ef0729159",
+      "privacy_sha256": "5b9d1fd4b102352dffcdf756ea5b7c0b8c1220358a8a024c2ba7c4525a35e500"
+    },
+    {
+      "type": "video",
+      "id": "veed-lipsync-2",
+      "configurations": 1,
+      "contract_sha256": "0f0117ea0230052d8fccb542c34df7fef8b99a10081f0f92424f4d31b86729a8",
+      "pricing_sha256": "f745047285267bbb7afaf5fea54e5aa458a1767bed73fa6662729360e3c29621",
+      "capabilities_sha256": "6aa0e6ccf18f3eb7b1bc103675b24633d28844f047fe9dcb0eb3d4f272fd46bb",
+      "privacy_sha256": "5b9d1fd4b102352dffcdf756ea5b7c0b8c1220358a8a024c2ba7c4525a35e500"
+    },
+    {
+      "type": "video",
+      "id": "veo-3-1",
+      "configurations": 7,
+      "contract_sha256": "4fe7345d64c2590a676fae3d83a809dc56bbf0c665f8560e6f2a7d1eab73a098",
+      "pricing_sha256": "8c50bb461e3050a272511d240cbe6fd7eacad2c3fbbe5603644da4b9a0c87b05",
+      "capabilities_sha256": "1a28225612bb10222ae8be707e57369761c0708ec7a6f6321f0e0cae4bcf1bf8",
+      "privacy_sha256": "22b02f33848af7c9998e243a57b33edb41b5d81b7fc60445d74315f086ce69bb"
+    },
+    {
+      "type": "video",
+      "id": "veo-3-1-fast",
+      "configurations": 7,
+      "contract_sha256": "a8e72db64f3a46085ff9910b11e94593a044f2590f15d1a5f46aeb51b269c26b",
+      "pricing_sha256": "f1b18d29e9eee67bccba69715cb0e1fbfee0ce14ebf144ba690a1cd1839f9291",
+      "capabilities_sha256": "7ac1b6b9e0c9d92f9637b446078bac20e1debf835f0a62902e4daee4cf818473",
+      "privacy_sha256": "22b02f33848af7c9998e243a57b33edb41b5d81b7fc60445d74315f086ce69bb"
+    },
+    {
+      "type": "video",
+      "id": "veo-3-1-fast-first-last-frame",
+      "configurations": 3,
+      "contract_sha256": "efda2cdfa00e7e07aef47e3fdff6ffe010156eec698b756fae0e97976c21fb20",
+      "pricing_sha256": "c956b504423ea60c60507603c33da350844cc4ef2292ca3319dba50e7e93a655",
+      "capabilities_sha256": "bc089a5682aef6dfff53b09ee58f7b6cdfea473654330695de8f280404cd5b93",
+      "privacy_sha256": "d902d6bf3c9f9631b3670bf378a486898bf823a094eb153ad5b8471eec0f0de8"
+    },
+    {
+      "type": "video",
+      "id": "veo-3-1-fast-reference",
+      "configurations": 3,
+      "contract_sha256": "c2dbcedae41965b68d0f6bca6e44843568275974e0e81ae74f78e4cb5b17c8e2",
+      "pricing_sha256": "3f1f4f40f387a92d8e55016ffcb878b6c8d9f158a3547ac0234fb513c9101af4",
+      "capabilities_sha256": "c49aeb61afa6a14054341aea7dfef66f4b958f339f218e06478f643e83c1359e",
+      "privacy_sha256": "d902d6bf3c9f9631b3670bf378a486898bf823a094eb153ad5b8471eec0f0de8"
+    },
+    {
+      "type": "video",
+      "id": "veo-3-1-first-last-frame",
+      "configurations": 3,
+      "contract_sha256": "dbeb56762c8e736eaad9f147bb4138ed7ff778c440ee9714b9a1a02731c2e02b",
+      "pricing_sha256": "4a969b6dc84230d7c97a2eb681d93613380a2fd4e9d0a60c5af9bdec374f999e",
+      "capabilities_sha256": "a680155ef98dcc087700f73b578c052c333066ff85e57e67049a700ce1fa8460",
+      "privacy_sha256": "d902d6bf3c9f9631b3670bf378a486898bf823a094eb153ad5b8471eec0f0de8"
+    },
+    {
+      "type": "video",
+      "id": "veo-3-1-reference",
+      "configurations": 3,
+      "contract_sha256": "461745f2963bc2982b6993bb495cbbaa9906256754e52a7f8ab8efc60cf8d9d8",
+      "pricing_sha256": "63174797edb0095915414d34efb8035f42703f1e2b2e0bd97965f1ff7af7c1f1",
+      "capabilities_sha256": "c49aeb61afa6a14054341aea7dfef66f4b958f339f218e06478f643e83c1359e",
+      "privacy_sha256": "d902d6bf3c9f9631b3670bf378a486898bf823a094eb153ad5b8471eec0f0de8"
+    },
+    {
+      "type": "video",
+      "id": "wan-2-2-i2v-pro-u",
+      "configurations": 2,
+      "contract_sha256": "72319bada2ddf2f6a4a67210a710909cd7500d82ca5e4f86dabf09f47f8b627e",
+      "pricing_sha256": "adb9a188318bc655736032ff7c1b9f9dc9f984fd18c402cf59332c3f0468408a",
+      "capabilities_sha256": "aa79af2fdb9ca1bdb6bb88248026c12db449f826075b4a69f837305da40dfede",
+      "privacy_sha256": "30b9ba3a4327bdec0904cbdb40029c25ee9da7a3ce2226b277a69d45f31f43e9"
+    },
+    {
+      "type": "video",
+      "id": "wan-2-5-i2v-preview-u",
+      "configurations": 3,
+      "contract_sha256": "7735af05e838b16a035eb8dbc7cc830d493c13ad95105084f1fc7360d7181161",
+      "pricing_sha256": "55da31c8d7fe7b16fa33be1ad9f2167b7fe1957f4fcddb6eb2bc5e137d02c619",
+      "capabilities_sha256": "ce15cbacafc21bb620e5e4b608d498f4d58fbb820fd459abc97a11e89506f571",
+      "privacy_sha256": "de34b70a5b7bde817f855feb100bc2c582eed995a43d754372efcd9afd7a5a58"
+    },
+    {
+      "type": "video",
+      "id": "wan-2-6-i2v-flash-u",
+      "configurations": 2,
+      "contract_sha256": "26166e84b8a5e106c89561a6f2d7497971ff68cab3985c2daa305535ad6378d9",
+      "pricing_sha256": "9e8cd341b2c3b56655a8b21f3f618caa34b949b6a67013e27d7aecb75073d57b",
+      "capabilities_sha256": "1aef94a3c4dc0baa6360d0bd2ce8b0b6a635ff09bf07b7e0899c852d4cb4a4ed",
+      "privacy_sha256": "30b9ba3a4327bdec0904cbdb40029c25ee9da7a3ce2226b277a69d45f31f43e9"
+    },
+    {
+      "type": "video",
+      "id": "wan-2-7-i2v",
+      "configurations": 4,
+      "contract_sha256": "8e0e4836c0948c989129e53577f6bc3dd20053cd53ef1507fce00c10f0782331",
+      "pricing_sha256": "3371d9c48bbc33ba928ccbdc0cff07d9b29a031940027f779bd5f570370b8aac",
+      "capabilities_sha256": "39471cb0187e369aa444a4ab2fb905faead1b8d03207ae4c99b5eeb550297207",
+      "privacy_sha256": "069d5cb5720f2646175da5c3531c03f32c14a24d78a7ef47b5f1346e0f50309a"
+    },
+    {
+      "type": "video",
+      "id": "wan-2-7-r2v",
+      "configurations": 4,
+      "contract_sha256": "d9e6828c28c7a6507dcb6ef4fc8562d89b96e63311fd552646e4573cd752153e",
+      "pricing_sha256": "a7a5f9d52037eab15c04fff4a1645cc47e7e8f7a663ed3858ac3a0c62830eaf1",
+      "capabilities_sha256": "9d55cc560b009b7429ba00a50a60b6c1d390970f8cb1c0b237bb317046923058",
+      "privacy_sha256": "069d5cb5720f2646175da5c3531c03f32c14a24d78a7ef47b5f1346e0f50309a"
+    },
+    {
+      "type": "video",
+      "id": "wan-2-7-r2v-video",
+      "configurations": 2,
+      "contract_sha256": "2509dfa36962b75f9a1abce0eb039637e75fb2262abdcd4c1ce458faca079818",
+      "pricing_sha256": "920ab1377fa7b992777ffcb6a95e2d8a5a8fbdf0412c9f657163b7c584478b58",
+      "capabilities_sha256": "945e58e9cac07bf3609f390781b5c355f0b5dc7374fd199ca58ba964e12eed0d",
+      "privacy_sha256": "cfb7839819e860d2e1a99f7c7ffd4f42abd2acabc56fb64a4d94b4ec3b9a74a1"
+    },
+    {
+      "type": "video",
+      "id": "wan-2-7-t2v",
+      "configurations": 2,
+      "contract_sha256": "f49c84611539ae1c20738097770e8970f62c4f639916da3029817f2ac943ce0b",
+      "pricing_sha256": "9e8cd341b2c3b56655a8b21f3f618caa34b949b6a67013e27d7aecb75073d57b",
+      "capabilities_sha256": "4012aabdcc3e1c743bcfc41d47b1818732880533d1d5803f4e73df681d994c9d",
+      "privacy_sha256": "cfb7839819e860d2e1a99f7c7ffd4f42abd2acabc56fb64a4d94b4ec3b9a74a1"
+    },
+    {
+      "type": "video",
+      "id": "wan-2-7-videoedit",
+      "configurations": 2,
+      "contract_sha256": "ea28faa5b6883344f517b666a678a39c4417bda3736b3b5982e606129af9b2e0",
+      "pricing_sha256": "805936b112025a69c16bad3f85328feecbf5ad6d719272bfee843683755e743e",
+      "capabilities_sha256": "205bfff7753f982104c1f11a77ddecc1bb5b1e8b3fc95f3478eb2bb3241180c4",
+      "privacy_sha256": "cfb7839819e860d2e1a99f7c7ffd4f42abd2acabc56fb64a4d94b4ec3b9a74a1"
+    },
+    {
+      "type": "video",
+      "id": "wan-3-0-video-fhd-turbo-u",
+      "configurations": 4,
+      "contract_sha256": "4c0dcde929d0f0cde8c3014b95120a03827d15db71d4d531ea2c797e0e273791",
+      "pricing_sha256": "131684032cc7fbc7c56e22023db8e59b1ae06e4d4f403d1d555cd65e485dffc1",
+      "capabilities_sha256": "2b93b4564f3ae204e7cc6345bedec0a231fa62feff944ac9a393462580183409",
+      "privacy_sha256": "9d981f98aef0d65f1443fe26b28cbb15056820291d7547ec4dd9fa059d9b6d15"
+    },
+    {
+      "type": "video",
+      "id": "wan-3-0-video-fhd-u",
+      "configurations": 4,
+      "contract_sha256": "c289acd44621c67a839c42d523bcb8d7f8a36cde466a3584f97ace91ba86d065",
+      "pricing_sha256": "699de5ceff444b1c8b9b21e4df4e3baaf2fa0b4543c1c7ed968bb51c99af7061",
+      "capabilities_sha256": "faa7041cdd9fa3cd76b35079a6f17db6d4adfee3acfc9bb34a6d56e5d147044d",
+      "privacy_sha256": "9d981f98aef0d65f1443fe26b28cbb15056820291d7547ec4dd9fa059d9b6d15"
+    },
+    {
+      "type": "video",
+      "id": "wan-3-0-video-hd-turbo-u",
+      "configurations": 6,
+      "contract_sha256": "ccd7a2745f653dbfc5c3ba8732764cda7c531318557d2ecd05e8f40027df1cc7",
+      "pricing_sha256": "62923f1e942327ef94efc2eecd6d943a823c59777094d9a3b7fa73548c452101",
+      "capabilities_sha256": "7fbb3c9efaf56b6adf6518a36db4994eaafc018c36ff1563dfa93be2246526e5",
+      "privacy_sha256": "c7fd29ce326b615257be816fed70e424b30a006c672d663fe8120b21eeb3e60b"
+    },
+    {
+      "type": "video",
+      "id": "wan-3-0-video-hd-u",
+      "configurations": 6,
+      "contract_sha256": "f810365c26ff92137d595b418f2850b718a1f76a9c74f65a942ae4d967c2f7f3",
+      "pricing_sha256": "96e0417abb3054d9623e482f3887dfab39e4059b2d2d4065042090c034b17a6c",
+      "capabilities_sha256": "23897e8efd07956746c29cad40a9578bc9ddf26e021da3f3bdfad96c7168a08f",
+      "privacy_sha256": "c7fd29ce326b615257be816fed70e424b30a006c672d663fe8120b21eeb3e60b"
+    },
+    {
+      "type": "video",
+      "id": "wan-3-0-video-prime",
+      "configurations": 6,
+      "contract_sha256": "ff95cda3c5fb40b14444138c9ccc75b8fc8f3887d30ebfca526ef6e40891727e",
+      "pricing_sha256": "e4e342ff5532bdb6e0c22fb71abb1b157432f967c341c42f3f9917c225a2ec05",
+      "capabilities_sha256": "fe7650e7aa5d58edd60ea8edbe4435a50be29fcd281c7e8c9a3d20b6fd70c2d5",
+      "privacy_sha256": "c9f0084e89c9c7ad83bd22b76c947e078d4a3d2ac9f3e8b80e8e021f7b56998e"
+    },
+    {
+      "type": "video",
+      "id": "wan-3-0-video-prime-pro-u",
+      "configurations": 8,
+      "contract_sha256": "2dbf70724aab21ebd8c794606e6262d3830220e7a21d1f7b447f4b447cfa2c41",
+      "pricing_sha256": "ce3001641ba9b7c539a66d23971ccbce18e12c83a0d4088161be0edce0aa3821",
+      "capabilities_sha256": "b434514d0302a841f59f00c0f96d7427ecc3871a7578b138f1d4cf99c47ee367",
+      "privacy_sha256": "3b2e081d2dbf8b2100e0a76036d2f78d3d564443436276fc71fcf19d5666a247"
+    },
+    {
+      "type": "video",
+      "id": "wan-3-0-video-prime-u",
+      "configurations": 6,
+      "contract_sha256": "954af1ca05d1e072ea25eb93ebb5add11f98ca893b227c331b5e4c24257f0946",
+      "pricing_sha256": "e4e342ff5532bdb6e0c22fb71abb1b157432f967c341c42f3f9917c225a2ec05",
+      "capabilities_sha256": "cf9a0392ea68cda0f9333ead0b96cf5a3c32586151e7f12d688baec14bbd3080",
+      "privacy_sha256": "c7fd29ce326b615257be816fed70e424b30a006c672d663fe8120b21eeb3e60b"
+    },
+    {
+      "type": "video",
+      "id": "wan-3-0-video-pro-u",
+      "configurations": 8,
+      "contract_sha256": "28d7b342f1d270aeddab7e865a8b574d927e544608eb995c865ac17676f5cc8b",
+      "pricing_sha256": "b69e8f8188d2845f00496a4a4d2565ce9c4b8195d89822489a8153a9f3c8bf2d",
+      "capabilities_sha256": "1d48fcbfea7bc33cd01c436e20da690f26421bd6589118f4d1ee72bcd4b41ce5",
+      "privacy_sha256": "3b2e081d2dbf8b2100e0a76036d2f78d3d564443436276fc71fcf19d5666a247"
+    },
+    {
+      "type": "video",
+      "id": "wan-3-0-video-u",
+      "configurations": 6,
+      "contract_sha256": "5a1c934cd0deec84b7f36c36ffd3df0375f6060f5f33b06664c96191c5c554b7",
+      "pricing_sha256": "161731a80f2ec4a67313fa13f5fd0271342a1242628ac2f2cac4e40ba4eb532d",
+      "capabilities_sha256": "82db742b0e4c161209e69c6fcff72c5becfd82cbe825a9fed84cbe38fb629d3e",
+      "privacy_sha256": "c7fd29ce326b615257be816fed70e424b30a006c672d663fe8120b21eeb3e60b"
+    },
+    {
+      "type": "video",
+      "id": "wan-animate-u",
+      "configurations": 2,
+      "contract_sha256": "c5eb0f8efe1af2787d79e032abbdecbc891a5174b792a9e72685626da78382b7",
+      "pricing_sha256": "69e08a077650e595f90d571eb400b309bc6e4c6a1c26364b0ed4fa75897b199d",
+      "capabilities_sha256": "a3376613ee1f6deca951522e3f7f4371c1ec21a2495dfb0bd7443920d30b71f6",
+      "privacy_sha256": "30b9ba3a4327bdec0904cbdb40029c25ee9da7a3ce2226b277a69d45f31f43e9"
+    }
+  ],
+  "documented_quote_configurations": [
+    {
+      "id": "seedance-2-5-u",
+      "capability": "t2v",
+      "resolution": "720p",
+      "parameters": {
+        "aspect_ratio": {
+          "values": [
+            "16:9",
+            "9:16",
+            "1:1",
+            "4:3",
+            "3:4",
+            "21:9"
+          ],
+          "default": "16:9"
+        },
+        "audio": {
+          "values": [
+            true,
+            false
+          ],
+          "default": true
+        }
+      },
+      "pricing": {
+        "billing": "per_video_duration_tier",
+        "unit": "microUSD/video",
+        "duration_rounding": "ceil"
+      },
+      "durations": [
+        {
+          "duration_seconds": 5,
+          "price_credits": "135",
+          "price_microusd": "1350000"
+        },
+        {
+          "duration_seconds": 10,
+          "price_credits": "269",
+          "price_microusd": "2690000"
+        }
+      ]
+    },
+    {
+      "id": "seedance-2-5-flash-u",
+      "capability": "t2v",
+      "resolution": "720p",
+      "parameters": {
+        "aspect_ratio": {
+          "values": [
+            "16:9",
+            "9:16",
+            "1:1",
+            "4:3",
+            "3:4",
+            "21:9"
+          ],
+          "default": "16:9"
+        },
+        "audio": {
+          "values": [
+            true,
+            false
+          ],
+          "default": true
+        }
+      },
+      "pricing": {
+        "billing": "per_video_duration_tier",
+        "unit": "microUSD/video",
+        "duration_rounding": "ceil"
+      },
+      "durations": [
+        {
+          "duration_seconds": 5,
+          "price_credits": "89",
+          "price_microusd": "890000"
+        },
+        {
+          "duration_seconds": 10,
+          "price_credits": "176",
+          "price_microusd": "1760000"
+        }
+      ]
+    }
+  ]
+}
