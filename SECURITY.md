@@ -2,7 +2,7 @@
 
 Do not disclose API keys, OAuth tokens, private prompts, personal media or unredacted account information in issues or pull requests.
 
-For a private report, use [GitHub's private vulnerability reporting](https://github.com/fabledodo/askdodo-skills/security/advisories/new) if it is enabled for this repository. If GitHub says private reporting is unavailable, contact the repository owner through a private channel you already trust; do not post exploit details or secrets in a public issue. No dedicated security email or response-time guarantee is claimed here.
+For a private report, use [GitHub's private vulnerability reporting](https://github.com/askdodo-ai/askdodo-skills/security/advisories/new) if it is enabled for this repository. If GitHub says private reporting is unavailable, contact the repository owner through a private channel you already trust; do not post exploit details or secrets in a public issue. No dedicated security email or response-time guarantee is claimed here.
 
 Include the affected source commit, client/version, minimal redacted reproduction, expected behavior and impact. If a credential has leaked, revoke or rotate it in its issuing service; deleting a file from the latest commit does not remove Git history.
 

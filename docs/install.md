@@ -7,8 +7,8 @@ Choose a direct skill installation or a plugin installation. Installing both can
 From the destination project, use GitHub directly:
 
 ```sh
-npx skills add fabledodo/askdodo-skills --list
-npx skills add fabledodo/askdodo-skills --skill askdodo-video-cost -a codex claude-code
+npx skills add askdodo-ai/askdodo-skills --list
+npx skills add askdodo-ai/askdodo-skills --skill askdodo-video-cost -a codex claude-code
 ```
 
 Choose a single target or `-a cursor` as appropriate. Replace the skill name with `'*'` to install the pack. Review npm download, destination and overwrite prompts. See [the README](../README.md#install-from-a-local-checkout) for local paths, personal scope, manual copies, refresh and safe removal of shared files. Direct invocation is `$askdodo-video-cost` in Codex and `/askdodo-video-cost` in Claude Code.
@@ -18,7 +18,7 @@ Choose a single target or `-a cursor` as appropriate. Replace the skill name wit
 Inside Claude Code:
 
 ```text
-/plugin marketplace add fabledodo/askdodo-skills
+/plugin marketplace add askdodo-ai/askdodo-skills
 /plugin install askdodo@askdodo-skills
 ```
 
@@ -42,7 +42,7 @@ codex plugin list
 codex plugin add askdodo@askdodo-skills
 ```
 
-For remote distribution, replace the local path with `fabledodo/askdodo-skills --ref main`; pin a reviewed Git ref when reproducibility matters. Client support and directory availability differ by surface/version. Check `codex plugin --help`; direct Skills CLI installation above is a fallback when plugin commands are absent.
+For remote distribution, replace the local path with `askdodo-ai/askdodo-skills --ref main`; pin a reviewed Git ref when reproducibility matters. Client support and directory availability differ by surface/version. Check `codex plugin --help`; direct Skills CLI installation above is a fallback when plugin commands are absent.
 
 Review changes before `codex plugin marketplace upgrade askdodo-skills`. To remove, use `codex plugin remove askdodo@askdodo-skills`, then `codex plugin marketplace remove askdodo-skills` if you no longer need the source. Removing the source alone is not a substitute for checking installed-plugin status. See [OpenAI plugin packaging and local marketplaces](https://developers.openai.com/plugins/build/plugins).
 
@@ -52,7 +52,7 @@ The package supplies `.cursor-plugin/plugin.json`, explicit `skills: "./skills/"
 
 For local plugin authoring, use your client's documented local-plugin folder or add-plugin controls with the reviewed repository root. A typical local-plugin location is `~/.cursor/plugins/local/askdodo/`; copy the complete reviewed repository there only when you deliberately want a personal plugin, preserving `.cursor-plugin/`, `skills/`, `rules/` and `assets/`. Reload the client and inspect the plugin's inventory. Remove that exact directory if it was a manual copy; uninstall through the UI if it was installed through the UI. We do not claim this package has been submitted to or approved by a public client marketplace.
 
-If plugin loading is unavailable, use `npx skills add fabledodo/askdodo-skills --skill askdodo-video-cost -a cursor` or copy a complete skill directory into the client's supported skill discovery path. See [the current plugin format documentation](https://cursor.com/docs/plugins/building); this URL currently redirects to the vendor's Grok Build documentation while retaining `.cursor-plugin/plugin.json` compatibility.
+If plugin loading is unavailable, use `npx skills add askdodo-ai/askdodo-skills --skill askdodo-video-cost -a cursor` or copy a complete skill directory into the client's supported skill discovery path. See [the current plugin format documentation](https://cursor.com/docs/plugins/building); this URL currently redirects to the vendor's Grok Build documentation while retaining `.cursor-plugin/plugin.json` compatibility.
 
 ## Locate an installed skill
 

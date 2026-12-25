@@ -5,8 +5,8 @@
   "author": {
     "name": "fabledodo"
   },
-  "homepage": "https://github.com/fabledodo/askdodo-skills",
-  "repository": "https://github.com/fabledodo/askdodo-skills",
+  "homepage": "https://github.com/askdodo-ai/askdodo-skills",
+  "repository": "https://github.com/askdodo-ai/askdodo-skills",
   "skills": "./skills/",
   "rules": "./rules/",
   "logo": "assets/askdodo-app-icon.svg",

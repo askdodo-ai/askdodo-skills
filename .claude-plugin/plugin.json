@@ -5,8 +5,8 @@
   "author": {
     "name": "fabledodo"
   },
-  "homepage": "https://github.com/fabledodo/askdodo-skills",
-  "repository": "https://github.com/fabledodo/askdodo-skills",
+  "homepage": "https://github.com/askdodo-ai/askdodo-skills",
+  "repository": "https://github.com/askdodo-ai/askdodo-skills",
   "icon": "./assets/askdodo-app-icon.png",
   "skills": "./skills/",
   "license": "MIT"

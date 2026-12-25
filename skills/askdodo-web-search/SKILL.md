@@ -86,7 +86,7 @@ texts = [part['text'] for item in result.get('output', []) for part in item.get(
 # Inspect calls, their status/action/sources and text annotations before making claims.
 ```
 
-Use [**askdodo-responses**](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-responses) for streaming and tool history. If absent, the request above and the public operation guide provide a standalone REST implementation. Neither Responses `max_output_tokens` nor upstream search hints is a whole-task spending cap.
+Use [**askdodo-responses**](https://github.com/askdodo-ai/askdodo-skills/tree/main/skills/askdodo-responses) for streaming and tool history. If absent, the request above and the public operation guide provide a standalone REST implementation. Neither Responses `max_output_tokens` nor upstream search hints is a whole-task spending cap.
 
 ## Verify and bound the result
 
@@ -94,4 +94,4 @@ Preserve structured content and tool results/citations rather than stripping eve
 
 400: check route/tool capability, confidential-model restriction, tool type and body. 401/402/403: fix account state via public controls. Messages busy/restarting may return 529; inspect retry headers and bound retries. Streaming uses Anthropic event framing including `event: error` after HTTP 200. Responses streams use `response.completed`, `response.incomplete` and `response.failed`; require a terminal event and preserve partial results. Text requests are not deduplicated: inspect Usage after uncertain outcomes or `x-should-retry: false`, rather than automatic replay.
 
-Use [**askdodo-chat**](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-chat), [**askdodo-models**](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-models), [**askdodo-billing**](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-billing) and [**askdodo-troubleshooting**](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-troubleshooting) when installed. If absent, the [operation guide](https://askdodo.com/askdodo-api/overview/) plus current text catalog above provide the REST fallback. Report route evidence, authorized execution, actual tool evidence and remaining coverage gaps separately.
+Use [**askdodo-chat**](https://github.com/askdodo-ai/askdodo-skills/tree/main/skills/askdodo-chat), [**askdodo-models**](https://github.com/askdodo-ai/askdodo-skills/tree/main/skills/askdodo-models), [**askdodo-billing**](https://github.com/askdodo-ai/askdodo-skills/tree/main/skills/askdodo-billing) and [**askdodo-troubleshooting**](https://github.com/askdodo-ai/askdodo-skills/tree/main/skills/askdodo-troubleshooting) when installed. If absent, the [operation guide](https://askdodo.com/askdodo-api/overview/) plus current text catalog above provide the REST fallback. Report route evidence, authorized execution, actual tool evidence and remaining coverage gaps separately.

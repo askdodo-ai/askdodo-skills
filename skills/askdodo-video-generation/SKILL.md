@@ -108,7 +108,7 @@ Stop at completion, terminal error, expiry or the agreed waiting deadline. A vid
 
 If Askdodo MCP is connected, inspect the runtime tool list and schemas; use only a tool that actually supports the selected operation. Do not guess tool names or assume a free catalog call authorizes generation. The REST examples above remain the fallback.
 
-[askdodo-create-video](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-create-video) for assembly, [askdodo-video-budget](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-video-budget) for project totals, [askdodo-video-cost](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-video-cost) for exact text-only estimates, and [askdodo-explainer-video](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-explainer-video) for narration-led production. Navigate by installed skill name; no sibling installation is required.
+[askdodo-create-video](https://github.com/askdodo-ai/askdodo-skills/tree/main/skills/askdodo-create-video) for assembly, [askdodo-video-budget](https://github.com/askdodo-ai/askdodo-skills/tree/main/skills/askdodo-video-budget) for project totals, [askdodo-video-cost](https://github.com/askdodo-ai/askdodo-skills/tree/main/skills/askdodo-video-cost) for exact text-only estimates, and [askdodo-explainer-video](https://github.com/askdodo-ai/askdodo-skills/tree/main/skills/askdodo-explainer-video) for narration-led production. Navigate by installed skill name; no sibling installation is required.
 
 ## Implementation reference
 

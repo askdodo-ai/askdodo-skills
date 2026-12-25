@@ -1,14 +1,14 @@
 # Use Askdodo Skills with your agent
 
-Askdodo Skills helps an agent choose exact models, compare current costs and privacy fields, integrate APIs, and deliver image, video and audio projects. It is a collection of instructions and read-only helpers maintained in [fabledodo/askdodo-skills](https://github.com/fabledodo/askdodo-skills), licensed under MIT. Installing it does not create an Askdodo account, configure an inference backend or authorize paid requests.
+Askdodo Skills helps an agent choose exact models, compare current costs and privacy fields, integrate APIs, and deliver image, video and audio projects. It is a collection of instructions and read-only helpers maintained in [askdodo-ai/askdodo-skills](https://github.com/askdodo-ai/askdodo-skills), licensed under MIT. Installing it does not create an Askdodo account, configure an inference backend or authorize paid requests.
 
 ## Start without a key
 
 With your agent client and Node.js/npm installed, run in your destination project:
 
 ```sh
-npx skills add fabledodo/askdodo-skills --list
-npx skills add fabledodo/askdodo-skills --skill askdodo-video-cost -a codex claude-code
+npx skills add askdodo-ai/askdodo-skills --list
+npx skills add askdodo-ai/askdodo-skills --skill askdodo-video-cost -a codex claude-code
 ```
 
 Choose just `-a codex`, `-a claude-code` or `-a cursor` if appropriate. Review the installation prompts. To install all skills, use `--skill '*'`. For plugin packages and manual installation, see the [client installation guide](install.md).

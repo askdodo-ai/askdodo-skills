@@ -13,14 +13,14 @@
 With Node.js/npm and your agent client installed, run from your destination project:
 
 ```sh
-npx skills add fabledodo/askdodo-skills --list
-npx skills add fabledodo/askdodo-skills --skill askdodo-video-cost -a codex claude-code
+npx skills add askdodo-ai/askdodo-skills --list
+npx skills add askdodo-ai/askdodo-skills --skill askdodo-video-cost -a codex claude-code
 ```
 
 Install all 34 skills for both clients:
 
 ```sh
-npx skills add fabledodo/askdodo-skills --skill '*' -a codex claude-code
+npx skills add askdodo-ai/askdodo-skills --skill '*' -a codex claude-code
 ```
 
 Choose one target (`-a codex`, `-a claude-code` or `-a cursor`) if you use a single client. Review destination and overwrite prompts. `npx` may download the Skills CLI package; use `DISABLE_TELEMETRY=1` before `npx` to opt out of its telemetry. Pin a reviewed source commit for reproducible installations. No Askdodo account, API key or MCP connection is needed to install skills or inspect public prices.
@@ -28,14 +28,14 @@ Choose one target (`-a codex`, `-a claude-code` or `-a cursor`) if you use a sin
 **Codex plugin** — run in your shell:
 
 ```sh
-codex plugin marketplace add fabledodo/askdodo-skills --ref main
+codex plugin marketplace add askdodo-ai/askdodo-skills --ref main
 codex plugin add askdodo@askdodo-skills
 ```
 
 **Claude Code plugin** — enter inside Claude Code:
 
 ```text
-/plugin marketplace add fabledodo/askdodo-skills
+/plugin marketplace add askdodo-ai/askdodo-skills
 /plugin install askdodo@askdodo-skills
 ```
 

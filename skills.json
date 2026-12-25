@@ -1,7 +1,7 @@
 {
   "name": "askdodo-skills",
   "version": "0.1.2",
-  "repository": "https://github.com/fabledodo/askdodo-skills",
+  "repository": "https://github.com/askdodo-ai/askdodo-skills",
   "skills": [
     {
       "name": "askdodo-api-keys",

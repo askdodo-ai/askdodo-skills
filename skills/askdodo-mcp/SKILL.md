@@ -9,7 +9,7 @@ Use this skill when the user wants Askdodo's remote MCP connection. Installation
 
 ## Connect deliberately
 
-Explain the selected client configuration scope and ask for any missing connection authorization before writing configuration or initiating OAuth. Preserve existing server entries. The standalone examples below are sufficient; the repository's [optional connection guide](https://github.com/fabledodo/askdodo-skills/blob/main/docs/mcp.md) adds lifecycle and client details.
+Explain the selected client configuration scope and ask for any missing connection authorization before writing configuration or initiating OAuth. Preserve existing server entries. The standalone examples below are sufficient; the repository's [optional connection guide](https://github.com/askdodo-ai/askdodo-skills/blob/main/docs/mcp.md) adds lifecycle and client details.
 
 Codex configuration:
 

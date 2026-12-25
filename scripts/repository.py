@@ -46,7 +46,7 @@ def index():
         skills.append(dict(fields, path=str(path.relative_to(ROOT)), resources=[str(p.relative_to(ROOT)) for p in sorted(path.parent.rglob('*')) if p.is_file() and p != path and '__pycache__' not in p.parts and not p.name.startswith('.') and p.suffix not in ('.pyc', '.pyo')]))
     if not skills:
         raise ValueError('No skills found')
-    return {'name': 'askdodo-skills', 'version': (ROOT / 'VERSION').read_text().strip(), 'repository': 'https://github.com/fabledodo/askdodo-skills', 'skills': skills}
+    return {'name': 'askdodo-skills', 'version': (ROOT / 'VERSION').read_text().strip(), 'repository': 'https://github.com/askdodo-ai/askdodo-skills', 'skills': skills}
 
 
 def check_links():
@@ -59,7 +59,7 @@ def check_links():
         for target in re.findall(r'!?\[[^\]]*\]\(([^\s)]+)(?:\s+[^)]*)?\)', text):
             target = target.strip('<>')
             parsed = urlsplit(target)
-            prefixes = ('/fabledodo/askdodo-skills/blob/main/', '/fabledodo/askdodo-skills/tree/main/')
+            prefixes = ('/askdodo-ai/askdodo-skills/blob/main/', '/askdodo-ai/askdodo-skills/tree/main/')
             prefix = next((value for value in prefixes if parsed.path.startswith(value)), None)
             if parsed.hostname == 'github.com' and prefix:
                 local = ROOT / unquote(parsed.path[len(prefix):])

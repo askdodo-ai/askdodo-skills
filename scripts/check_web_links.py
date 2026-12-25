@@ -36,7 +36,7 @@ def main():
             if parts.hostname == 'askdodo.com' and parts.path.rstrip('/') in {'/askdodo-api/keys', '/askdodo-api/usage', '/askdodo-api/connections'}:
                 authenticated.add(url)
                 continue
-            prefixes = ('/fabledodo/askdodo-skills/blob/main/', '/fabledodo/askdodo-skills/tree/main/')
+            prefixes = ('/askdodo-ai/askdodo-skills/blob/main/', '/askdodo-ai/askdodo-skills/tree/main/')
             prefix = next((value for value in prefixes if parts.path.startswith(value)), None)
             if parts.hostname == 'github.com' and prefix:
                 local = ROOT / parts.path[len(prefix):]
