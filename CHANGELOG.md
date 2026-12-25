@@ -3,7 +3,7 @@
 ## 0.1.1 — 2026-12-25
 
 - Keep all 34 discovery descriptions complete within short client previews.
-- Make async audio identifiers, polling states and expiry handling explicit.
+- Make async audio identifiers, polling states and expiry handling explicit; spell out per-1K-character speech billing and per-segment rounding.
 - Clarify executable chat examples and avoid unnecessary paid tool continuations.
 - Explain how to locate project and plugin skill paths before reinstalling.
 
