@@ -14,7 +14,8 @@ from urllib.request import HTTPRedirectHandler, Request, build_opener, urlopen
 
 base = 'https://gateway.askdodo.com/api/v1'
 headers = {'Authorization': 'Bearer ' + os.environ['ASKDODO_API_KEY'],
-           'Content-Type': 'application/json', 'Prefer': 'respond-async'}
+           'Content-Type': 'application/json', 'Prefer': 'respond-async',
+           'User-Agent': 'Askdodo-Skills/1.0', 'Accept': 'application/json'}
 payload = {'model': 'chroma-u-p', 'prompt': 'An original editorial photograph of a ceramic teapot on linen, no text',
            'resolution': '1K', 'response_format': 'url'}
 request = Request(base + '/images/generations', data=json.dumps(payload).encode(), headers=headers)
@@ -40,7 +41,8 @@ while status == 202:
         raise TimeoutError('Still pending; resume the saved job instead of submitting again')
     time.sleep(min(interval(response), max(0, deadline - time.monotonic())))
     query = Request(base + '/images/' + quote(job_id, safe='') + '?response_format=url',
-                    headers={'Authorization': headers['Authorization']})
+                    headers={'Authorization': headers['Authorization'],
+                             'User-Agent': headers['User-Agent'], 'Accept': 'application/json'})
     try:
         with urlopen(query, timeout=120) as response:
             status = response.status

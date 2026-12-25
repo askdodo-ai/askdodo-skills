@@ -21,7 +21,8 @@ if not 0 < len(text) <= 4096:
     raise ValueError('Refresh Chatterbox limit and split the approved script explicitly')
 request = urllib.request.Request('https://gateway.askdodo.com/api/v1/audio/speech',
     data=json.dumps({'model':'chatterbox-hd','input':text,'voice':'Aurora','response_format':'wav'}).encode(),
-    headers={'Authorization':'Bearer '+os.environ['ASKDODO_API_KEY'], 'Content-Type':'application/json'})
+    headers={'Authorization':'Bearer '+os.environ['ASKDODO_API_KEY'], 'Content-Type':'application/json',
+             'User-Agent':'Askdodo-Skills/1.0', 'Accept':'audio/wav'})
 with urllib.request.urlopen(request, timeout=180) as response:
     audio = response.read()
 # Inspect validity/listen before delivery; an HTTPError exits before writing.

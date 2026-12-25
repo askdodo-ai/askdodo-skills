@@ -38,7 +38,8 @@ from urllib.request import Request, urlopen
 body = json.load(open('ticket.json', encoding='utf-8'))
 request = Request('https://gateway.askdodo.com/api/v1/systemone',
     data=json.dumps(body).encode(), headers={'Content-Type': 'application/json',
-    'Authorization': 'Bearer ' + os.environ['ASKDODO_API_KEY']})
+    'Authorization': 'Bearer ' + os.environ['ASKDODO_API_KEY'],
+    'User-Agent': 'Askdodo-Skills/1.0', 'Accept': 'application/json'})
 with urlopen(request, timeout=120) as response:
     result = json.load(response)
 answers = result['answers']

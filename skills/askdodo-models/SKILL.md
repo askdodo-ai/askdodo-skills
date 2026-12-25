@@ -35,9 +35,11 @@ Read-only Python inspection:
 
 ```python
 import json
-from urllib.request import urlopen
+from urllib.request import Request, urlopen
 url = 'https://gateway.askdodo.com/v1/api-models?type=text'
-with urlopen(url, timeout=30) as response:
+request = Request(url, headers={'User-Agent': 'Askdodo-Skills/1.0',
+                                'Accept': 'application/json'})
+with urlopen(request, timeout=30) as response:
     rows = json.load(response)['data']
 for row in rows:
     d = row.get('dodo', {})

@@ -30,7 +30,8 @@ Python equivalent using the standard library:
 import json, os
 from urllib.request import Request, urlopen
 request = Request('https://gateway.askdodo.com/api/v1/rate-limits',
-                  headers={'Authorization': 'Bearer ' + os.environ['ASKDODO_API_KEY']})
+                  headers={'Authorization': 'Bearer ' + os.environ['ASKDODO_API_KEY'],
+                           'User-Agent': 'Askdodo-Skills/1.0', 'Accept': 'application/json'})
 with urlopen(request, timeout=30) as response:
     limits = json.load(response)
 # Consume locally; account details need not be pasted into support messages.

@@ -11,11 +11,12 @@ from urllib.request import Request, urlopen
 
 base = 'https://gateway.askdodo.com/api/v1/audio/generations/'
 job_url = base + quote(os.environ['AUDIO_ID'], safe='')
-headers = {'Authorization': 'Bearer ' + os.environ['ASKDODO_API_KEY']}
+headers = {'Authorization': 'Bearer ' + os.environ['ASKDODO_API_KEY'],
+           'User-Agent': 'Askdodo-Skills/1.0'}
 deadline = time.monotonic() + 1800
 while time.monotonic() < deadline:
     try:
-        with urlopen(Request(job_url, headers=headers), timeout=120) as response:
+        with urlopen(Request(job_url, headers={**headers, 'Accept': 'application/json'}), timeout=120) as response:
             result = json.load(response)
             wait = response.headers.get('Retry-After', '2')
     except HTTPError as error:
@@ -27,7 +28,7 @@ while time.monotonic() < deadline:
             raise
     if result['status'] == 'completed':
         # Same gateway and key, unlike a third-party CDN URL.
-        with urlopen(Request(job_url + '/content', headers=headers), timeout=120) as response:
+        with urlopen(Request(job_url + '/content', headers={**headers, 'Accept': 'application/octet-stream'}), timeout=120) as response:
             output = response.read()
         Path('output.audio').write_bytes(output)
         break
