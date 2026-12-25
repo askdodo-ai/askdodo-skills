@@ -9,11 +9,11 @@ Use the [official migration guide](https://askdodo.com/askdodo-api/guides/migrat
 
 ## Verify the destination
 
-Read the public catalog without credentials:
+Read the public catalog without credentials (this filter requires `jq`; `-e` fails if the model is absent):
 
 ```sh
 curl --fail-with-body -sS 'https://gateway.askdodo.com/v1/api-models?type=text' \
-  | jq '.data[] | select(.id == "glm-5-3") | {id, dodo}'
+  | jq -e '.data[] | select(.id == "glm-5-3") | {id, dodo}'
 ```
 
 `z-ai/glm-5.3` → `glm-5-3` is a documented candidate, not a general prefix-removal rule. Match each current source model to an exact destination ID and verify `chat_completions`, limits, tools, vision and structured output as required. Same-name models do not prove identical deployments or behavior. If no suitable mapping exists, report it before changing traffic.
@@ -30,10 +30,10 @@ Minimal destination body for `POST /api/v1/chat/completions`:
 {"model":"glm-5-3","messages":[{"role":"user","content":"Explain this integration in one sentence."}],"max_tokens":128,"stream":false}
 ```
 
-Send JSON to `https://gateway.askdodo.com/api/v1/chat/completions` with `Authorization: Bearer $ASKDODO_API_KEY` and `Content-Type: application/json`. Recheck the example model before use. Existing OpenAI clients can be reused; disable automatic retries for a controlled initial trial (`max_retries=0` in Python, `maxRetries: 0` in JavaScript). Do not install a nonexistent Askdodo SDK or require MCP.
+Send JSON to `https://gateway.askdodo.com/api/v1/chat/completions` with `Authorization: Bearer $ASKDODO_API_KEY` and `Content-Type: application/json`. Recheck the example model before use. Existing OpenAI clients can be reused; disable automatic retries for a controlled initial trial (`max_retries=0` in Python, `maxRetries: 0` in JavaScript).
 
 ## Verify and retain rollback
 
 Public GETs are free discovery, not authenticated acceptance tests. Review current rates and spending controls before an authorized trial POST, which can spend Credits. Token limits govern output, not total spend. For streams request `stream_options.include_usage` as needed, handle empty-choice chunks and errors after headers, and do not replay interrupted output blindly. Preserve request IDs and inspect Usage after uncertain outcomes. Never log keys or private prompts.
 
-Validate existing relevant local checks without adding tests. Restore the original host, model and its own credential together if rollback is requested. Balances and billing records remain separate. Deliver the concrete diff, feature gaps, rollback steps and validation scope; do not claim paid verification when only metadata was checked.
+Run relevant local checks. Restore the original host, model and its own credential together if rollback is requested. Balances and billing records remain separate. Deliver the concrete diff, feature gaps, rollback steps and validation scope; do not claim paid verification when only metadata was checked.
