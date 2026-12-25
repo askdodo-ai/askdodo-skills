@@ -8,6 +8,7 @@
 - Check migration finish reasons and content; clarify reasoning allowances, temporary upstream errors and uncertain-request recovery.
 - Document limited temporary OAuth/model-discovery acceptance and the observed strict base64 voice-preview handling without claiming universal end-to-end coverage.
 - Keep the earlier version 0.1.0 installation checks clearly separate from later API acceptance.
+- Supply Claude's listing icon as a 512-pixel PNG rendering of the existing original SVG.
 
 ## 0.1.1 — 2026-12-25
 

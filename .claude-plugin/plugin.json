@@ -7,6 +7,7 @@
   },
   "homepage": "https://github.com/fabledodo/askdodo-skills",
   "repository": "https://github.com/fabledodo/askdodo-skills",
+  "icon": "./assets/askdodo-skills.png",
   "skills": "./skills/",
   "license": "MIT"
 }
