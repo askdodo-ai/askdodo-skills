@@ -27,7 +27,7 @@ Remove or explicitly replace OpenRouter `provider`, `models`, `plugins` and `tra
 Minimal destination body for `POST /api/v1/chat/completions`:
 
 ```json
-{"model":"glm-5-3","messages":[{"role":"user","content":"Explain this integration in one sentence."}],"max_tokens":128,"stream":false}
+{"model":"glm-5-3","messages":[{"role":"user","content":"Explain this integration in one sentence."}],"max_tokens":512,"stream":false}
 ```
 
 Send JSON to `https://gateway.askdodo.com/api/v1/chat/completions` with `Authorization: Bearer $ASKDODO_API_KEY` and `Content-Type: application/json`. Recheck the example model before use. Existing OpenAI clients can be reused; disable automatic retries for a controlled initial trial (`max_retries=0` in Python, `maxRetries: 0` in JavaScript).
@@ -49,10 +49,15 @@ client = OpenAI(api_key=os.environ['ASKDODO_API_KEY'],
                 base_url='https://gateway.askdodo.com/api/v1',
                 max_retries=0, timeout=120)
 # Paid-capable; execute only within authorized inference scope.
-result = client.chat.completions.create(model='YOUR_VERIFIED_MODEL_ID',
-    messages=[{'role': 'user', 'content': 'Hello'}], max_tokens=128)
-message, usage = result.choices[0].message, result.usage
+result = client.chat.completions.create(model='glm-5-3',
+    messages=[{'role': 'user', 'content': 'Hello'}], max_tokens=512)
+choice = result.choices[0]
+message, usage = choice.message, result.usage
+if choice.finish_reason != 'stop' or not (message.content or '').strip():
+    raise RuntimeError('Incomplete trial: inspect usage and output; do not automatically resubmit')
 ```
+
+For both examples, require `finish_reason == 'stop'` and nonempty content before accepting the migration. A 2026-12-25 trial with a 128-token allowance returned HTTP 200 with `finish_reason: length` and empty content; 512 succeeded for the checked `glm-5-3` trial. Reasoning also consumes the allowance and can be billed. This limit is not guaranteed to suffice for every prompt or future model configuration. Inspect usage and obtain any additional spend authorization before a larger trial; do not append or resubmit automatically.
 
 Prepare the code/configuration diff first, preserve the old provider configuration for rollback, and run existing local validation without new paid inference by default. For an authorized trial, bound input/output and request count; verify response shape, tool/SSE behavior, usage and final cost. Roll back if a required capability or privacy condition is unmet; a 200 alone is not acceptance. Do not forward old account balances, provider-specific payment/identity settings, keys or unsupported request parameters.
 
