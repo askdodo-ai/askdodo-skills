@@ -3,7 +3,7 @@
   "version": "0.1.2",
   "description": "Independent agent workflows for Askdodo model discovery, cost planning and authorized API work.",
   "author": {
-    "name": "fabledodo"
+    "name": "askdodo-ai"
   },
   "homepage": "https://github.com/askdodo-ai/askdodo-skills",
   "repository": "https://github.com/askdodo-ai/askdodo-skills",
