@@ -1,6 +1,6 @@
 ---
 name: askdodo-audio-speech
-description: Use Askdodo TTS for speech, voice and format selection, or per-segment cost and rounding.
+description: Askdodo TTS, voices and pricing. Round each segment up to whole microUSD before adding costs.
 ---
 
 # Askdodo audio speech
