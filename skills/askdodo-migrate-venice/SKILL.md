@@ -34,3 +34,23 @@ Use `Content-Type: application/json`. Remove `venice_parameters`, Venice model t
 Do not repoint Venice native endpoints blindly. Askdodo image generation/editing uses `/images/generations` and `/images/edits`; HTTP 202 means retain the job ID and query `GET /images/{jobId}`. Video uses a reviewed quote followed by a deliberately authorized `/video/queue`, then `/video/retrieve` with the returned `model` and `queue_id`. Follow current `Retry-After` intervals and terminal states. Retrieve returns JSON containing output URLs and expiry information, not raw video bytes. `/video/complete` acknowledges completion; it does not delete output or change retention. Venice deletion flags do not transfer.
 
 Check exact-route privacy and file retention independently; TEE metadata is not proof of client-side E2EE. Prices, balances and DIEM do not transfer. Public catalogs do not spend Credits; generation POSTs can. Review rates and spending controls before authorized execution, inspect Usage after uncertain outcomes, and avoid duplicate paid submissions. Report feature gaps, rollback instructions and checks actually performed, separating metadata checks from authenticated generation.
+
+## Implement and verify the migration
+
+Use this server-side Python connection with the exact current compatible destination ID; it creates no request until `create` is invoked. Reuse the project's OpenAI dependency:
+
+```python
+import os
+from openai import OpenAI
+client = OpenAI(api_key=os.environ['ASKDODO_API_KEY'],
+                base_url='https://gateway.askdodo.com/api/v1',
+                max_retries=0, timeout=120)
+# Paid-capable; execute only within authorized inference scope.
+result = client.chat.completions.create(model='YOUR_VERIFIED_MODEL_ID',
+    messages=[{'role': 'user', 'content': 'Hello'}], max_tokens=128)
+message, usage = result.choices[0].message, result.usage
+```
+
+Prepare the code/configuration diff first, preserve the old provider configuration for rollback, and run existing local validation without new paid inference by default. For an authorized trial, bound input/output and request count; verify response shape, tool/SSE behavior, usage and final cost. Roll back if a required capability or privacy condition is unmet; a 200 alone is not acceptance. Do not forward old account balances, provider-specific payment/identity settings, keys or unsupported request parameters.
+
+Use [**askdodo-auth**](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-auth), [**askdodo-models**](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-models), [**askdodo-text-routing**](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-text-routing), [**askdodo-chat**](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-chat), [**askdodo-billing**](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-billing) and [**askdodo-troubleshooting**](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-troubleshooting) by name as needed. These are optional; if absent use the public operation guide and direct HTTP in this skill. Keep existing request/job IDs private when recovering uncertain work. A provider migration does not establish general Responses/Codex backend compatibility: inspect the exact route, especially the translation-only Responses route. Return the change, route evidence, unresolved feature gaps, actual checks and rollback steps.

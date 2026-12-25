@@ -31,3 +31,26 @@ For images use `/images/generations` or `/images/edits`; video uses `/video/queu
 Give the exact host, operation, model ID, required environment variable and a minimal request in the user's language. For direct HTTP use `Authorization: Bearer $ASKDODO_API_KEY`; existing OpenAI SDKs accept the raw environment key with a configurable base URL. Keep keys server-side and never request their value in chat, logs or committed files.
 
 State which steps are public reads and which can spend Credits. Review current model rates and key spending controls before any authorized inference; an output-token limit does not cap total cost. For uncertain outcomes, inspect Usage and existing job IDs before resubmitting. Report whether checks were public-only or authenticated, and leave unavailable checks explicit.
+
+## Endpoint and workflow map
+
+OpenAI-compatible operation paths below are relative to `https://gateway.askdodo.com/api/v1`. Protocol compatibility is model-specific: at the 2026-12-25 catalog check, only `seed-translation-u` advertised Responses, and it did not advertise tools. Generic Responses endpoint documentation does not establish general agent or Codex backend support. Installing a skill and replacing a coding tool's inference backend are separate actions.
+
+| Intent | Endpoint | Skill by name |
+| --- | --- | --- |
+| Authentication and key lifecycle | Headers; signed-in `/askdodo-api/keys/` UI | [**askdodo-auth**](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-auth), [**askdodo-api-keys**](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-api-keys) |
+| Discovery / shortlist / ranking | Public `/models`; rich `/v1/api-models` at host root | [**askdodo-models**](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-models), [**askdodo-choose-model**](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-choose-model), [**askdodo-text-routing**](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-text-routing) |
+| Chat, function tools, SSE | `POST /chat/completions` | [**askdodo-chat**](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-chat) |
+| Constrained translation | `POST /responses`, only a verified matching route | [**askdodo-responses**](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-responses) |
+| Web search / page fetch | `POST https://gateway.askdodo.com/anthropic/v1/messages` | [**askdodo-web-search**](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-web-search) |
+| Retrieval vectors | `POST /embeddings`, `/embeddings/multimodal` | [**askdodo-embeddings**](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-embeddings) |
+| Typed classification | `POST /systemone` | [**askdodo-decisions**](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-decisions) |
+| Image generation / editing | `POST /images/generations`, `/images/edits`; `GET /images/{job_id}` | [**askdodo-image-generation**](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-image-generation), [**askdodo-image-editing**](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-image-editing) |
+| Video estimate / generation | `POST /video/quote`, `/video/queue`, `/video/retrieve` | [**askdodo-video-cost**](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-video-cost), [**askdodo-video-generation**](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-video-generation) |
+| Speech / transcription / sound | `POST /audio/speech`, `/audio/transcriptions`, `/audio/generations` | [**askdodo-audio**](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-audio) |
+| Estimate / reconciliation | Public rates; authenticated `GET /billing/balance`, `/billing/usage`, `/billing/usage/{request_id}`, `/billing/usage/summary` | [**askdodo-compare-prices**](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-compare-prices), [**askdodo-billing**](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-billing) |
+| Privacy / recovery | Exact-route metadata; existing IDs and Usage | [**askdodo-privacy**](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-privacy), [**askdodo-troubleshooting**](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-troubleshooting) |
+
+These are optional navigation targets by skill name; no sibling files are required. If absent, follow this skill's public operation guide and category catalog with direct HTTP. For optional OAuth MCP discovery use [**askdodo-mcp**](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-mcp) when installed; REST remains usable without it. Do not assume MCP availability authorizes a paid tool call or replace the user's chosen client.
+
+A useful handoff contains the intended output, source/fetch date, exact model and operation/configuration, capability/privacy evidence, cost assumptions, authorized actions and existing private job/request IDs. An account read needs access authorization; a public catalog lookup does not need a key. Keep secrets and private inputs out of shared handoffs.

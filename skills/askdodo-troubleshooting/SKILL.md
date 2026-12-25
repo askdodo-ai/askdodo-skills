@@ -41,3 +41,17 @@ HTTP 202 is accepted work, not a failed submission. Query an image with `GET /ap
 Text, embeddings, decisions and synchronous audio are not deduplicated. Do not replay uncertain requests automatically. Image/video deduplication is conditional and time-limited; inspect the current guide and Usage before relying on it. `x-should-retry: false` forbids automatic replay even alongside retry headers. A refunded media job can create a new charge if submitted again.
 
 Return the likely cause with evidence, the smallest correction, status of existing work, and what remains unverified. Never claim a refund, successful generation or resolved billing from an HTTP status alone.
+
+## Interpret a sanitized failure
+
+Illustrative error envelope (not captured from a paid request):
+
+```json
+{"error":{"message":"Invalid request parameter","type":"invalid_request_error","code":"unsupported_parameter","param":"web_search_options","category":"invalid_input"}}
+```
+
+For a Chat request with that field, remove the unsupported field and select a verified Messages web-tool route if search is required. Do not change to the current Responses translation model and expect tools. Branch on `category`/`code` and `param`, not the human-readable message. Actual optional fields vary; preserve unknown error fields for local analysis without exposing content.
+
+For reconciliation, [**askdodo-billing**](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-billing) documents authenticated `GET /api/v1/billing/usage/{request_id}`. It sees only the calling key's requests; 404 can also mean the ID belongs to another key. Account-wide Usage UI and key-scoped REST are not interchangeable. An authenticated read requires account access authorization; a public catalog GET does not. [**askdodo-auth**](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-auth) / [**askdodo-api-keys**](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-api-keys) cover 401/expiry/limits, [**askdodo-chat**](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-chat) covers SSE and tools. If unavailable, use the public recovery guide above and signed-in [Usage](https://askdodo.com/askdodo-api/usage/) controls.
+
+For audio generation, `GET /api/v1/audio/generations/{id}` can return HTTP 200 with `status: failed`; inspect `billing_status`. Completed output uses `GET /api/v1/audio/generations/{id}/content` with the same key and expires at the returned `expires_at`. Long transcription uses `GET /api/v1/audio/transcriptions/{id}`, with 202 while processing. Do not confuse HTTP success with task success. Stop bounded polling at a terminal result, expiry or the user's task deadline; preserve the identity for later recovery.

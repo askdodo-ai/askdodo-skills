@@ -37,3 +37,23 @@ Send JSON to `https://gateway.askdodo.com/api/v1/chat/completions` with `Authori
 Public GETs are free discovery, not authenticated acceptance tests. Review current rates and spending controls before an authorized trial POST, which can spend Credits. Token limits govern output, not total spend. For streams request `stream_options.include_usage` as needed, handle empty-choice chunks and errors after headers, and do not replay interrupted output blindly. Preserve request IDs and inspect Usage after uncertain outcomes. Never log keys or private prompts.
 
 Run relevant local checks. Restore the original host, model and its own credential together if rollback is requested. Balances and billing records remain separate. Deliver the concrete diff, feature gaps, rollback steps and validation scope; do not claim paid verification when only metadata was checked.
+
+## Implement and verify the migration
+
+Use this server-side Python connection with the exact current compatible destination ID; it creates no request until `create` is invoked. Reuse the project's OpenAI dependency:
+
+```python
+import os
+from openai import OpenAI
+client = OpenAI(api_key=os.environ['ASKDODO_API_KEY'],
+                base_url='https://gateway.askdodo.com/api/v1',
+                max_retries=0, timeout=120)
+# Paid-capable; execute only within authorized inference scope.
+result = client.chat.completions.create(model='YOUR_VERIFIED_MODEL_ID',
+    messages=[{'role': 'user', 'content': 'Hello'}], max_tokens=128)
+message, usage = result.choices[0].message, result.usage
+```
+
+Prepare the code/configuration diff first, preserve the old provider configuration for rollback, and run existing local validation without new paid inference by default. For an authorized trial, bound input/output and request count; verify response shape, tool/SSE behavior, usage and final cost. Roll back if a required capability or privacy condition is unmet; a 200 alone is not acceptance. Do not forward old account balances, provider-specific payment/identity settings, keys or unsupported request parameters.
+
+Use [**askdodo-auth**](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-auth), [**askdodo-models**](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-models), [**askdodo-text-routing**](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-text-routing), [**askdodo-chat**](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-chat), [**askdodo-billing**](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-billing) and [**askdodo-troubleshooting**](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-troubleshooting) by name as needed. These are optional; if absent use the public operation guide and direct HTTP in this skill. Keep existing request/job IDs private when recovering uncertain work. A provider migration does not establish general Responses/Codex backend compatibility: inspect the exact route, especially the translation-only Responses route. Return the change, route evidence, unresolved feature gaps, actual checks and rollback steps.
