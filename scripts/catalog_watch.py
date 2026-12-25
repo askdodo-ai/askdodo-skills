@@ -5,8 +5,8 @@ import datetime
 import hashlib
 import json
 import re
-import urllib.request
 from pathlib import Path
+from public_http import open_public
 
 SOURCE = 'https://gateway.askdodo.com/v1/api-models?type=all'
 ROOT = Path(__file__).resolve().parents[1]
@@ -27,8 +27,7 @@ def digest(value):
 
 
 def snapshot():
-    request = urllib.request.Request(SOURCE, headers={'Accept': 'application/json', 'User-Agent': 'askdodo-skills-catalog-watch/0.1'})
-    with urllib.request.urlopen(request, timeout=60) as response:
+    with open_public(SOURCE, timeout=60) as response:
         payload = json.load(response)
     if not isinstance(payload, dict) or not isinstance(payload.get('data'), list) or not payload['data']:
         raise ValueError('Public catalog must return a nonempty data array')

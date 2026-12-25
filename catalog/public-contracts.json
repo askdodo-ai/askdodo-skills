@@ -1,0 +1,28 @@
+{
+  "source": "https://askdodo.com/askdodo-api/overview/",
+  "reviewed_at": "2026-12-25",
+  "overview_routes": [
+    "/anthropic/v1/messages",
+    "/audio/generations",
+    "/audio/generations/{id}",
+    "/audio/generations/{id}/content",
+    "/audio/speech",
+    "/audio/transcriptions",
+    "/audio/transcriptions/{id}",
+    "/chat/completions",
+    "/embeddings",
+    "/embeddings/multimodal",
+    "/images/edits",
+    "/images/generations",
+    "/images/{job_id}",
+    "/models",
+    "/responses",
+    "/systemone",
+    "/v1/api-models",
+    "/video/complete",
+    "/video/queue",
+    "/video/quote",
+    "/video/retrieve"
+  ],
+  "note": "Explicit method/path coverage in the public overview; /api/v1 aliases normalize to relative paths, while /anthropic/v1/messages is preserved. Not an exhaustive API specification. No authenticated endpoint is called."
+}

@@ -59,6 +59,13 @@ def check_links():
         for target in re.findall(r'!?\[[^\]]*\]\(([^\s)]+)(?:\s+[^)]*)?\)', text):
             target = target.strip('<>')
             parsed = urlsplit(target)
+            prefixes = ('/fabledodo/askdodo-skills/blob/main/', '/fabledodo/askdodo-skills/tree/main/')
+            prefix = next((value for value in prefixes if parsed.path.startswith(value)), None)
+            if parsed.hostname == 'github.com' and prefix:
+                local = ROOT / unquote(parsed.path[len(prefix):])
+                if not local.exists():
+                    errors.append(f'{path.relative_to(ROOT)}: missing same-repository link {target}')
+                continue
             if parsed.scheme or parsed.netloc or not parsed.path:
                 continue
             resolved = (ROOT if target.startswith('/') else path.parent) / unquote(parsed.path.lstrip('/') if target.startswith('/') else parsed.path)
@@ -88,6 +95,67 @@ def check_manifests():
     return errors
 
 
+def check_safety():
+    """Production packaging guardrails, not a substitute for human code review."""
+    errors = []
+    manifests = [ROOT / p for p in VERSION_FILES]
+    for path in manifests:
+        data = json.loads(path.read_text())
+        def walk(value):
+            if isinstance(value, dict):
+                for key, item in value.items():
+                    if key in {'hooks', 'mcpServers', 'apps'} and item:
+                        errors.append(f'{path.relative_to(ROOT)}: automatic {key} requires explicit package/security review')
+                    walk(item)
+            elif isinstance(value, list):
+                for item in value:
+                    walk(item)
+        walk(data)
+    for filename in ('mcp.json', '.mcp.json', '.app.json'):
+        if (ROOT / filename).exists():
+            errors.append(f'{filename}: default auto-discovered connection requires explicit package/security review; keep optional examples under examples/')
+    if (ROOT / 'hooks').exists() and any((ROOT / 'hooks').rglob('*')):
+        errors.append('Automatic hooks are outside this skills-only package')
+    for path in ROOT.rglob('*'):
+        if not path.is_file() or '.git' in path.parts or '__pycache__' in path.parts:
+            continue
+        if path.suffix not in {'.md', '.mdc', '.py', '.json', '.toml', '.sh', '.yml', '.yaml', '.template'}:
+            continue
+        text = path.read_text()
+        if re.search(r'-----BEGIN (?:RSA |EC |OPENSSH |DSA )?PRIVATE KEY-----', text):
+            errors.append(f'{path.relative_to(ROOT)}: private-key material')
+        if path.parts[len(ROOT.parts):len(ROOT.parts)+1] == ('skills',) and re.search(r'(?:curl|wget)[^\n]*\|\s*(?:sudo\s+)?(?:ba)?sh\b', text.replace('\\\n', ' ')):
+            errors.append(f'{path.relative_to(ROOT)}: remote download piped into a shell')
+        if path.suffix == '.json':
+            try:
+                data = json.loads(text)
+            except ValueError as exc:
+                errors.append(f'{path.relative_to(ROOT)}: invalid JSON: {exc}')
+                continue
+            if isinstance(data, dict) and 'mcpServers' in data:
+                servers = data['mcpServers']
+                if not isinstance(servers, dict):
+                    errors.append(f'{path.relative_to(ROOT)}: invalid MCP configuration')
+                    continue
+                for name, server in servers.items():
+                    if not isinstance(server, dict) or any(key in server for key in ('command', 'args', 'env', 'headers')) or server.get('url') != 'https://gateway.askdodo.com/mcp':
+                        errors.append(f'{path.relative_to(ROOT)}: unreviewed MCP executable, credentials or host ({name})')
+        if path.suffix == '.toml' and '[mcp_servers.' in text:
+            import tomllib
+            for name, server in tomllib.loads(text).get('mcp_servers', {}).items():
+                if set(server) != {'url'} or server['url'] != 'https://gateway.askdodo.com/mcp':
+                    errors.append(f'{path.relative_to(ROOT)}: unreviewed MCP configuration ({name})')
+        if path.suffix == '.py' and path.parent.name == 'scripts' and 'skills' in path.parts:
+            # Bundled helpers are public catalog readers or local arithmetic.
+            for url in re.findall(r'https://[^\s\"\'<>]+', text):
+                parsed = urlsplit(url.rstrip(').,'))
+                if parsed.hostname not in {'gateway.askdodo.com', 'askdodo.com'} or parsed.username or parsed.password:
+                    errors.append(f'{path.relative_to(ROOT)}: helper URL outside reviewed public Askdodo hosts')
+            if re.search(r'(?m)^SOURCE\s*=\s*[\"\'](?!https://gateway\.askdodo\.com/v1/api-models\?type=)', text):
+                errors.append(f'{path.relative_to(ROOT)}: unreviewed automatic fetch source')
+    return errors
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('command', choices=('generate', 'check'))
@@ -98,7 +166,7 @@ def main():
         target.write_text(expected)
         print(f'Generated skills.json ({len(json.loads(expected)["skills"])} skills)')
         return
-    errors = check_links() + check_manifests()
+    errors = check_links() + check_manifests() + check_safety()
     indexed = {skill['name'] for skill in json.loads(expected)['skills']}
     readme = (ROOT / 'README.md').read_text()
     listed = set(re.findall(r'\[([a-z0-9-]+)\]\(skills/[^)]+/SKILL\.md\)', readme))
@@ -110,7 +178,7 @@ def main():
         errors.append('skills.json is stale; run python3 scripts/repository.py generate')
     if errors:
         raise SystemExit('\n'.join(errors))
-    print(f'Offline integrity passed ({len(json.loads(expected)["skills"])} skills): metadata, inventory, local links, manifests, versions')
+    print(f'Offline integrity passed ({len(json.loads(expected)["skills"])} skills): metadata, inventory, local links, manifests, versions, basic packaging safety')
 
 
 if __name__ == '__main__':

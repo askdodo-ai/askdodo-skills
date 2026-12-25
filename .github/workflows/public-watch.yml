@@ -17,6 +17,9 @@ jobs:
           persist-credentials: false
       - name: Compare current public model IDs, capabilities and prices
         run: python3 scripts/catalog_watch.py --output "$RUNNER_TEMP/public-models.json"
+      - name: Compare key public API overview routes
+        if: always()
+        run: python3 scripts/contract_watch.py
       - name: Check public documentation links
         if: always()
         run: python3 scripts/check_web_links.py

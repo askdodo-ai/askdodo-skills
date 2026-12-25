@@ -19,6 +19,12 @@ npx skills add fabledodo/askdodo-skills --list
 npx skills add fabledodo/askdodo-skills --skill askdodo-video-cost -a codex claude-code
 ```
 
+Install all 34 skills for both clients:
+
+```sh
+npx skills add fabledodo/askdodo-skills --skill '*' -a codex claude-code
+```
+
 Choose one target (`-a codex`, `-a claude-code` or `-a cursor`) if you use a single client. To install the complete pack, replace `--skill askdodo-video-cost` with `--skill '*'`. Review destination and overwrite prompts. `npx` may download the Skills CLI package; use `DISABLE_TELEMETRY=1` before `npx` to opt out of its telemetry. Pin a reviewed source commit for reproducible installations. No Askdodo account, API key or MCP connection is needed to install skills or inspect public prices.
 
 For the Claude Code plugin, enter inside Claude Code:
@@ -193,7 +199,7 @@ For **Codex**, run `codex` from that project, or select that project in the app/
 
 For **Claude Code**, run `claude` from that project. Type `/` and look for `askdodo-video-cost`, then select it or type `/askdodo-video-cost`. Project skills load from `.claude/skills`; complete skill folders can be symlinks. Restart if newly installed skills do not appear. See [Claude Code skills](https://code.claude.com/docs/en/skills).
 
-Verified with Skills CLI **1.7.4**: local discovery, single-skill and full-pack project file installation, both-client coexistence, reinstalling changed local sources, and removal in temporary directories. Client versions were read only: Codex CLI **0.146.0**, Claude Code **2.1.340**. Client loading and model responses were not exercised; no model request or paid generation was sent. Check `npx skills --help` and your client version if behavior differs.
+Verified with Skills CLI **1.7.4**: local discovery, single-skill and full-pack project file installation, both-client coexistence, reinstalling changed local sources, and removal in temporary directories. Separately, Codex CLI **0.146.0** and Claude Code **2.1.340** successfully registered the repository marketplace and installed version 0.1.0 in isolated temporary client homes. Codex listed it as enabled; Claude reported all **34 skills** with zero hooks and MCP servers. No model response, OAuth account connection or paid generation was exercised. See [plugin validation scope](docs/install.md#validation-scope). Check `npx skills --help` and your client version if behavior differs.
 
 </details>
 
