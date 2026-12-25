@@ -1,6 +1,8 @@
 # Askdodo Skills
 
-<img src="assets/askdodo-app-icon.svg" alt="Askdodo logo" width="128" height="128">
+<p align="center">
+  <img src="assets/askdodo-app-icon.svg" alt="Askdodo logo" width="128" height="128">
+</p>
 
 **Go from an Askdodo task to a model choice, a budget and a verified deliverable.** Start with a public price check, connect an existing integration, or plan a product photo set and explainer video.
 
