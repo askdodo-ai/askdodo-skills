@@ -1,0 +1,20 @@
+---
+name: askdodo-video-cost
+description: Estimate exact published Askdodo text-to-video duration tiers from the live public video catalog, or identify configurations requiring a quote. Use for model, resolution, audio, aspect ratio and clip-count budgets without generation.
+---
+
+Collect the exact model ID, operation, input kind, resolution, duration, aspect ratio, audio setting, number of clips and reference inputs. This helper covers only `t2v` + `text`, no-reference jobs with explicitly published default aspect/audio settings. Use the full quote workflow for other operations or inputs.
+
+Run from this skill directory with Python 3; the public GET requires no key and spends no Credits:
+
+```sh
+python3 scripts/video_cost.py --model seedance-2-5-u --model seedance-2-5-flash-u --seconds 5 --seconds 10 --resolution 720p --aspect-ratio 16:9 --audio true --clips 1
+```
+
+`--model` and `--seconds` may be repeated, allowing a comparison of multiple independent tiers. The helper matches exact ID, `capability=t2v`, `input_kind=text` and resolution, verifies supported/default aspect/audio values and no required non-text inputs, checks the billing unit/method, then uses exactly one matching `durations[].duration_seconds` price in microUSD. One million microUSD equals USD 1; one Account Credit equals USD 0.01. Multiply a matched per-clip rate by clip count only.
+
+Never extrapolate, interpolate or assume 10 seconds costs twice 5 seconds. Do not pick the first row for an ID: IDs recur across capabilities and resolutions. Supported parameter values are not necessarily matching prices. This helper conservatively returns `quote_required` for nondefault aspect/audio settings, absent audio declarations, missing tiers, reference-required routes and ambiguous or unsupported rows. It does not silently substitute settings. Exit 2 means any combination requires a quote; exit 1 means fetching or interpreting the catalog failed. Do not turn a partial result into a complete total.
+
+For a quote-required combination, follow the current [video pricing and model details](https://askdodo.com/askdodo-api/models/video/) and official API guide with every requested parameter. Keep references, editing and other extra services explicit. A quote or catalog estimate does not lock the future job price. This helper never submits a quote or generation request.
+
+Return exact configurations, independent tier prices, USD/Credits, source and fetch time, plus every unpriced reason. Sources: [live video catalog](https://gateway.askdodo.com/v1/api-models?type=video), [pricing assumptions](https://askdodo.com/askdodo-api/pricing/).
