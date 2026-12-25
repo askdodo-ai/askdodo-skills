@@ -48,7 +48,7 @@ def main():
     if a.asynchronous and row['capability'] != 'stt':
         raise ValueError('--async only selects STT duration limits')
     if billing == 'per_1k_characters' and pricing.get('unit') == 'microUSD/1k_characters':
-        count = len(a.text_file.read_text(encoding='utf-8')) if a.text_file else a.characters
+        count = len(a.text_file.read_bytes().decode('utf-8')) if a.text_file else a.characters
         if count is None or count <= 0 or count > row['max_input_chars']:
             raise ValueError('Provide nonempty TTS characters/text within max_input_chars; split requests explicitly')
         quantity = Decimal(count); billed = rounded(quantity, rule, 'chars'); fee = rate * billed / 1000

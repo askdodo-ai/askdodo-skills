@@ -16,7 +16,7 @@ Python standard-library example after authorization (one paid synchronous call, 
 ```python
 import json, os, urllib.request
 from pathlib import Path
-text = Path('narration.txt').read_text(encoding='utf-8')
+text = Path('narration.txt').read_bytes().decode('utf-8')
 if not 0 < len(text) <= 4096:
     raise ValueError('Refresh Chatterbox limit and split the approved script explicitly')
 request = urllib.request.Request('https://gateway.askdodo.com/api/v1/audio/speech',
@@ -27,6 +27,8 @@ with urllib.request.urlopen(request, timeout=180) as response:
 # Inspect validity/listen before delivery; an HTTPError exits before writing.
 Path('narration.wav').write_bytes(audio)
 ```
+
+Keep the estimated and submitted text identical. The byte decode above preserves original Unicode code points, including both CR and LF in Windows line endings; normalizing line endings changes the billable count and the script. Re-estimate after any intentional text changes.
 
 Measure and listen end to end. Verify pronunciation, omissions, clipping and pauses; compare every chunk to the approved text. Preserve exact voice/settings across chunks and inspect joins. A duration estimate from word count is not a duration guarantee. Deliver actual audio and measured duration, script and settings; track additional takes as paid requests.
 
