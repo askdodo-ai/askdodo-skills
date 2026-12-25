@@ -35,6 +35,12 @@ For an existing OpenAI Python client, configure `base_url="https://gateway.askdo
 
 Messages support the standard roles and text; image content uses `image_url` only with a vision-capable model. Chat `input_audio`, `file`, audio modalities and `web_search_options` are unsupported. Use the documented task endpoint for these requirements. `n` must be 1. Function tools require `type: "function"` and model support; the application executes functions and returns tool results. Gate external actions according to the user's authorization.
 
+## Keep examples executable and request counts explicit
+
+For Python/TypeScript implementations, use the bundled [complete client examples](references/clients.md). Provide the required imports (including Python `os` / `json` when used), client setup, exact model assignment, example tool implementation and argument validation. If a snippet intentionally omits setup, label it as illustrative rather than executable.
+
+Only send a tool-result continuation after the first response actually contains validated `tool_calls` and the authorized application tool has returned its results. With no tool calls, return the first complete answer directly; do not send an unconditional second request. Preserve assistant tool-call IDs and reject unknown tools, malformed arguments and incomplete output. The streaming example is an alternative request mode, not a required third paid call after the tool example. Count and authorize each actual inference request.
+
 ## Streaming and completion
 
 Set `stream: true`; add `--no-buffer` for curl. To request final usage, set `stream_options: {"include_usage": true}`. Parse SSE, ignore comment keepalives, and tolerate chunks with no choices. Handle error events after HTTP 200 as well as initial HTTP failures; partial output can be billable.
