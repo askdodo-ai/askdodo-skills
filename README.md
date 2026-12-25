@@ -4,36 +4,67 @@ Agent skills for choosing Askdodo models, checking costs and privacy, migrating 
 
 These are instructions for your agent. They do not install an Askdodo SDK, provision an account, or make API requests by themselves.
 
-## Install from a local clone
+## Connect Codex or Claude Code
 
-Requirements: a local checkout of this repository, an agent that supports skills, and Node.js/npm for the optional [Skills CLI](https://github.com/vercel-labs/skills). The commands below use Codex as the target agent. The CLI may download its own npm package; installing these instructions does not require an Askdodo API key.
+You need the client installed and signed in, a local clone of this repository, and Node.js/npm if using the optional [Skills CLI](https://github.com/vercel-labs/skills). No Askdodo SDK, MCP server or API key is needed to install or discover these skills. Client authentication is separate from Askdodo authentication.
 
-From the checkout root, discover the skills without installing anything:
+The examples use an existing local clone, such as `$HOME/src/askdodo-skills`; replace it with your clone's actual path. Run installation commands from the **destination project**, not from the skills checkout:
 
 ```sh
-npx skills add . --list
+ASKDODO_SKILLS_SOURCE="$HOME/src/askdodo-skills"
+cd "$HOME/src/your-project"
+
+# Discover all 13 skills without installing.
+npx skills add "$ASKDODO_SKILLS_SOURCE" --list
+
+# Choose ONE client, or use the two-client command below.
+npx skills add "$ASKDODO_SKILLS_SOURCE" --skill askdodo-video-cost -a codex
+npx skills add "$ASKDODO_SKILLS_SOURCE" --skill askdodo-video-cost -a claude-code
+
+# Both clients in this project.
+npx skills add "$ASKDODO_SKILLS_SOURCE" --skill askdodo-video-cost -a codex claude-code
+
+# Or install all 13 for both clients. Keep '*' quoted.
+npx skills add "$ASKDODO_SKILLS_SOURCE" --skill '*' -a codex claude-code
 ```
 
-Install into the project where you want to use them. Keep the absolute source path before changing directories; replace the destination with your actual project:
+Review destination and overwrite prompts before confirming. `codex` and `claude-code` are **Skills CLI target IDs**, not interchangeable client command names. The CLI may download its npm package; set `DISABLE_TELEMETRY=1` before `npx` to opt out of its telemetry.
+
+### Project or personal installation
+
+| Client | Skills CLI target | Project discovery directory | Personal discovery directory |
+| --- | --- | --- | --- |
+| Codex | `-a codex` | `<your-project>/.agents/skills/` | `~/.agents/skills/` |
+| Claude Code | `-a claude-code` | `<your-project>/.claude/skills/` | `~/.claude/skills/` |
+
+These are the default paths. Claude Code's personal path can change with `CLAUDE_CONFIG_DIR`. Project scope is the default; add `--global` deliberately to install for your user across projects, for example:
 
 ```sh
-# Run this line from the askdodo-skills checkout root.
-ASKDODO_SKILLS_SOURCE="$PWD"
-cd /absolute/path/to/your-project
+npx skills add "$ASKDODO_SKILLS_SOURCE" --skill askdodo-video-cost -a codex claude-code --global
+npx skills list -a codex claude-code --global
+```
 
-# Install one skill for Codex in this project.
-npx skills add "$ASKDODO_SKILLS_SOURCE" --skill askdodo-chat -a codex
+With the CLI's default symlink mode, the actual skill files live in `.agents/skills/<name>/`, and Claude Code gets a `.claude/skills/<name>` link to them. Both clients can share those files. The CLI copies the local source into this installation; changing the source checkout alone does not refresh it. `--copy` uses separate client copies instead. Inspect the CLI summary and actual paths, especially before removing a shared installation.
 
-# Or install all 13 skills for Codex in this project.
-npx skills add "$ASKDODO_SKILLS_SOURCE" --skill '*' -a codex
+For manual setup without npm, copy one **complete** `skills/askdodo-…` directory to the relevant discovery directory in the table. Preserve `SKILL.md`, `references/` and `scripts/` where present. Back up existing customizations before replacing a folder. Cloning this repository alone does not put its `skills/` directory on either client's discovery path.
 
-# Inspect the resulting project installation.
+### Open the destination project and verify
+
+Check the installed files from the same destination project:
+
+```sh
 npx skills list -a codex
+npx skills list -a claude-code
+ls -ld .agents/skills/askdodo-video-cost .claude/skills/askdodo-video-cost
 ```
 
-Review the CLI's destination and overwrite prompts. These commands use project scope; `--global` is a separate, deliberate choice. For another supported agent, select its CLI identifier instead of `codex`. Reload your agent session if the new skills do not appear.
+The `ls` example assumes both clients were installed in default symlink mode. CLI listing confirms files and links, not that a running client has loaded the instructions.
 
-For manual installation, copy one complete `skills/askdodo-…` folder into the skill directory documented by your agent. Preserve its `SKILL.md` and any references. Do not overwrite an existing local customization without retaining a copy.
+For **Codex**, run `codex` from that project, or select that project in the app/IDE. In the CLI, use `/skills` or type `$` to find `askdodo-video-cost`. Repository discovery scans `.agents/skills` from the working directory up to the repository root, and follows skill symlinks. Restart Codex if a new skill does not appear. See [Codex skill discovery and invocation](https://developers.openai.com/codex/skills/).
+
+For **Claude Code**, run `claude` from that project. Type `/` and look for `askdodo-video-cost`, then select it or type `/askdodo-video-cost`. Project skills load from `.claude/skills`; complete skill folders can be symlinks. Restart if newly installed skills do not appear. See [Claude Code skills](https://code.claude.com/docs/en/skills).
+
+The commands and filesystem behavior were checked with Skills CLI **1.7.4**, Codex CLI **0.146.0** and Claude Code **2.1.340**. Discovery, project installs and removal were verified in temporary directories; no model session or paid generation was run. Check `npx skills --help` and your client version if behavior differs.
 
 ## Skills
 
@@ -55,19 +86,25 @@ For manual installation, copy one complete `skills/askdodo-…` folder into the 
 
 ## Try a task
 
-Invoke the installed skill by name in an agent that supports `$skill-name`, or describe the task naturally:
+Use the syntax for your client. These prompts request a public catalog estimate, without generation.
+
+**Codex prompt** (enter inside Codex, not your shell):
 
 ```text
-Use $askdodo-choose-model to find a text model with function tools.
-Check the current public catalog and explain the tradeoffs. Do not generate.
-
-Use $askdodo-video-cost to compare Seedance 2.5 and 2.5 Flash at 5 and 10
-seconds: text-to-video, 720p, 16:9, audio on, no references, one clip per
-configuration. State exact IDs, billing units, source and lookup date.
-
-Use $askdodo-migrate-openrouter to adapt this project's chat client.
-Preserve rollback settings and use public discovery only for verification.
+$askdodo-video-cost Compare Seedance 2.5 and 2.5 Flash at 5 and 10 seconds:
+text-to-video, 720p, 16:9, audio on, no references, one clip per configuration.
+State exact IDs, billing units, source and lookup date. Do not generate.
 ```
+
+**Claude Code prompt** (enter inside Claude Code):
+
+```text
+/askdodo-video-cost Compare Seedance 2.5 and 2.5 Flash at 5 and 10 seconds:
+text-to-video, 720p, 16:9, audio on, no references, one clip per configuration.
+State exact IDs, billing units, source and lookup date. Do not generate.
+```
+
+You can also describe the task naturally, for example: “Use askdodo-choose-model to find a text model with function tools. Check the current public catalog and explain the tradeoffs. Do not generate.” Skill selection depends on the client; mention its name explicitly when you want a particular workflow.
 
 Public discovery can be checked independently without a key:
 
@@ -101,17 +138,36 @@ The output includes lookup time, source, USD and Credits for each independent co
 
 ## Update or remove
 
-Update the source checkout through your normal Git workflow. If it has a configured upstream, `git pull --ff-only` updates without creating a merge commit. Review the changed skill instructions, then rerun the same local-path `skills add` command from the destination project. Do not assume CLI update tracking refreshes a local source automatically. For manual copies, copy the reviewed skill folder again.
+Update the source checkout through your normal Git workflow. If it has a configured upstream, `git pull --ff-only` updates without a merge commit. Review the changed instructions, then rerun the original local-path `skills add` command from the destination project, with the same skill names, targets and scope. This replaces the installed copy; local-source changes do not automatically propagate, and `skills update` should not be assumed to refresh this checkout. For manual copies, copy the reviewed complete folder again.
 
-To roll back, use a clean source checkout at your previously reviewed commit and reinstall the same skill from that path. Keep the commit you installed if reproducibility matters; review local edits before changing a checkout's revision.
+To roll back, reinstall from a clean source checkout at the previously reviewed commit. Record the installed source commit when reproducibility matters; preserve local changes before switching revisions.
 
-Remove a project installation from that destination project:
+To remove one skill from **all clients in this project**, run this from the destination project and review the prompt:
 
 ```sh
-npx skills remove askdodo-chat -a codex
+npx skills remove askdodo-video-cost
+npx skills list -a codex claude-code
 ```
 
-Repeat with the other installed names to remove the pack. Match the original scope: add `--global` only if you deliberately installed globally. For a manual copy, remove only the folder you installed. Removing a skill does not revoke API keys, remove application configuration, cancel accepted jobs or refund usage.
+Omitting `-a` removes that named skill's client links and shared files. Repeat with the other installed names in the table to remove the pack. Avoid `--all`, which also removes unrelated skills. Match the original scope: add `--global` only for a personal installation.
+
+To stop using it in **Claude Code only**, keep the shared Codex files and remove Claude Code's link:
+
+```sh
+npx skills remove askdodo-video-cost -a claude-code
+```
+
+Codex reads the shared `.agents/skills` directory directly. In CLI 1.7.4, `remove ... -a codex` can leave the shared directory when other detected clients use it, so Codex may still discover it even after a success message. To hide it only from Codex while retaining Claude Code's shared installation, use [Codex's skill-disable configuration](https://developers.openai.com/codex/skills/#enable-or-disable-local-codex-skills). Do not delete the shared directory to accomplish that. A two-target removal can also retain shared files for other detected clients; inspect the remaining paths and client pickers.
+
+For manual copies, remove only the exact skill directory you installed. If it is a symlink, remove the link without following or deleting its shared target. Reload or restart the clients and verify that the skill disappeared. Removal does not revoke API keys, remove application configuration, cancel accepted jobs or refund usage.
+
+## If the skill does not appear
+
+- Confirm you installed from the destination project and opened that same project in the client. A project installation in the skills checkout does not apply to another repository.
+- Run `npx skills list -a codex` or `npx skills list -a claude-code`; use `--global` to inspect a personal installation. Check the target ID and scope against the commands above.
+- Check that `<discovery-directory>/askdodo-video-cost/SKILL.md` is readable and any symlink resolves. Copying just `SKILL.md` loses supporting files; rerun installation to repair incomplete folders.
+- Use Codex's `$` picker or Claude Code's `/` menu, then restart the client. Check for duplicate names in project and personal directories and for client settings that disable the skill. Consult the linked client documentation for managed-policy restrictions.
+- If npm cannot run the Skills CLI, check Node.js/npm and `npx skills --help`, or use manual installation. A missing skill is not fixed by adding an Askdodo key or configuring MCP.
 
 ## Credentials and execution
 
