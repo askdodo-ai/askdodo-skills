@@ -14,6 +14,7 @@
       "description": "Use the Askdodo audio API for text-to-speech, speech transcription, and supported asynchronous audio workflows, with model-specific voices, limits, billing estimates, and job recovery. Use when the user chooses Askdodo audio; discover the exact generation contract before sound or music submission.",
       "path": "skills/askdodo-audio/SKILL.md",
       "resources": [
+        "skills/askdodo-audio/references/async-python.md",
         "skills/askdodo-audio/scripts/audio_cost.py"
       ]
     },
@@ -111,13 +112,16 @@
       "name": "askdodo-image-editing",
       "description": "Edit user-supplied images through the Askdodo API, including reference validation, model-specific input roles and limits, price estimation, and asynchronous edit retrieval. Use for Askdodo image-to-image work rather than text-only image creation.",
       "path": "skills/askdodo-image-editing/SKILL.md",
-      "resources": []
+      "resources": [
+        "skills/askdodo-image-editing/references/typescript-edit.md"
+      ]
     },
     {
       "name": "askdodo-image-generation",
       "description": "Generate new images from text through the Askdodo API, including current model discovery, per-image cost estimates, submission, and asynchronous result retrieval. Use when the user chooses Askdodo for image creation; use image editing for supplied source images.",
       "path": "skills/askdodo-image-generation/SKILL.md",
       "resources": [
+        "skills/askdodo-image-generation/references/python-lifecycle.md",
         "skills/askdodo-image-generation/scripts/image_cost.py"
       ]
     },
@@ -167,9 +171,11 @@
     },
     {
       "name": "askdodo-responses",
-      "description": "Integrate the catalog-supported Askdodo Responses translation route with explicit language options; distinguish limited translation from general Responses, tools or Codex backend support.",
+      "description": "Integrate Askdodo Responses text, streaming, function tools and gateway web search through converted text routes, or the distinct native Seed Translation contract.",
       "path": "skills/askdodo-responses/SKILL.md",
-      "resources": []
+      "resources": [
+        "skills/askdodo-responses/references/translation.md"
+      ]
     },
     {
       "name": "askdodo-social-covers",
@@ -211,7 +217,9 @@
       "name": "askdodo-video-generation",
       "description": "Create or transform video through the Askdodo API using supported text, image, video, or reference operations. Use for Askdodo video model selection, exact duration pricing, free quotes, queue submission, and asynchronous retrieval.",
       "path": "skills/askdodo-video-generation/SKILL.md",
-      "resources": []
+      "resources": [
+        "skills/askdodo-video-generation/references/typescript-lifecycle.md"
+      ]
     },
     {
       "name": "askdodo-voice-design",
@@ -221,7 +229,7 @@
     },
     {
       "name": "askdodo-web-search",
-      "description": "Integrate Askdodo gateway web search and page fetch through verified Anthropic Messages routes; distinguish server web tools from unsupported Chat search or translation-only Responses.",
+      "description": "Integrate Askdodo gateway web search and page fetch through Responses or Messages, checking converted text routes, tool capability, confidential-model restrictions and retrieval evidence.",
       "path": "skills/askdodo-web-search/SKILL.md",
       "resources": []
     }
