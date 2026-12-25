@@ -97,7 +97,9 @@ def estimate(spec, args):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--protocol", default="chat_completions")
+    parser.add_argument("--protocol", default="chat_completions", help="Native protocol by default; use --allow-conversion to screen a Gateway API surface")
+    parser.add_argument("--allow-conversion", action="store_true", help="Include Chat-capable models using Gateway-converted Responses/Messages")
+    parser.add_argument("--web-search", action="store_true", help="Require Gateway search on Responses/Messages, tool support and explicit non-TEE metadata")
     for option in ("private", "tee", "tools", "vision", "structured-output"):
         parser.add_argument("--" + option, action="store_true")
     parser.add_argument("--input-tokens", type=count, default=1000)
@@ -109,6 +111,8 @@ def main():
     parser.add_argument("--catalog-file", help="Offline raw catalog or timestamped snapshot")
     parser.add_argument("--snapshot", help="Explicit path to write the newly fetched snapshot")
     args = parser.parse_args()
+    if args.web_search and args.protocol not in ("responses", "messages"):
+        parser.error("--web-search requires --protocol responses or messages; Chat web_search_options is unsupported")
     if args.requests == 0:
         parser.error("--requests must be positive")
     rows, fetched, live = load_catalog(args)
@@ -117,16 +121,37 @@ def main():
                 "vision": args.vision, "structured_output": args.structured_output}
     for row in rows:
         spec = row["dodo"]
+        native = spec["protocols"]
+        surfaces = list(native)
+        if "chat_completions" in native:
+            surfaces = list(dict.fromkeys([*surfaces, "responses", "messages"]))
+        mode = "native" if args.protocol in native else (
+            "converted" if args.allow_conversion and args.protocol in surfaces else None)
+        protocol_match = mode
+        if mode and args.web_search and args.protocol == "messages":
+            mode = "converted"  # Gateway-executed Messages web tools use conversion even on native models.
+        contract = "translation" if row["id"] == "seed-translation-u" else "ordinary_text"
         item = {"id": row["id"], **{key: spec.get(key) for key in FIELDS},
-                "price": spec.get("price")}
+                "native_protocols": native, "api_surfaces": surfaces,
+                "protocol_match": protocol_match, "route_mode": mode, "contract": contract, "price": spec.get("price")}
         matrix.append(item)
         for protocol in spec["protocols"]:
             if not isinstance(protocol, str):
                 raise ValueError("Invalid protocol value")
             counts[protocol] = counts.get(protocol, 0) + 1
         reasons = []
-        if args.protocol not in spec["protocols"]:
-            reasons.append("protocol not published: " + args.protocol)
+        if mode is None:
+            label = "Gateway API surface unavailable under conversion rules" if args.allow_conversion else "native protocol not published (conversion not enabled)"
+            reasons.append(label + ": " + args.protocol)
+        if args.structured_output and args.protocol == "responses":
+            reasons.append("Responses surface supports text output only, not structured JSON format")
+        if args.web_search:
+            if spec.get("tools") is not True:
+                reasons.append("Gateway search requires tools explicitly true")
+            if spec.get("tee") is not False:
+                reasons.append("Gateway network tools require a nonconfidential route; tee must be explicitly false")
+            if contract == "translation":
+                reasons.append("Native translation contract rejects tools and search")
         reasons.extend(key + " is not explicitly true" for key, needed in required.items()
                        if needed and spec.get(key) is not True)
         for field, need in (("context_window", args.input_tokens + args.output_tokens),
@@ -152,10 +177,12 @@ def main():
     constraints = {key: str(value) if isinstance(value, Decimal) else value
                    for key, value in vars(args).items() if key not in ("snapshot", "catalog_file")}
     result = {"source": SOURCE, "fetched_utc": fetched, "live": live,
-              "catalog_rows": len(rows), "protocol_counts": counts, "constraints": constraints,
+              "catalog_rows": len(rows), "protocol_counts": counts,
+              "protocol_mode": "api_surface" if args.allow_conversion else "native",
+              "constraints": constraints,
               "eligible_count": len(candidates), "candidates": [item for _, item in candidates[:args.limit]],
               "rejected": rejected,
-              "note": "Published capability claims; uncached base-rate estimates only. Excludes cache, tools/search rounds, retries, time/context tiers and settlement rounding. No inference, account check, quality benchmark or E2EE verification."}
+              "note": "Native protocol declarations and documented Gateway conversion rules; no authenticated availability check. Published capability claims; uncached base-rate estimates only. Excludes cache, tools/search rounds, retries, time/context tiers and settlement rounding. No inference, account check, quality benchmark or E2EE verification."}
     if args.matrix:
         result["matrix"] = matrix
     print(json.dumps(result, indent=2))
