@@ -24,7 +24,7 @@ The SDK model list is for discovery; the richer catalog includes capabilities an
 
 Use the OpenAI-compatible base `https://gateway.askdodo.com/api/v1`; append an operation such as `/chat/completions` or `/responses` once. The Anthropic base is `https://gateway.askdodo.com/anthropic`, with Messages at `/anthropic/v1/messages`. Do not append `/api/v1` twice. `dodo.protocols` lists native upstream protocols: ordinary Chat-capable text models also work through Responses and Messages via Gateway conversion. Check the client-facing API subset and model capability separately; translation has its own native Responses contract.
 
-For images use `/images/generations` or `/images/edits`; video uses `/video/queue` and `/video/retrieve`. Audio, embeddings and decisions have separate payloads: consult the operation guide rather than converting Chat messages mechanically.
+For images use `POST /images/generations` or `POST /images/edits`; video uses `POST /video/queue` and `POST /video/retrieve`. Audio, embeddings and decisions have separate payloads: consult the operation guide rather than converting Chat messages mechanically.
 
 ## Return a usable connection plan
 
@@ -43,13 +43,15 @@ OpenAI-compatible operation paths below are relative to `https://gateway.askdodo
 | Chat, function tools, SSE | `POST /chat/completions` | [**askdodo-chat**](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-chat) |
 | Text, tools, streaming / separate native translation | `POST /responses`; ordinary text converts, translation uses its own contract | [**askdodo-responses**](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-responses) |
 | Web search / page fetch | `POST /responses` with `web_search`, or Messages web tools | [**askdodo-web-search**](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-web-search) |
-| Retrieval vectors | `POST /embeddings`, `/embeddings/multimodal` | [**askdodo-embeddings**](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-embeddings) |
+| Retrieval vectors | `POST /embeddings`, `POST /embeddings/multimodal` | [**askdodo-embeddings**](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-embeddings) |
 | Typed classification | `POST /systemone` | [**askdodo-decisions**](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-decisions) |
-| Image generation / editing | `POST /images/generations`, `/images/edits`; `GET /images/{job_id}` | [**askdodo-image-generation**](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-image-generation), [**askdodo-image-editing**](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-image-editing) |
-| Video estimate / generation | `POST /video/quote`, `/video/queue`, `/video/retrieve` | [**askdodo-video-cost**](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-video-cost), [**askdodo-video-generation**](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-video-generation) |
-| Speech / transcription / sound | `POST /audio/speech`, `/audio/transcriptions`, `/audio/generations` | [**askdodo-audio**](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-audio) |
-| Estimate / reconciliation | Public rates; authenticated `GET /billing/balance`, `/billing/usage`, `/billing/usage/{request_id}`, `/billing/usage/summary` | [**askdodo-compare-prices**](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-compare-prices), [**askdodo-billing**](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-billing) |
+| Image generation / editing | `POST /images/generations`, `POST /images/edits`; `GET /images/{job_id}` | [**askdodo-image-generation**](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-image-generation), [**askdodo-image-editing**](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-image-editing) |
+| Video estimate / generation | `POST /video/quote`, `POST /video/queue`, `POST /video/retrieve` | [**askdodo-video-cost**](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-video-cost), [**askdodo-video-generation**](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-video-generation) |
+| Speech / transcription / sound | `POST /audio/speech`, `POST /audio/transcriptions`, `POST /audio/generations` | [**askdodo-audio**](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-audio) |
+| Estimate / reconciliation | Public rates; authenticated `GET /billing/balance`, `GET /billing/usage`, `GET /billing/usage/{request_id}`, `GET /billing/usage/summary` | [**askdodo-compare-prices**](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-compare-prices), [**askdodo-billing**](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-billing) |
 | Privacy / recovery | Exact-route metadata; existing IDs and Usage | [**askdodo-privacy**](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-privacy), [**askdodo-troubleshooting**](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-troubleshooting) |
+
+For video polling, retain the returned `model` and `queue_id`, then send them as JSON to `POST /video/retrieve`: `{"model":"<returned model>","queue_id":"<returned queue_id>"}`. There is no `GET /video/retrieve` polling operation; use the same authorized API key and inspect the returned status before retrieving the result.
 
 These are optional navigation targets by skill name; no sibling files are required. If absent, follow this skill's public operation guide and category catalog with direct HTTP. For optional OAuth MCP discovery use [**askdodo-mcp**](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-mcp) when installed; REST remains usable without it. Do not assume MCP availability authorizes a paid tool call or replace the user's chosen client.
 
