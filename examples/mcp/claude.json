@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "askdodo": {
+      "type": "http",
+      "url": "https://gateway.askdodo.com/mcp"
+    }
+  }
+}

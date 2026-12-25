@@ -1,0 +1,22 @@
+---
+name: askdodo-your-task
+description: Describe the specific task this skill supports and when to use it.
+---
+
+# Askdodo task
+
+Explain the user outcome and the required inputs. Link the current official contract and exact public catalog type. This skill must work independently of companion skills.
+
+## Workflow
+
+Read the applicable contract, validate model-specific capability and input conditions, and estimate costs using the current billing unit. State source and lookup date. Keep private inputs and credentials out of logs.
+
+Carry out only authorized actions. Before paid generation or sensitive uploads, confirm that the user's authorization covers the chosen inputs, operation and budget. Preserve a returned task ID and inspect existing jobs after uncertain submissions before retrying.
+
+## Delivery and recovery
+
+Return the actual requested files, usage/cost evidence when available, and remaining limitations. Verify the result against the brief. Do not claim end-to-end execution from a catalog-only check.
+
+## Optional related skills
+
+Add links only to relevant companion skills; explain the handoff fields and provide a documentation or REST fallback when they are unavailable.

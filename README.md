@@ -1,10 +1,131 @@
 # Askdodo Skills
 
+![Original Askdodo Skills package icon](assets/askdodo-skills.svg)
+
+**Go from an Askdodo task to a model choice, a budget and a verified deliverable.** Start with a public price check, connect an existing integration, or plan a product photo set and explainer video.
+
+[Start with the public guide](docs/skills.md) · [Browse skills](#skills) · [Client plugins](docs/install.md) · [Optional OAuth MCP](docs/mcp.md) · [MIT license](LICENSE)
+
 Agent skills for choosing Askdodo models, checking costs and privacy, migrating existing integrations, and building text, image, video and audio workflows. Each skill is independently installable and contains its own API references and execution boundaries.
 
 These are instructions for your agent. They do not install an Askdodo SDK, provision an account, or make API requests by themselves.
 
-## Connect Codex or Claude Code
+## Install from GitHub
+
+With Node.js/npm and your agent client installed, run from your destination project:
+
+```sh
+npx skills add fabledodo/askdodo-skills --list
+npx skills add fabledodo/askdodo-skills --skill askdodo-video-cost -a codex claude-code
+```
+
+Choose one target (`-a codex`, `-a claude-code` or `-a cursor`) if you use a single client. To install the complete pack, replace `--skill askdodo-video-cost` with `--skill '*'`. Review destination and overwrite prompts. `npx` may download the Skills CLI package; use `DISABLE_TELEMETRY=1` before `npx` to opt out of its telemetry. Pin a reviewed source commit for reproducible installations. No Askdodo account, API key or MCP connection is needed to install skills or inspect public prices.
+
+For the Claude Code plugin, enter inside Claude Code:
+
+```text
+/plugin marketplace add fabledodo/askdodo-skills
+/plugin install askdodo@askdodo-skills
+```
+
+Plugin skills use the namespace `/askdodo:askdodo-video-cost`; direct skill installs use `/askdodo-video-cost`. Choose one distribution method to avoid duplicate skills. See [Codex and Cursor plugin installation](docs/install.md) and [the standalone guide](docs/skills.md).
+
+## Try a task
+
+Use the syntax for your client. These prompts request a public catalog estimate, without generation.
+
+**Codex prompt** (enter inside Codex, not your shell):
+
+```text
+$askdodo-video-cost Compare Seedance 2.5 and 2.5 Flash at 5 and 10 seconds:
+text-to-video, 720p, 16:9, audio on, no references, one clip per configuration.
+State exact IDs, billing units, source and lookup date. Do not generate.
+```
+
+**Claude Code prompt** (enter inside Claude Code):
+
+```text
+/askdodo-video-cost Compare Seedance 2.5 and 2.5 Flash at 5 and 10 seconds:
+text-to-video, 720p, 16:9, audio on, no references, one clip per configuration.
+State exact IDs, billing units, source and lookup date. Do not generate.
+```
+
+You can also describe the task naturally, for example: “Use askdodo-choose-model to find a text model with function tools. Check the current public catalog and explain the tradeoffs. Do not generate.” Skill selection depends on the client; mention its name explicitly when you want a particular workflow.
+
+Public discovery can be checked independently without a key:
+
+```sh
+curl --fail-with-body -sS 'https://gateway.askdodo.com/v1/api-models?type=all'
+```
+
+Expect a JSON object with a `data` array. Availability and prices can change; a successful catalog lookup does not verify your key, account access, balance or generation quality.
+
+## Skills
+
+<!-- skill-count: 34 -->
+
+Each skill is independently installable. Companion links are optional navigation; current official documentation and REST provide fallbacks. [Machine-readable inventory](skills.json).
+
+### Connect and understand the API
+
+| Skill | Use it for |
+| --- | --- |
+| [askdodo-overview](skills/askdodo-overview/SKILL.md) | First connection and operation planning |
+| [askdodo-auth](skills/askdodo-auth/SKILL.md) | Request authentication and credential handling |
+| [askdodo-api-keys](skills/askdodo-api-keys/SKILL.md) | Key setup, rotation and spending controls |
+| [askdodo-models](skills/askdodo-models/SKILL.md) | Exact public model and configuration discovery |
+| [askdodo-responses](skills/askdodo-responses/SKILL.md) | Responses route compatibility and supported operations |
+| [askdodo-chat](skills/askdodo-chat/SKILL.md) | Chat requests, streaming and tools |
+| [askdodo-embeddings](skills/askdodo-embeddings/SKILL.md) | Embedding inputs, batching and retrieval |
+| [askdodo-decisions](skills/askdodo-decisions/SKILL.md) | Structured decision requests |
+| [askdodo-web-search](skills/askdodo-web-search/SKILL.md) | Supported search and retrieval features |
+| [askdodo-billing](skills/askdodo-billing/SKILL.md) | Estimates, reservations, charges and refunds |
+| [askdodo-mcp](skills/askdodo-mcp/SKILL.md) | Optional OAuth MCP connection and tool discovery |
+
+### Choose, budget and troubleshoot
+
+| Skill | Use it for |
+| --- | --- |
+| [askdodo-choose-model](skills/askdodo-choose-model/SKILL.md) | Capability-based model selection |
+| [askdodo-text-routing](skills/askdodo-text-routing/SKILL.md) | Route a text workload across suitable models |
+| [askdodo-compare-prices](skills/askdodo-compare-prices/SKILL.md) | Compare matching billing units and workloads |
+| [askdodo-privacy](skills/askdodo-privacy/SKILL.md) | Exact-route privacy fields and limitations |
+| [askdodo-video-cost](skills/askdodo-video-cost/SKILL.md) | Exact published video duration tiers |
+| [askdodo-video-budget](skills/askdodo-video-budget/SKILL.md) | Multi-shot video budgets and retry reserves |
+| [askdodo-troubleshooting](skills/askdodo-troubleshooting/SKILL.md) | Errors, uncertain submissions and recovery |
+| [askdodo-migrate-openrouter](skills/askdodo-migrate-openrouter/SKILL.md) | Migrate an existing OpenRouter integration |
+| [askdodo-migrate-venice](skills/askdodo-migrate-venice/SKILL.md) | Migrate an existing Venice integration |
+
+### Use media APIs
+
+| Skill | Use it for |
+| --- | --- |
+| [askdodo-image-generation](skills/askdodo-image-generation/SKILL.md) | Text-to-image requests and output handling |
+| [askdodo-image-editing](skills/askdodo-image-editing/SKILL.md) | Image editing inputs and result recovery |
+| [askdodo-video-generation](skills/askdodo-video-generation/SKILL.md) | Submit, poll and retrieve video |
+| [askdodo-audio](skills/askdodo-audio/SKILL.md) | Audio API integration and capability routing |
+| [askdodo-audio-speech](skills/askdodo-audio-speech/SKILL.md) | Text-to-speech voices, formats and billing |
+| [askdodo-audio-transcription](skills/askdodo-audio-transcription/SKILL.md) | Transcription, timestamps and subtitles |
+| [askdodo-audio-generation](skills/askdodo-audio-generation/SKILL.md) | Supported audio generation operations |
+| [askdodo-voice-design](skills/askdodo-voice-design/SKILL.md) | Supported voice design and consent boundaries |
+
+### Deliver creative work
+
+| Skill | Use it for |
+| --- | --- |
+| [askdodo-create-image](skills/askdodo-create-image/SKILL.md) | Brief, generate, revise and export an image |
+| [askdodo-create-video](skills/askdodo-create-video/SKILL.md) | Deliver a video from a brief and shot plan |
+| [askdodo-create-audio](skills/askdodo-create-audio/SKILL.md) | Deliver audio against a script and timing brief |
+| [askdodo-product-photoshoot](skills/askdodo-product-photoshoot/SKILL.md) | Create a consistent product image set |
+| [askdodo-social-covers](skills/askdodo-social-covers/SKILL.md) | Deliver platform cover variants |
+| [askdodo-explainer-video](skills/askdodo-explainer-video/SKILL.md) | Plan and assemble an explainer with narration and captions |
+
+## Local installation details
+
+<details>
+<summary>Local source paths, personal scope, manual copies and client verification</summary>
+
+## Install from a local checkout
 
 You need the client installed and signed in, a local clone of this repository, and Node.js/npm if using the optional [Skills CLI](https://github.com/vercel-labs/skills). No Askdodo SDK, MCP server or API key is needed to install or discover these skills. Client authentication is separate from Askdodo authentication.
 
@@ -16,7 +137,7 @@ cd /absolute/path/to/your-project
 npx skills add "$ASKDODO_SKILLS_SOURCE" --list
 ```
 
-Alternatively, from the destination project set `ASKDODO_SKILLS_SOURCE` to your clone's absolute path, for example `ASKDODO_SKILLS_SOURCE="$HOME/src/askdodo-skills"`. Discovery should list all 13 skills. Choose **one** installation block below; each installs only `askdodo-video-cost`. To install the whole pack instead, replace `--skill askdodo-video-cost` with `--skill '*'` (keep the quotes).
+Alternatively, from the destination project set `ASKDODO_SKILLS_SOURCE` to your clone's absolute path, for example `ASKDODO_SKILLS_SOURCE="$HOME/src/askdodo-skills"`. Discovery should list all skills in the [generated inventory](skills.json). Choose **one** installation block below; each installs only `askdodo-video-cost`. To install the whole pack instead, replace `--skill askdodo-video-cost` with `--skill '*'` (keep the quotes).
 
 **Codex only:**
 
@@ -74,57 +195,11 @@ For **Claude Code**, run `claude` from that project. Type `/` and look for `askd
 
 Verified with Skills CLI **1.7.4**: local discovery, single-skill and full-pack project file installation, both-client coexistence, reinstalling changed local sources, and removal in temporary directories. Client versions were read only: Codex CLI **0.146.0**, Claude Code **2.1.340**. Client loading and model responses were not exercised; no model request or paid generation was sent. Check `npx skills --help` and your client version if behavior differs.
 
-## Skills
-
-| Skill | Use it for |
-| --- | --- |
-| [askdodo-overview](skills/askdodo-overview/SKILL.md) | First connections and API workflow planning |
-| [askdodo-chat](skills/askdodo-chat/SKILL.md) | Text requests, streaming and supported chat features |
-| [askdodo-choose-model](skills/askdodo-choose-model/SKILL.md) | Model selection against task and capability requirements |
-| [askdodo-compare-prices](skills/askdodo-compare-prices/SKILL.md) | Comparisons with matching operations and billing units |
-| [askdodo-privacy](skills/askdodo-privacy/SKILL.md) | Exact-route privacy labels and their limits |
-| [askdodo-video-cost](skills/askdodo-video-cost/SKILL.md) | Video tiers, references and budget estimates |
-| [askdodo-image-generation](skills/askdodo-image-generation/SKILL.md) | Text-to-image API workflows |
-| [askdodo-image-editing](skills/askdodo-image-editing/SKILL.md) | Image editing inputs and result handling |
-| [askdodo-video-generation](skills/askdodo-video-generation/SKILL.md) | Video submission, polling and delivery |
-| [askdodo-audio](skills/askdodo-audio/SKILL.md) | Speech, transcription and audio API integration |
-| [askdodo-migrate-openrouter](skills/askdodo-migrate-openrouter/SKILL.md) | Existing OpenRouter integrations |
-| [askdodo-migrate-venice](skills/askdodo-migrate-venice/SKILL.md) | Existing Venice chat and media integrations |
-| [askdodo-troubleshooting](skills/askdodo-troubleshooting/SKILL.md) | Errors, uncertain submissions and recovery |
-
-## Try a task
-
-Use the syntax for your client. These prompts request a public catalog estimate, without generation.
-
-**Codex prompt** (enter inside Codex, not your shell):
-
-```text
-$askdodo-video-cost Compare Seedance 2.5 and 2.5 Flash at 5 and 10 seconds:
-text-to-video, 720p, 16:9, audio on, no references, one clip per configuration.
-State exact IDs, billing units, source and lookup date. Do not generate.
-```
-
-**Claude Code prompt** (enter inside Claude Code):
-
-```text
-/askdodo-video-cost Compare Seedance 2.5 and 2.5 Flash at 5 and 10 seconds:
-text-to-video, 720p, 16:9, audio on, no references, one clip per configuration.
-State exact IDs, billing units, source and lookup date. Do not generate.
-```
-
-You can also describe the task naturally, for example: “Use askdodo-choose-model to find a text model with function tools. Check the current public catalog and explain the tradeoffs. Do not generate.” Skill selection depends on the client; mention its name explicitly when you want a particular workflow.
-
-Public discovery can be checked independently without a key:
-
-```sh
-curl --fail-with-body -sS 'https://gateway.askdodo.com/v1/api-models?type=all'
-```
-
-Expect a JSON object with a `data` array. Availability and prices can change; a successful catalog lookup does not verify your key, account access, balance or generation quality.
+</details>
 
 ## Run the read-only helpers
 
-Four standalone helpers use Python 3's standard library and HTTPS access to the public catalog. No API key, third-party Python package or generation request is needed:
+Eight standalone helpers use Python 3's standard library. Most read the public HTTPS catalog; the project budget helper combines local line items. No API key, third-party Python package or generation request is needed:
 
 | Helper | Purpose |
 | --- | --- |
@@ -132,6 +207,10 @@ Four standalone helpers use Python 3's standard library and HTTPS access to the 
 | [compare_prices.py](skills/askdodo-compare-prices/scripts/compare_prices.py) | Estimate uncached text input/output workload costs |
 | [inspect_privacy.py](skills/askdodo-privacy/scripts/inspect_privacy.py) | Inspect exact text-route privacy fields |
 | [video_cost.py](skills/askdodo-video-cost/scripts/video_cost.py) | Compare exact published text-to-video duration tiers |
+| [route_text.py](skills/askdodo-text-routing/scripts/route_text.py) | Rank eligible text routes against a workload and budget |
+| [image_cost.py](skills/askdodo-image-generation/scripts/image_cost.py) | Quote model-specific image size, inputs and output counts |
+| [audio_cost.py](skills/askdodo-audio/scripts/audio_cost.py) | Quote supported audio billing units and quantities |
+| [project_budget.py](skills/askdodo-video-budget/scripts/project_budget.py) | Combine video project line items, overhead and retry reserve |
 
 Run this directly from the repository root:
 
@@ -142,9 +221,20 @@ python3 skills/askdodo-video-cost/scripts/video_cost.py \
   --aspect-ratio 16:9 --audio true --clips 1
 ```
 
-The output includes lookup time, source, USD and Credits for each independent configuration. On 2026-12-25, the published 5s/10s tiers were USD 1.35/2.69 for standard and USD 0.89/1.76 for Flash. The helper uses the exact tier, with no references or extra services; it does not double a 5s price to estimate 10s. Missing or incompatible rows return `quote_required` rather than an invented total. Estimates do not lock future prices. Use `--help` on each script for its inputs.
+Run additional public estimates without credentials:
+
+```sh
+python3 skills/askdodo-text-routing/scripts/route_text.py --tools --input-tokens 1000 --output-tokens 500 --requests 20 --budget-usd 1 --limit 3
+python3 skills/askdodo-image-generation/scripts/image_cost.py --model chroma-u-p --capability t2i --size 1K --jobs 3
+python3 skills/askdodo-audio/scripts/audio_cost.py --model chatterbox-hd --characters 1000
+python3 skills/askdodo-video-budget/scripts/project_budget.py --help
+```
+
+The video output includes lookup time, source, USD and Credits for each independent configuration. On 2026-12-25, the published 5s/10s tiers were USD 1.35/2.69 for standard and USD 0.89/1.76 for Flash. The helper uses the exact tier, with no references or extra services; it does not double a 5s price to estimate 10s. Missing or incompatible rows return `quote_required` rather than an invented total. Estimates do not lock future prices. Use `--help` on each script for its inputs.
 
 ## Update or remove
+
+For GitHub-source Skills CLI installs, inspect `npx skills check` and review upstream changes before `npx skills update`; retain the original source, target and scope. For plugin installs, follow the matching client update/removal steps in [the installation guide](docs/install.md). The following local-checkout guidance and shared-file safeguards remain applicable.
 
 Update the source checkout through your normal Git workflow. If it has a configured upstream, `git pull --ff-only` updates without a merge commit. Review the changed instructions, then rerun the original local-path `skills add` command from the destination project, with the same skill names, targets and scope. This replaces the installed copy; local-source changes do not automatically propagate, and `skills update` should not be assumed to refresh this checkout. For manual copies, copy the reviewed complete folder again.
 
@@ -191,4 +281,4 @@ Keep `ASKDODO_API_KEY` in server-side environment variables or your existing sec
 - [Migrate from OpenRouter](https://askdodo.com/askdodo-api/guides/migrate-from-openrouter/)
 - [Migrate from Venice](https://askdodo.com/askdodo-api/guides/migrate-from-venice/)
 
-Repository licensing has not yet been specified. Do not assume a license from the CLI, linked services or upstream examples.
+This repository is licensed under [MIT](LICENSE). It is maintained by fabledodo and does not claim an official relationship with Askdodo, OpenAI, Anthropic or Cursor. The icon is an original package identifier. API access and upstream services retain their own terms.
