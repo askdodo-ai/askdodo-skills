@@ -7,6 +7,8 @@ description: Generate new images from text through the Askdodo API, including cu
 
 Use the [API overview](https://askdodo.com/askdodo-api/overview/) and [live image catalog](https://gateway.askdodo.com/v1/api-models?type=image) as the contract. This skill is standalone. Examples below are request templates, not permission to spend Credits.
 
+The shell examples require `curl`; catalog filters and JSON construction require `jq`. Set `ASKDODO_API_KEY` privately before authenticated calls. Example model IDs and prices are public-documentation snapshots, not results of paid end-to-end validation. Replace job variables only with values returned by your own authorized request.
+
 ## Select the exact operation
 
 1. Establish the subject, composition, output dimensions or aspect ratio, number of independent outputs, and budget. Do not invent a model quality ranking.
@@ -30,7 +32,7 @@ Present the model, configuration, estimate and number of paid requests. An autho
 
 Use `ASKDODO_API_KEY` supplied through the environment or the host's secret mechanism. Never ask the user to paste a key into a public document, echo it, enable shell tracing, or commit credentials. The API and workspace share account Credits. Do not create keys or change account limits as part of generation.
 
-After authorization, this verified public example submits one image asynchronously:
+After authorization, this example based on the public documentation submits one image asynchronously:
 
 ```sh
 curl --fail-with-body -sS -i --max-time 180 \

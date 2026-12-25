@@ -7,6 +7,8 @@ description: Edit user-supplied images through the Askdodo API, including refere
 
 Read the [API overview](https://askdodo.com/askdodo-api/overview/) and [live image catalog](https://gateway.askdodo.com/v1/api-models?type=image). This standalone skill does not grant permission to upload private material or spend Credits.
 
+The shell examples require `curl`; catalog filters and JSON construction require `jq`. Set `ASKDODO_API_KEY` privately before authenticated calls. Example model IDs and prices are public-documentation snapshots, not results of paid end-to-end validation. Replace job variables only with values returned by your own authorized request.
+
 ## Prepare the edit
 
 1. Inspect the supplied source images using the host's supported image viewer. Identify the requested change and features to preserve. If access is missing, ask for the actual source rather than reconstructing it.
@@ -40,7 +42,7 @@ curl --fail-with-body -sS -i --max-time 180 \
   -H 'Prefer: respond-async' \
   -F 'model=flux-3' \
   -F 'image=@input.png' \
-  -F 'prompt=Change the background to a pale sage wall; preserve the subject, composition and material detail.' \
+  --form-string 'prompt=Change the background to a pale sage wall; preserve the subject, composition and material detail.' \
   -F 'resolution=1K' \
   -F 'response_format=url'
 ```
