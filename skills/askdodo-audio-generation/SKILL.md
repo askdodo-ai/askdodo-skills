@@ -7,6 +7,19 @@ description: Handle Askdodo asynchronous audio generation with verified model co
 
 Use this skill for the async audio lifecycle, not a presumed universal request schema. Read the [audio catalog](https://gateway.askdodo.com/v1/api-models?type=audio), [overview](https://askdodo.com/askdodo-api/overview/) and [pricing rules](https://askdodo.com/askdodo-api/pricing/audio/). Distinguish long TTS from `t2a`, voice design and transcription. Capability/price metadata alone does not establish body fields.
 
+## Audio job contract, including long-text async TTS
+
+Use these wire fields for every `/audio/generations` job, including long-text TTS. The paths below are relative to `https://gateway.askdodo.com/api/v1`:
+
+| Step | Public interface | Required handling |
+| --- | --- | --- |
+| Submit once | `POST /audio/generations` → HTTP `202`, response field `id` | Save that `id` privately as `AUDIO_ID`; keep the same API key for this job. |
+| Poll | `GET /audio/generations/{id}` | Read `status`: `queued` / `in_progress` are pending; `completed` permits download; `failed` is terminal even on HTTP `200`. |
+| Download | `GET /audio/generations/{id}/content` | Use the same key, only after `completed`; verify the downloaded media. |
+| Expiry | Query and content return HTTP `410`, `expired` | Honor `expires_at`; stop rather than automatically creating another paid job. |
+
+The successful audio submission identifier is `id`, not image `job_id`, video `queue_id`, or a diagnostic `error.job_id`. Never substitute those fields into audio polling/download paths. Application bookkeeping such as `submitted`, `downloaded` or an expiry flag is local state, not an additional API `status` value. In particular, handle `410 expired` as the expiry response rather than inventing a successful poll body with `status: expired`.
+
 The API uses separate bodies for these operations; check the selected model against the [overview](https://askdodo.com/askdodo-api/overview/) and live catalog before execution:
 
 - Async TTS: the same `model`, `input`, `voice` and supported controls as `/audio/speech`, sent to `/audio/generations`; async output is MP3 or WAV where supported. Check `async_generation: true` and the row's formats. This is preferable to a synchronous long text that may exceed its generation wait.
