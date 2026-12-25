@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
+  <title id="title">Askdodo Skills community package</title>
+  <desc id="desc">An original teal speech bubble with three cream steps, representing a task becoming a deliverable.</desc>
+  <rect width="128" height="128" rx="30" fill="#103b39"/>
+  <path d="M28 30h72v54H62L40 102V84H28z" fill="#65d8bb"/>
+  <path d="M40 66h12v8H40zm18-14h12v22H58zm18-12h12v34H76z" fill="#fff8e8"/>
+</svg>

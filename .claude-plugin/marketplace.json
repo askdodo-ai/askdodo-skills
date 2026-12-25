@@ -1,0 +1,14 @@
+{
+  "name": "askdodo-skills",
+  "owner": {
+    "name": "fabledodo"
+  },
+  "plugins": [
+    {
+      "name": "askdodo",
+      "source": "./",
+      "description": "Independent agent workflows for Askdodo model discovery, cost planning and authorized API work."
+    }
+  ],
+  "description": "Independent Askdodo API and creative workflow skills"
+}

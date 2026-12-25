@@ -1,0 +1,22 @@
+{
+  "name": "askdodo",
+  "version": "0.1.0",
+  "description": "Independent agent workflows for Askdodo model discovery, cost planning and authorized API work.",
+  "author": {
+    "name": "fabledodo"
+  },
+  "homepage": "https://github.com/fabledodo/askdodo-skills",
+  "repository": "https://github.com/fabledodo/askdodo-skills",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Askdodo Skills",
+    "shortDescription": "Plan model choices, costs and media workflows",
+    "longDescription": "Independent agent workflows for Askdodo model discovery, cost planning and authorized API work.",
+    "developerName": "fabledodo",
+    "websiteURL": "https://github.com/fabledodo/askdodo-skills",
+    "defaultPrompt": [
+      "Find an Askdodo model for my task and compare current public prices without generating content."
+    ]
+  },
+  "license": "MIT"
+}

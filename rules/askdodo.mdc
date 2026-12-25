@@ -1,0 +1,7 @@
+---
+description: Use Askdodo skills when the user chooses Askdodo APIs, model comparison, cost planning, or media workflows.
+alwaysApply: false
+---
+For an Askdodo task, discover the relevant bundled `askdodo-*` skill and read its `SKILL.md` plus the references needed for the task. Skills are independently usable; if another skill is unavailable, follow the current skill's public documentation and REST fallback.
+
+Public catalog queries do not require credentials. Use current exact model IDs, operation-specific capabilities, billing units and lookup dates. Installing this package does not authorize inference, uploads, publication, account changes or OAuth connection. Preserve task IDs and inspect an uncertain submission before retrying it. Never include credentials or private input in logs.
