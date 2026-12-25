@@ -63,6 +63,8 @@ These **authenticated reads expose private account information** and require aut
 | `/billing/usage/summary` | UTC window and observation time; `totals`, `daily`, `monthly`, `by_model` |
 | `/rate-limits` | Account modality limits and extra shared per-model buckets; missing fields are unpublished, not unlimited |
 
+Reconcile with the exact signed integer strings `balance_microusd` and `available_microusd`; preserve their negative signs. `balance_usd` and `available_usd` are display strings truncated toward zero to whole cents, not exact decimal conversions. A negative sub-cent amount can display as `0.00`. Do not assert that a displayed USD string multiplied by 1,000,000 equals its microUSD field or detailed charges; use the microUSD fields for exact arithmetic and comparisons.
+
 Usage list and summary accept `from`/`to` ISO 8601 instants (default last 7 days, at most 90 days, from before to), exact `model`, uppercase `type` (`TEXT`, `IMAGE`, `VIDEO`, `AUDIO`, `EMBEDDING`, `DECISION`) and `status` (`RUNNING`, `COMPLETED`, `FAILED`, `STOPPED`). List only: `limit` 1–100 (default 20), `cursor`; pass `next_cursor` with unchanged filters, stopping at null. `key_id` is not accepted (400): the calling key defines the scope.
 
 ```sh
