@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.1.2 — 2026-12-25
+
+- Preserve original UTF-8 code points and line endings in speech estimates and submission examples.
+- Identify standard-library Gateway requests explicitly, including the public model discovery example.
+- Reconcile balances using exact signed microUSD fields and distinguish video quote bodies from queue bodies.
+- Check migration finish reasons and content; clarify reasoning allowances, temporary upstream errors and uncertain-request recovery.
+- Document limited temporary OAuth/model-discovery acceptance and the observed strict base64 voice-preview handling without claiming universal end-to-end coverage.
+- Keep the earlier version 0.1.0 installation checks clearly separate from later API acceptance.
+
 ## 0.1.1 — 2026-12-25
 
 - Keep all 34 discovery descriptions complete within short client previews.
