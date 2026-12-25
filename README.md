@@ -61,8 +61,9 @@ Invoke the installed skill by name in an agent that supports `$skill-name`, or d
 Use $askdodo-choose-model to find a text model with function tools.
 Check the current public catalog and explain the tradeoffs. Do not generate.
 
-Use $askdodo-video-cost to estimate one 10-second 720p text-to-video clip.
-State the model, audio setting, billing unit, source and lookup date.
+Use $askdodo-video-cost to compare Seedance 2.5 and 2.5 Flash at 5 and 10
+seconds: text-to-video, 720p, 16:9, audio on, no references, one clip per
+configuration. State exact IDs, billing units, source and lookup date.
 
 Use $askdodo-migrate-openrouter to adapt this project's chat client.
 Preserve rollback settings and use public discovery only for verification.
@@ -75,6 +76,28 @@ curl --fail-with-body -sS 'https://gateway.askdodo.com/v1/api-models?type=all'
 ```
 
 Expect a JSON object with a `data` array. Availability and prices can change; a successful catalog lookup does not verify your key, account access, balance or generation quality.
+
+## Run the read-only helpers
+
+Four standalone helpers use Python 3's standard library and HTTPS access to the public catalog. No API key, third-party Python package or generation request is needed:
+
+| Helper | Purpose |
+| --- | --- |
+| [choose_model.py](skills/askdodo-choose-model/scripts/choose_model.py) | Filter text models by required capabilities and limits |
+| [compare_prices.py](skills/askdodo-compare-prices/scripts/compare_prices.py) | Estimate uncached text input/output workload costs |
+| [inspect_privacy.py](skills/askdodo-privacy/scripts/inspect_privacy.py) | Inspect exact text-route privacy fields |
+| [video_cost.py](skills/askdodo-video-cost/scripts/video_cost.py) | Compare exact published text-to-video duration tiers |
+
+Run this directly from the repository root:
+
+```sh
+python3 skills/askdodo-video-cost/scripts/video_cost.py \
+  --model seedance-2-5-u --model seedance-2-5-flash-u \
+  --seconds 5 --seconds 10 --resolution 720p \
+  --aspect-ratio 16:9 --audio true --clips 1
+```
+
+The output includes lookup time, source, USD and Credits for each independent configuration. On 2026-12-25, the published 5s/10s tiers were USD 1.35/2.69 for standard and USD 0.89/1.76 for Flash. The helper uses the exact tier, with no references or extra services; it does not double a 5s price to estimate 10s. Missing or incompatible rows return `quote_required` rather than an invented total. Estimates do not lock future prices. Use `--help` on each script for its inputs.
 
 ## Update or remove
 
