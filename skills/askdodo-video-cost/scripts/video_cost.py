@@ -88,7 +88,13 @@ def main():
                 raw = money(tiers[0]["price_microusd"])
                 usd = raw / Decimal(10**6)
                 result.update(price_microusd=str(raw), usd_per_clip=str(usd), credits_per_clip=str(usd * 100),
-                              clips=args.clips, usd_total=str(usd * args.clips))
+                              clips=args.clips, usd_total=str(usd * args.clips), credits_total=str(usd * args.clips * 100),
+                              source_conditions={"capability": row["capability"], "input_kind": row["input_kind"],
+                                                 "resolution": row["resolution"], "duration_seconds": tiers[0]["duration_seconds"],
+                                                 "aspect_ratio": row["parameters"]["aspect_ratio"]["default"],
+                                                 "audio": row["parameters"]["audio"]["default"], "reference_inputs": "none",
+                                                 "billing": pricing["billing"], "price_unit": pricing["unit"],
+                                                 "price_microusd": str(raw)})
             except (ValueError, KeyError, TypeError, InvalidOperation) as error:
                 result.update(quote_required=True, reason=str(error))
             results.append(result)
