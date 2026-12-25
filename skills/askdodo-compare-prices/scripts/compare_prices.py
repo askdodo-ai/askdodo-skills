@@ -81,7 +81,10 @@ def main():
             rate_in, rate_out = money(price["input"]), money(price["output"])
             per_request = (rate_in * args.input_tokens + rate_out * args.output_tokens) / Decimal(10**12)
             total = per_request * args.requests
-            result.update(usd_per_request=str(per_request), usd_total=str(total), credits_total=str(total * 100),
+            result.update(usd_per_million_input_tokens=format(rate_in / Decimal(10**6), "f"),
+                          usd_per_million_output_tokens=format(rate_out / Decimal(10**6), "f"),
+                          context_window_tokens=spec["context_window"], max_output_tokens=spec["max_output_tokens"],
+                          usd_per_request=str(per_request), usd_total=str(total), credits_total=str(total * 100),
                           price_version=price.get("price_version"), effective_at=price.get("effective_at"),
                           zero_data_retention=spec.get("zero_data_retention"), tee=spec.get("tee"))
         except (KeyError, ValueError, TypeError, InvalidOperation) as error:

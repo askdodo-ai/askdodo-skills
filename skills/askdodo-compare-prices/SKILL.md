@@ -15,7 +15,7 @@ python3 scripts/compare_prices.py --model glm-5-3 --model glm-5-3-tee-p --input-
 
 The result is an uncached standard-time base-rate estimate before settlement rounding, not a final charge. Cache reads/writes, long-context or time tiers, tools, search and retries need their matching pricing conditions; do not silently apply this estimate to those cases. Time-dependent routes and workloads at or above a published long-context threshold are conservatively left unpriced for the matching official pricing workflow. Missing rates remain unpriced, even if a workload quantity is zero. Exit 2 means at least one requested route could not be priced; report its reason and do not produce a complete aggregate. Exit 1 means fetching or schema validation failed. A lower estimate does not establish equivalent output quality or privacy.
 
-Return the token mix, exact IDs, rate version/effective date, fetch time, USD and Credits, and relevant exclusions. Never multiply a video tier by seconds or add incompatible token/output unit prices directly.
+Return the token mix, exact IDs, rate version/effective date, fetch time, USD and Credits, and relevant exclusions. Each priced row includes `usd_per_million_input_tokens`, `usd_per_million_output_tokens`, `context_window_tokens` and `max_output_tokens`, so rates and limits can be reviewed from the same fetched catalog. Token limits are full decimal integer counts, not K/M abbreviations. Never multiply a video tier by seconds or add incompatible token/output unit prices directly.
 
 Sources: [pricing and billing assumptions](https://askdodo.com/askdodo-api/pricing/), [live text catalog](https://gateway.askdodo.com/v1/api-models?type=text), [Private route comparisons](https://askdodo.com/private-ai-api/).
 
