@@ -1,6 +1,6 @@
 # Askdodo Skills
 
-![Original Askdodo Skills package icon](assets/askdodo-skills.svg)
+<img src="assets/askdodo-app-icon.svg" alt="Askdodo logo" width="128" height="128">
 
 **Go from an Askdodo task to a model choice, a budget and a verified deliverable.** Start with a public price check, connect an existing integration, or plan a product photo set and explainer video.
 
@@ -290,4 +290,4 @@ Keep `ASKDODO_API_KEY` in server-side environment variables or your existing sec
 - [Migrate from OpenRouter](https://askdodo.com/askdodo-api/guides/migrate-from-openrouter/)
 - [Migrate from Venice](https://askdodo.com/askdodo-api/guides/migrate-from-venice/)
 
-Maintained by fabledodo under [MIT](LICENSE). The icon is an original package identifier; third-party product names and trademarks belong to their respective owners. Client plugin manifests do not imply public marketplace approval. API access and upstream services retain their own terms.
+Maintained by fabledodo under [MIT](LICENSE). The Askdodo logo and third-party product names and trademarks belong to their respective owners. Client plugin manifests do not imply public marketplace approval. API access and upstream services retain their own terms.

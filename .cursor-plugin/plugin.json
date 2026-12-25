@@ -9,7 +9,7 @@
   "repository": "https://github.com/fabledodo/askdodo-skills",
   "skills": "./skills/",
   "rules": "./rules/",
-  "logo": "assets/askdodo-skills.svg",
+  "logo": "assets/askdodo-app-icon.svg",
   "keywords": [
     "askdodo",
     "api",

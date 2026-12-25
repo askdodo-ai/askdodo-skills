@@ -48,7 +48,7 @@ Review changes before `codex plugin marketplace upgrade askdodo-skills`. To remo
 
 ## Cursor plugin and rules
 
-The package supplies `.cursor-plugin/plugin.json`, explicit `skills: "./skills/"`, `rules: "./rules/"` and an original SVG icon. The rule is task-scoped (`alwaysApply: false`). No API key or MCP secret variable is required to load it.
+The package supplies `.cursor-plugin/plugin.json`, explicit `skills: "./skills/"`, `rules: "./rules/"` and the official Askdodo SVG logo. The rule is task-scoped (`alwaysApply: false`). No API key or MCP secret variable is required to load it.
 
 For local plugin authoring, use your client's documented local-plugin folder or add-plugin controls with the reviewed repository root. A typical local-plugin location is `~/.cursor/plugins/local/askdodo/`; copy the complete reviewed repository there only when you deliberately want a personal plugin, preserving `.cursor-plugin/`, `skills/`, `rules/` and `assets/`. Reload the client and inspect the plugin's inventory. Remove that exact directory if it was a manual copy; uninstall through the UI if it was installed through the UI. We do not claim this package has been submitted to or approved by a public client marketplace.
 

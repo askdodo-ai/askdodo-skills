@@ -19,7 +19,7 @@ The scheduled watch reports drift and uploads a public snapshot; it never edits 
 
 Use semantic versions in `VERSION` and every plugin manifest. Document user-facing changes under `Unreleased` first. Before a release, regenerate the index, check all manifests, review installation commands and verify the intended source commit. A maintainer must explicitly authorize creating a tag or GitHub Release; no workflow publishes one automatically.
 
-Contributions are provided under [MIT](LICENSE). The original package icon is a community identifier, not an official client or Askdodo logo.
+Contributions are provided under [MIT](LICENSE). The Askdodo logo and third-party product names and trademarks belong to their respective owners.
 
 ## Maintaining integrity and public drift checks
 
