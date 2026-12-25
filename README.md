@@ -8,24 +8,32 @@ These are instructions for your agent. They do not install an Askdodo SDK, provi
 
 You need the client installed and signed in, a local clone of this repository, and Node.js/npm if using the optional [Skills CLI](https://github.com/vercel-labs/skills). No Askdodo SDK, MCP server or API key is needed to install or discover these skills. Client authentication is separate from Askdodo authentication.
 
-The examples use an existing local clone, such as `$HOME/src/askdodo-skills`; replace it with your clone's actual path. Run installation commands from the **destination project**, not from the skills checkout:
+Prepare the source path once, starting in this repository's root. Replace the destination with your actual project:
 
 ```sh
-ASKDODO_SKILLS_SOURCE="$HOME/src/askdodo-skills"
-cd "$HOME/src/your-project"
-
-# Discover all 13 skills without installing.
+ASKDODO_SKILLS_SOURCE="$PWD"
+cd /absolute/path/to/your-project
 npx skills add "$ASKDODO_SKILLS_SOURCE" --list
+```
 
-# Choose ONE client, or use the two-client command below.
+Alternatively, from the destination project set `ASKDODO_SKILLS_SOURCE` to your clone's absolute path, for example `ASKDODO_SKILLS_SOURCE="$HOME/src/askdodo-skills"`. Discovery should list all 13 skills. Choose **one** installation block below; each installs only `askdodo-video-cost`. To install the whole pack instead, replace `--skill askdodo-video-cost` with `--skill '*'` (keep the quotes).
+
+**Codex only:**
+
+```sh
 npx skills add "$ASKDODO_SKILLS_SOURCE" --skill askdodo-video-cost -a codex
+```
+
+**Claude Code only:**
+
+```sh
 npx skills add "$ASKDODO_SKILLS_SOURCE" --skill askdodo-video-cost -a claude-code
+```
 
-# Both clients in this project.
+**Both clients:**
+
+```sh
 npx skills add "$ASKDODO_SKILLS_SOURCE" --skill askdodo-video-cost -a codex claude-code
-
-# Or install all 13 for both clients. Keep '*' quoted.
-npx skills add "$ASKDODO_SKILLS_SOURCE" --skill '*' -a codex claude-code
 ```
 
 Review destination and overwrite prompts before confirming. `codex` and `claude-code` are **Skills CLI target IDs**, not interchangeable client command names. The CLI may download its npm package; set `DISABLE_TELEMETRY=1` before `npx` to opt out of its telemetry.
@@ -44,7 +52,7 @@ npx skills add "$ASKDODO_SKILLS_SOURCE" --skill askdodo-video-cost -a codex clau
 npx skills list -a codex claude-code --global
 ```
 
-With the CLI's default symlink mode, the actual skill files live in `.agents/skills/<name>/`, and Claude Code gets a `.claude/skills/<name>` link to them. Both clients can share those files. The CLI copies the local source into this installation; changing the source checkout alone does not refresh it. `--copy` uses separate client copies instead. Inspect the CLI summary and actual paths, especially before removing a shared installation.
+When installing for both clients in the CLI's symlink mode, files live in `.agents/skills/<name>/`, with a `.claude/skills/<name>` link to them. The clients share those files. A Claude Code-only copy lives directly in `.claude/skills/<name>/`; `--copy` also requests separate client copies. The CLI copies local-source content into the installation, so source-checkout edits alone do not refresh it. Inspect the installation mode, summary and actual paths, especially before removing shared files.
 
 For manual setup without npm, copy one **complete** `skills/askdodo-…` directory to the relevant discovery directory in the table. Preserve `SKILL.md`, `references/` and `scripts/` where present. Back up existing customizations before replacing a folder. Cloning this repository alone does not put its `skills/` directory on either client's discovery path.
 
@@ -64,7 +72,7 @@ For **Codex**, run `codex` from that project, or select that project in the app/
 
 For **Claude Code**, run `claude` from that project. Type `/` and look for `askdodo-video-cost`, then select it or type `/askdodo-video-cost`. Project skills load from `.claude/skills`; complete skill folders can be symlinks. Restart if newly installed skills do not appear. See [Claude Code skills](https://code.claude.com/docs/en/skills).
 
-The commands and filesystem behavior were checked with Skills CLI **1.7.4**, Codex CLI **0.146.0** and Claude Code **2.1.340**. Discovery, project installs and removal were verified in temporary directories; no model session or paid generation was run. Check `npx skills --help` and your client version if behavior differs.
+Verified with Skills CLI **1.7.4**: local discovery, single-skill and full-pack project file installation, both-client coexistence, reinstalling changed local sources, and removal in temporary directories. Client versions were read only: Codex CLI **0.146.0**, Claude Code **2.1.340**. Client loading and model responses were not exercised; no model request or paid generation was sent. Check `npx skills --help` and your client version if behavior differs.
 
 ## Skills
 
