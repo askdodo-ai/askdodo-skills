@@ -1,6 +1,6 @@
 {
   "name": "askdodo",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Independent agent workflows for Askdodo model discovery, cost planning and authorized API work.",
   "author": {
     "name": "fabledodo"

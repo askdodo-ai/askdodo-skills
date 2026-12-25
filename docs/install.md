@@ -56,7 +56,7 @@ If plugin loading is unavailable, use `npx skills add fabledodo/askdodo-skills -
 
 ## Locate an installed skill
 
-If Codex guesses a personal skill path and cannot find `SKILL.md`, use the actual full installation path shown by the client or its installed-skill listing. A project skill normally lives under the destination project's `.agents/skills/<name>/`; a plugin can load its copy from a different cache path. Inspect that reported location and preserve the complete skill folder before considering reinstallation. A failed guessed path alone does not mean the skill is missing; avoid creating duplicate personal and project installations.
+If Codex guesses a personal skill path and cannot find `SKILL.md`, use the actual full installation path shown by the client or its installed-skill listing. A project skill normally lives under the destination project's `.agents/skills/<name>/`; a plugin can load its copy from a different cache path. Inspect that reported location and preserve the complete skill folder before considering reinstallation. Plain `rg` searches normally skip hidden directories such as `.agents`; inspect the current project's `.agents/skills/<name>/SKILL.md` directly or use the client's reported complete path. Resolve any root alias using the current session's mapping. A failed guessed path alone does not mean the skill is missing; avoid creating duplicate personal and project installations.
 
 ## Validation scope
 

@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.1.1 — 2026-12-25
+
+- Keep all 34 discovery descriptions complete within short client previews.
+- Make async audio identifiers, polling states and expiry handling explicit.
+- Clarify executable chat examples and avoid unnecessary paid tool continuations.
+- Explain how to locate project and plugin skill paths before reinstalling.
+
 ## 0.1.0 — 2026-12-25
 
 - Expand API references, model routing, budgeting and deliverable workflows while keeping every skill independently installable.
