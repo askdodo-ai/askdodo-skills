@@ -43,7 +43,9 @@ curl --fail-with-body -sS https://gateway.askdodo.com/api/v1/video/quote \
   --data '{"model":"gemini-omni-flash-1-2","resolution":"4k","duration":3,"input":"text"}'
 ```
 
-Use returned `quote` as USD. This three-second 4K example is a separate configuration from the ten-second 720p manifest. For reference video, verify the exact surcharge and per-clip duration rounding; the free tier quote alone may exclude it. Keep reference URLs private, and never submit private assets just to obtain a family-level price.
+Use returned `quote` as USD. Quote accepts `model`, `resolution`, `duration`, optional `input` (`text`, `image`, `video`) and documented applicable reference/advanced fields; omit `prompt`, `image_url`, `video_url`, `aspect_ratio`, `audio` and `audio_url`. Keep applicable `seed`, `negative_prompt`, `prompt_extend` and `audio_setting` identical to the planned queue because they can change channel selection and price. `audio_setting` is distinct from the queue's `audio` toggle; validate aspect/audio separately. The `input` selector is quote-only and must not be copied into a paid queue body.
+
+This three-second 4K example is a separate configuration from the ten-second 720p manifest. For v2v/lip sync quote measured input-video seconds, including fractions; queue uses `video_url` without `duration`. For reference video, verify the exact surcharge and per-clip duration rounding; the free tier quote alone may exclude it. Keep reference URLs private, and never submit private assets just to obtain a family-level price.
 
 If MCP is connected, discover the actual catalog/quote tools and use only verified read-only operations. Do not call a queue or generation tool from this budgeting skill. If no suitable tool exists, use the public catalog and free REST quote above. A missing key does not block public catalog arithmetic; explain when a complete authenticated quote is still needed. Never request a key in chat, change account limits or buy Credits.
 

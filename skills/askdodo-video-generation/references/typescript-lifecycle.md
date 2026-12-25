@@ -48,6 +48,8 @@ The actual output normally includes `video_url`, `download_url` and `expires_at`
 
 These are body patterns, not model IDs to guess. Select an exact current row and inspect that row's input limits first. `/video/queue` is paid; `/video/quote` is free and has its own schema. In a quote use `duration` for measured input-video length for v2v/lip-sync; in a queue body with `video_url`, omit `duration` because the input determines it.
 
+Build quote with `model`, `resolution`, `duration`, optional `input` (`text`, `image`, `video`) and documented applicable reference/advanced fields. Omit `prompt`, `image_url`, `video_url`, `aspect_ratio`, `audio` and `audio_url`. Keep applicable `seed`, `negative_prompt`, `prompt_extend` and `audio_setting` identical to queue because they can change channel selection and price. `audio_setting` is not the queue's `audio` toggle. The `input` selector is quote-only: queue uses the actual source fields below. Validate queue aspect/audio against the selected row separately.
+
 | Operation | Queue fields beyond exact `model`/`resolution` |
 | --- | --- |
 | i2v | `prompt`, `image_url`, supported `duration`, optionally `end_image_url` only where listed |

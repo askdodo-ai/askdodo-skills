@@ -53,7 +53,9 @@ curl --fail-with-body -sS \
 JSON
 ```
 
-**Quote responses are in USD, not Credits.** Inspect the actual response rather than assuming a property name. For other operations, obtain the quote schema and input selector from the published model example; do not invent reference or audio quote fields. The selected queue configuration must match the quote. The price locks at job creation, so a quote is still an estimate.
+**The response `quote` is in USD, not Credits.** Build a separate quote body: `model`, `resolution`, `duration`, optional `input` (`text`, `image`, or `video`), and only documented applicable reference/advanced fields. Omit `prompt`, `image_url`, `video_url`, `aspect_ratio`, `audio` and `audio_url`; these queue fields are not accepted by quote. For v2v/lip sync, quote `duration` is the measured input-video length, including fractional seconds.
+
+Keep applicable `seed`, `negative_prompt`, `prompt_extend` and `audio_setting` identical between quote and queue: they can select a different eligible channel and price. `audio_setting` is a model-specific control, distinct from the queue's `audio` toggle. Do not copy the quote-only `input` selector into queue; use actual source fields there, and omit queue `duration` when `video_url` determines it. Validate queue aspect/audio against the row separately. The price locks at job creation, so a quote is still an estimate.
 
 ## Submit only an authorized paid job
 

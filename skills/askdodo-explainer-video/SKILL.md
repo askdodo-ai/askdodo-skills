@@ -50,9 +50,11 @@ Read the [video catalog](https://gateway.askdodo.com/v1/api-models?type=video), 
 | Stage | Contract |
 | --- | --- |
 | Free quote | `POST /video/quote`: exact `model`, `resolution`, `duration`, input selector (`text`, `image`, or `video`) plus documented relevant reference/advanced fields. Response `quote` is USD; it is not a price lock. Never blindly copy an entire queue body into a quote |
-| Paid submission | After authorization, JSON `POST /video/queue`: `model`, `prompt` when required, `resolution`, supported duration/controls and selected input fields. Save returned `model`, `queue_id` |
+| Paid submission | After authorization, JSON `POST /video/queue`: `model`, `prompt` when required, `resolution`, supported duration/controls and actual source fields, without the quote-only `input` selector. Save returned `model`, `queue_id` |
 | Existing job | `POST /video/retrieve` with returned `model`, `queue_id`. HTTP 200 `PROCESSING` is pending; honor `Retry-After` (normally 5s). `COMPLETED` has actual `video_url`, `download_url`, `expires_at` |
 | Delivery | Download actual output under host rules before expiry; do not send API authorization to media hosts. Stop at terminal result or agreed deadline. Generation may take up to one hour; queries last about seven days. `/video/complete` is optional, not cancellation |
+
+Quote omits `prompt`, `image_url`, `video_url`, `aspect_ratio`, `audio` and `audio_url`. Keep applicable `seed`, `negative_prompt`, `prompt_extend` and `audio_setting` the same as queue because they can affect channel selection and price; `audio_setting` differs from the queue's `audio` toggle. For v2v/lip sync, quote measured input-video seconds, but omit queue `duration` when using `video_url`. Validate aspect/audio separately against the row.
 
 Validate input file count, bytes, duration, codec, dimensions, role order and base64 body expansion. Gateway media URL fields require HTTPS:443, public hosts, no credentials, final 200 without compression and at most three redirects. Upstream reference URLs follow their own fetch rules. Do not make private assets public. Seedance IDs containing `seedance-2` reject realistic human faces in image/video inputs. Quote reference charges explicitly; Wan 3.0 reference-video quote tiers exclude the extra per-second input fee.
 
