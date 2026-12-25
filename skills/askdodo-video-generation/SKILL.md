@@ -1,6 +1,6 @@
 ---
 name: askdodo-video-generation
-description: Create or transform video through the Askdodo API using supported text, image, video, or reference operations. Use for Askdodo video model selection, exact duration pricing, free quotes, queue submission, and asynchronous retrieval.
+description: Integrate Askdodo video generation with input checks, quotes, queueing and result retrieval.
 ---
 
 # Askdodo video generation

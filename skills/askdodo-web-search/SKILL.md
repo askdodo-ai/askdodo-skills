@@ -1,6 +1,6 @@
 ---
 name: askdodo-web-search
-description: Integrate Askdodo gateway web search and page fetch through Responses or Messages, checking converted text routes, tool capability, confidential-model restrictions and retrieval evidence.
+description: Integrate Askdodo web search and page fetch through Responses or Anthropic Messages.
 ---
 
 # Add Gateway web search and page fetch

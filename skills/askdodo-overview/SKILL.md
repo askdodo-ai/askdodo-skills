@@ -1,6 +1,6 @@
 ---
 name: askdodo-overview
-description: Explain how to connect to Askdodo APIs, discover endpoints, and plan a first integration when the user has not chosen a specific workflow.
+description: Plan a first Askdodo API integration with endpoint discovery and workflow selection.
 ---
 
 # Askdodo API orientation

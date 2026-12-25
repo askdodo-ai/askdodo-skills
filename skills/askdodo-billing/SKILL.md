@@ -1,6 +1,6 @@
 ---
 name: askdodo-billing
-description: Explain Askdodo Credits, token and media estimates, reservations, settlement, refunds and key spend limits using public billing rules and account Usage.
+description: Explain Askdodo Credits, reservations, settlement, refunds and account spending limits.
 ---
 
 # Reconcile Askdodo API costs

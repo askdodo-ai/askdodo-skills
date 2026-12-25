@@ -1,6 +1,6 @@
 ---
 name: askdodo-models
-description: Discover Askdodo model IDs, detailed public capabilities and exact media configurations; inspect catalog revisions without spending Credits.
+description: Inspect the Askdodo public model catalog for exact IDs, capabilities and configurations.
 ---
 
 # Inspect the Askdodo catalog

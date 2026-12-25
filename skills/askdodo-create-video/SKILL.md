@@ -1,6 +1,6 @@
 ---
 name: askdodo-create-video
-description: Deliver Askdodo video clips or assembled sequences from a brief, with shot planning, exact quotes, recoverable jobs, and media quality review.
+description: Deliver Askdodo video projects with shot planning, budgeted generation and local assembly.
 ---
 
 # Askdodo create video

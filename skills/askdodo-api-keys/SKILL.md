@@ -1,6 +1,6 @@
 ---
 name: askdodo-api-keys
-description: Create, rotate, expire and limit Askdodo API keys through the public account UI; diagnose key spend limits without inventing a key-management API.
+description: Manage Askdodo API keys, rotation, expiry and spending limits through the account UI.
 ---
 
 # Manage Askdodo API keys

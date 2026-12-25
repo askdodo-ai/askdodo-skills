@@ -1,6 +1,6 @@
 ---
 name: askdodo-explainer-video
-description: Produce an Askdodo product explainer with a factual script, shot-by-shot budget, narration, captions, recoverable generation, and local MP4 assembly.
+description: Deliver an Askdodo explainer video with script, shot budget, narration, captions and assembly.
 ---
 
 # Askdodo explainer video

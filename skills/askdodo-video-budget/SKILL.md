@@ -1,6 +1,6 @@
 ---
 name: askdodo-video-budget
-description: Plan a complete Askdodo video project budget across shots, references, narration and explicit retries, with sourced USD totals and unknown-price blocking.
+description: Budget a complete Askdodo video project across shots, references, narration and retries.
 ---
 
 # Askdodo video budget

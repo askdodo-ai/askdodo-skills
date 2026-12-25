@@ -1,6 +1,6 @@
 ---
 name: askdodo-image-editing
-description: Edit user-supplied images through the Askdodo API, including reference validation, model-specific input roles and limits, price estimation, and asynchronous edit retrieval. Use for Askdodo image-to-image work rather than text-only image creation.
+description: Integrate Askdodo image editing with input validation, model pricing and async retrieval.
 ---
 
 # Askdodo image editing

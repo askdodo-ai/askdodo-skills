@@ -1,6 +1,6 @@
 ---
 name: askdodo-chat
-description: Build or adapt Askdodo text chat requests, streaming responses, function tools, and supported message inputs using an existing HTTP or OpenAI-compatible client.
+description: Build Askdodo Chat Completions clients with streaming, function tools and message inputs.
 ---
 
 # Askdodo chat

@@ -1,6 +1,6 @@
 ---
 name: askdodo-video-cost
-description: Estimate exact published Askdodo text-to-video duration tiers from the live public video catalog, or identify configurations requiring a quote. Use for model, resolution, audio, aspect ratio and clip-count budgets without generation.
+description: Estimate exact Askdodo video duration tiers or identify configurations needing a quote.
 ---
 
 Collect the exact model ID, operation, input kind, resolution, duration, aspect ratio, audio setting, number of clips and reference inputs. This helper covers only `t2v` + `text`, no-reference jobs with explicitly published default aspect/audio settings. Use the full quote workflow for other operations or inputs.

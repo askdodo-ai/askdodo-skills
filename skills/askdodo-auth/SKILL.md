@@ -1,6 +1,6 @@
 ---
 name: askdodo-auth
-description: Configure Askdodo API authentication, server environment variables, SDK base URLs and safe credential diagnostics. Use for first connection or 401/403 errors.
+description: Configure Askdodo API authentication and server credentials, and diagnose access errors.
 ---
 
 # Authenticate to Askdodo

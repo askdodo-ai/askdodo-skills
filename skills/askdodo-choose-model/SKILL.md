@@ -1,6 +1,6 @@
 ---
 name: askdodo-choose-model
-description: Choose current Askdodo text, image, video or audio API routes by operation, inputs, capabilities, privacy and budget. Use when selecting exact compatible model IDs before integration.
+description: Choose Askdodo models by task, operation, input needs, capabilities, privacy and budget.
 ---
 
 Choose an exact Developer API route from the current public catalog, distinguishing native upstream protocol from the user's required client API surface. Do not infer support from a model family, ID suffix, or a workspace model list.

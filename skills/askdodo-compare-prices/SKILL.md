@@ -1,6 +1,6 @@
 ---
 name: askdodo-compare-prices
-description: Estimate and compare Askdodo text, image, video and audio API workload costs using exact model IDs and matching published units. Use for API budgets, route comparisons or provider cost comparisons.
+description: Compare Askdodo API workload costs using exact model configurations and billing units.
 ---
 
 Use a concrete workload: exact model IDs, uncached input tokens, billed output tokens per request, request count, and protocol. Billed output should include reasoning tokens when applicable. Keep different hosting, privacy and capability routes distinct when comparing.

@@ -1,6 +1,6 @@
 ---
 name: askdodo-audio-transcription
-description: Transcribe authorized audio through Askdodo, including multipart upload, model-specific timestamps or diarization, async polling, and subtitle quality checks.
+description: Integrate Askdodo transcription with uploads, timestamps, async jobs and subtitle export.
 ---
 
 # Askdodo audio transcription

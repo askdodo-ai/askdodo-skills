@@ -1,6 +1,6 @@
 ---
 name: askdodo-image-generation
-description: Generate new images from text through the Askdodo API, including current model discovery, per-image cost estimates, submission, and asynchronous result retrieval. Use when the user chooses Askdodo for image creation; use image editing for supplied source images.
+description: Integrate Askdodo text-to-image requests with model selection, pricing and async retrieval.
 ---
 
 # Askdodo image generation

@@ -1,6 +1,6 @@
 ---
 name: askdodo-embeddings
-description: Build Askdodo text or multimodal embedding requests, batch document indexing and vector retrieval with exact dimensions, input limits and token pricing.
+description: Integrate Askdodo text and multimodal embeddings for batch indexing and vector retrieval.
 ---
 
 # Embed documents and queries

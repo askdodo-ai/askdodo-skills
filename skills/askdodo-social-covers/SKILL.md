@@ -1,6 +1,6 @@
 ---
 name: askdodo-social-covers
-description: Produce platform cover and thumbnail variants with Askdodo, including truthful visual hooks, readable copy, safe crops, and final exports.
+description: Deliver Askdodo social covers with platform sizes, readable copy and truthful visuals.
 ---
 
 # Askdodo social covers

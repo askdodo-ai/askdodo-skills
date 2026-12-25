@@ -1,6 +1,6 @@
 ---
 name: askdodo-create-audio
-description: Deliver Askdodo narration or supported audio outputs from a brief, with script approval, model-specific billing, listening review, and exports.
+description: Deliver an Askdodo audio project from a brief, with script, timing, review and exports.
 ---
 
 # Askdodo create audio

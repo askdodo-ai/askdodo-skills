@@ -1,6 +1,6 @@
 ---
 name: askdodo-audio-generation
-description: Handle Askdodo asynchronous audio generation with verified model contracts, original-versus-requested duration billing, content downloads, and expiry recovery.
+description: Manage Askdodo async audio jobs, including long TTS, polling, downloads and expiry.
 ---
 
 # Askdodo audio generation

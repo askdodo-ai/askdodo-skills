@@ -1,6 +1,6 @@
 ---
 name: askdodo-create-image
-description: Deliver finished images with Askdodo from a brief or supplied references, including bounded iteration, cost estimates, review, and export.
+description: Deliver finished Askdodo images from a brief, with budgeted revisions, review and export.
 ---
 
 # Askdodo create image

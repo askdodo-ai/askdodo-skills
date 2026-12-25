@@ -1,6 +1,6 @@
 ---
 name: askdodo-troubleshooting
-description: Diagnose failed or uncertain Askdodo API requests, streaming errors, asynchronous jobs, authentication, limits, and billing without blindly repeating paid submissions.
+description: Diagnose Askdodo API errors, uncertain submissions, async recovery and billing failures.
 ---
 
 # Troubleshoot Askdodo API requests

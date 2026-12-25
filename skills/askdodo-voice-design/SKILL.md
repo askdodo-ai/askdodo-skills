@@ -1,6 +1,6 @@
 ---
 name: askdodo-voice-design
-description: Assess Askdodo custom-voice and voice-design availability, published per-voice cost, consent requirements, and documented design requests and remaining lifecycle limits.
+description: Assess Askdodo voice-design contracts, custom-voice support, consent and per-voice costs.
 ---
 
 # Askdodo voice design

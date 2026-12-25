@@ -1,6 +1,6 @@
 ---
 name: askdodo-mcp
-description: Connect an explicitly requested Askdodo remote MCP server through OAuth, discover its available tools, and plan authorized account or generation operations. Use for MCP setup or tool-backed Askdodo workflows; public model and price discovery can use HTTPS without connecting an account.
+description: Connect Askdodo MCP through OAuth and discover tools for authorized account and media tasks.
 ---
 
 # Askdodo MCP

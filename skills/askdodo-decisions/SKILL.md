@@ -1,6 +1,6 @@
 ---
 name: askdodo-decisions
-description: Integrate Askdodo System One typed decisions for classification, probabilities and scores using state and named questions rather than Chat messages.
+description: Integrate Askdodo System One typed decisions for classification, probabilities and scores.
 ---
 
 # Make typed decisions with System One

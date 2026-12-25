@@ -1,6 +1,6 @@
 ---
 name: askdodo-audio-speech
-description: Use Askdodo text-to-speech for narration with exact voice/format selection, Unicode billing, long-text planning, and binary output verification.
+description: Integrate Askdodo text-to-speech with voice selection, formats and character billing.
 ---
 
 # Askdodo audio speech

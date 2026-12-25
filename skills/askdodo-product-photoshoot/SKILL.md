@@ -1,6 +1,6 @@
 ---
 name: askdodo-product-photoshoot
-description: Create an Askdodo product image set from authorized product photographs, preserving identity across backgrounds, details, and channel exports.
+description: Deliver an Askdodo product photo set while preserving product identity across variants.
 ---
 
 # Askdodo product photoshoot

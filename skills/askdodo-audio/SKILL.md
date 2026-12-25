@@ -1,6 +1,6 @@
 ---
 name: askdodo-audio
-description: Use the Askdodo audio API for text-to-speech, speech transcription, and supported asynchronous audio workflows, with model-specific voices, limits, billing estimates, and job recovery. Use when the user chooses Askdodo audio; discover the exact generation contract before sound or music submission.
+description: Integrate Askdodo audio APIs with capability checks, cost estimates and job recovery.
 ---
 
 # Askdodo audio

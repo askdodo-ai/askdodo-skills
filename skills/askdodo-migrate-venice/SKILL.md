@@ -1,6 +1,6 @@
 ---
 name: askdodo-migrate-venice
-description: Migrate a Venice API integration to Askdodo, checking Venice-specific chat options, exact model operations, asynchronous media responses, and retention differences.
+description: Migrate Venice integrations to Askdodo with model, media lifecycle and retention checks.
 ---
 
 # Migrate Venice to Askdodo

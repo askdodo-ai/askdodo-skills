@@ -1,6 +1,6 @@
 ---
 name: askdodo-privacy
-description: Explain Askdodo Anonymous, Private, TEE and E2EE boundaries and inspect exact Developer API text route privacy fields. Use for route privacy screening without treating catalog claims as request verification.
+description: Inspect Askdodo route privacy fields and explain Anonymous, Private, TEE and E2EE limits.
 ---
 
 Identify the API surface and exact operation before interpreting privacy fields. For Developer API text routes, run from this skill directory:

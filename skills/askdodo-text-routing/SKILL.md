@@ -1,6 +1,6 @@
 ---
 name: askdodo-text-routing
-description: Filter and rank current Askdodo text routes by protocol, capabilities, privacy, context and workload cost; produce a structured capability matrix and explicit rejection reasons without inference.
+description: Rank Askdodo text routes by capabilities, privacy and workload cost without inference.
 ---
 
 # Route a concrete text workload

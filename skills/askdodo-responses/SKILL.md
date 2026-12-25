@@ -1,6 +1,6 @@
 ---
 name: askdodo-responses
-description: Integrate Askdodo Responses text, streaming, function tools and gateway web search through converted text routes, or the distinct native Seed Translation contract.
+description: Build Askdodo Responses clients with streaming, tools, search and native translation.
 ---
 
 # Askdodo Responses

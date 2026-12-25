@@ -1,6 +1,6 @@
 ---
 name: askdodo-migrate-openrouter
-description: Migrate an existing OpenRouter API integration to Askdodo while mapping exact model IDs, removing provider-specific options, and preserving deliberate rollback.
+description: Migrate OpenRouter integrations to Askdodo with model mapping and deliberate rollback.
 ---
 
 # Migrate OpenRouter to Askdodo
