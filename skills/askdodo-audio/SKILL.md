@@ -96,3 +96,21 @@ After completion, download `GET /api/v1/audio/generations/{id}/content` with the
 - For uncertain async generation/transcription submissions, query saved IDs or check Usage first. Identical content/file and parameters with the same key within 10 minutes are deduplicated; failed/refunding/refunded tasks are excluded, so restarting them creates a new paid request. This rule does not apply to synchronous audio.
 
 Deliver actual playable audio or the transcript in the requested format, with exact model/voice/settings and estimated versus observed usage. Confirm binary outputs are valid media rather than an error response. Keep private recordings, transcripts, job IDs and signed links out of public logs and repository artifacts.
+
+## Tool discovery and navigation
+
+If Askdodo MCP is connected, inspect the runtime tool list and schemas; use only a tool that actually supports the selected operation. Do not guess tool names or assume a free catalog call authorizes generation. The REST examples above remain the fallback.
+
+`askdodo-audio-speech` for narration, `askdodo-audio-transcription` for captions, `askdodo-audio-generation` for async tasks, `askdodo-voice-design` for verified contract limits, and `askdodo-create-audio` for creative delivery. Navigate by installed skill name; no sibling installation is required.
+
+## Read-only cost helper
+
+Use [scripts/audio_cost.py](scripts/audio_cost.py) with Python standard library, no key. Examples: `python3 scripts/audio_cost.py --model chatterbox-hd --characters 1000`; `python3 scripts/audio_cost.py --model whisper-large-v3-p --seconds 60 --async`; `python3 scripts/audio_cost.py --model seed-audio-1-5 --seconds 60`. `--text-file narration.txt` counts UTF-8 text locally without uploading. Every invocation estimates one request, applies the exact unit/step/minimum/rounding, and rejects mismatched or out-of-limit inputs. Seed seconds mean original output, not requested duration; the maximum reservation is separate. `--generation` supports fixed per-generation pricing without promising duration; `--voices 1` only estimates published voice-design cost and does not establish an executable contract. Exit 2 means no supported estimate.
+
+## Documented async TTS body
+
+For async TTS, send the same speech JSON body to `POST /api/v1/audio/generations` for rows with `async_generation: true`, using MP3 or WAV when supported. For example: `{"model":"chatterbox-hd","input":"An original narration.","voice":"Aurora","response_format":"wav"}`. Save `id`; query `/audio/generations/{id}` until `completed`, then download `/audio/generations/{id}/content` with the same key. `queued`/`in_progress` are pending and `failed` is terminal even on HTTP 200. Review current controls/limits and authorization first. This established TTS shape must not be reused for Seed or music payloads.
+
+## Implementation reference
+
+Read [references/async-python.md](references/async-python.md) when you need bounded standard-library polling and authenticated content download. Examples are not evidence of paid end-to-end execution or permission to spend.

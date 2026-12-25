@@ -101,3 +101,13 @@ Stop at completion, terminal error, expiry or the agreed waiting deadline. A vid
 - `429`/`503` with `Retry-After`: retry after the interval within a bounded budget unless `x-should-retry: false` says stop.
 - A terminal query error with `error.job_id` and `x-should-retry: false` means stop; refunds may still be processing.
 - Timeout/disconnect does not prove rejection. Query the saved identity or check Usage first. With no recoverable ID, the documented recovery for an approved request is the same content and key within 10 minutes, which deduplicates. Do not change the prompt as a retry mechanism. Refunding/refunded jobs are excluded and resubmission creates a new charge.
+
+## Tool discovery and navigation
+
+If Askdodo MCP is connected, inspect the runtime tool list and schemas; use only a tool that actually supports the selected operation. Do not guess tool names or assume a free catalog call authorizes generation. The REST examples above remain the fallback.
+
+`askdodo-create-video` for assembly, `askdodo-video-budget` for project totals, `askdodo-video-cost` for exact text-only estimates, and `askdodo-explainer-video` for narration-led production. Navigate by installed skill name; no sibling installation is required.
+
+## Implementation reference
+
+Read [references/typescript-lifecycle.md](references/typescript-lifecycle.md) when you need bounded TypeScript polling/download and operation-specific multi-asset request construction. Examples are not evidence of paid end-to-end execution or permission to spend.

@@ -18,3 +18,9 @@ Never extrapolate, interpolate or assume 10 seconds costs twice 5 seconds. Do no
 For a quote-required combination, follow the current [video pricing and model details](https://askdodo.com/askdodo-api/models/video/) and official API guide with every requested parameter. Keep references, editing and other extra services explicit. A quote or catalog estimate does not lock the future job price. This helper never submits a quote or generation request.
 
 Return exact configurations, independent tier prices, USD/Credits, source and fetch time, plus every unpriced reason. Each priced row includes `credits_total` for the same clip count as `usd_total`, and `source_conditions` records the matched catalog operation, input kind, resolution, duration, default aspect/audio, no-reference condition and billing unit/price. These are taken from the one fetched catalog, with no extra model-detail request. Sources: [live video catalog](https://gateway.askdodo.com/v1/api-models?type=video), [pricing assumptions](https://askdodo.com/askdodo-api/pricing/).
+
+## Tool discovery and navigation
+
+If Askdodo MCP is connected, inspect the runtime tool list and schemas; use only a tool that actually supports the selected operation. Do not guess tool names or assume a free catalog call authorizes generation. The REST examples above remain the fallback.
+
+`askdodo-video-budget` for complete project totals, `askdodo-video-generation` for exact quotes and execution, and `askdodo-compare-prices` for cross-route comparisons. Navigate by installed skill name; no sibling installation is required.

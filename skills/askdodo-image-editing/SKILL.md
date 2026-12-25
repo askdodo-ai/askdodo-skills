@@ -69,3 +69,19 @@ Inspect the actual result against the edit and preservation requirements. Delive
 - Respect `Retry-After` on `429`/`503`, but `x-should-retry: false` overrides retries. Stop after a bounded retry budget and report the actual state.
 - `error.job_id` with `x-should-retry: false` is a failed/refunding job; stop. Refunds are asynchronous.
 - On timeout or disconnect, query the saved ID or inspect Usage first. If an approved submission has no ID, identical content with the same key within 10 minutes uses documented deduplication. Do not alter prompt/files while recovering. Refunded or refunding jobs are excluded; resubmitting creates a new charge.
+
+## Tool discovery and navigation
+
+If Askdodo MCP is connected, inspect the runtime tool list and schemas; use only a tool that actually supports the selected operation. Do not guess tool names or assume a free catalog call authorizes generation. The REST examples above remain the fallback.
+
+`askdodo-image-generation` for text-only work, `askdodo-create-image` for iterative delivery, `askdodo-product-photoshoot` for fidelity review, and `askdodo-privacy` for source handling. Navigate by installed skill name; no sibling installation is required.
+
+## Multi-image and mask requests
+
+The Askdodo image API contract; consult the [overview](https://askdodo.com/askdodo-api/overview/) and current model page documents JSON `image` as one base64/data URL or an ordered array; multipart uses repeated `image` or `image[]` file parts. Do not mix multipart files with JSON inputs. Image-role order still comes from the exact row. A two-reference request is constructed as `-F 'image=@product.png' -F 'image=@background.png'` only when that row accepts two inputs and those roles.
+
+A documented inpainting `mask` is a PNG with alpha and exactly the first image's dimensions; pixels with alpha below 128 are redrawn. It is not counted against maximum input-image count but is billed as one extra input image. This is limited to the explicitly documented GPT Image edit models and medium-or-higher tiers; recheck the current public contract and exact catalog before sending. The read-only image helper intentionally excludes masks; add the separately published mask surcharge explicitly instead of disguising the mask as a regular image count. Unsupported mask combinations reject before charging. A mask does not imply editable strength or arbitrary region controls.
+
+## Implementation reference
+
+Read [references/typescript-edit.md](references/typescript-edit.md) when you need a multipart TypeScript edit example with ordered multi-image handling. Examples are not evidence of paid end-to-end execution or permission to spend.

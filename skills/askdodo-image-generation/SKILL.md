@@ -74,3 +74,17 @@ Stop polling at success, terminal failure, expiry, or the task's agreed waiting 
 - `429`/`503` with `Retry-After`: wait and retry only when `x-should-retry` is not `false`, within a bounded retry budget.
 - `error.job_id` with `x-should-retry: false`: stop; the failed job is refunded or refunding. Refunds can settle asynchronously.
 - An interrupted submission may already exist. Query its ID or inspect Usage first. For an approved image request with no recoverable ID, the documented recovery is the identical payload with the same key within 10 minutes; deduplication returns the existing job or creates one once. Do not change the prompt during recovery. Failed/refunding/refunded jobs are excluded, so resubmitting them creates a new paid job and requires authorization for that new attempt.
+
+## Tool discovery and navigation
+
+If Askdodo MCP is connected, inspect the runtime tool list and schemas; use only a tool that actually supports the selected operation. Do not guess tool names or assume a free catalog call authorizes generation. The REST examples above remain the fallback.
+
+`askdodo-create-image` for creative delivery, `askdodo-image-editing` for source preservation, `askdodo-product-photoshoot` for product sets, and `askdodo-social-covers` for platform assets. Navigate by installed skill name; no sibling installation is required.
+
+## Read-only cost helper
+
+Use [scripts/image_cost.py](scripts/image_cost.py) with Python 3 standard library, no key: `python3 scripts/image_cost.py --model chroma-u-p --capability t2i --size 1K --jobs 3`. Edits require exact `--inputs`; it validates published count bounds and adds charges above the row's included `input_image_count`. Only one-output per-image rows and default controls are supported. No file is uploaded, and the helper does not validate actual file dimensions or authorize generation. Unsupported/ambiguous configurations exit 2 without a guessed total.
+
+## Implementation reference
+
+Read [references/python-lifecycle.md](references/python-lifecycle.md) when you need a bounded standard-library submission/poll/download example. Examples are not evidence of paid end-to-end execution or permission to spend.
