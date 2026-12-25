@@ -1,6 +1,6 @@
 ---
 name: askdodo-audio-speech
-description: Integrate Askdodo text-to-speech with voice selection, formats and character billing.
+description: Use Askdodo TTS for speech, voice and format selection, or per-segment cost and rounding.
 ---
 
 # Askdodo audio speech
