@@ -15,7 +15,7 @@ Use the user's existing HTTP client; keep the key in its server-side secret stor
 | Direct HTTP | Full operation URL | `Authorization: Bearer <key>` or `x-api-key: <key>` |
 | Anthropic-compatible SDK | `https://gateway.askdodo.com/anthropic` | Same Askdodo key; Messages is `/anthropic/v1/messages` |
 
-Do not add `/api/v1` twice, use a Venice/OpenRouter key, or assume an OpenAI-compatible protocol works for every model. Public `GET /api/v1/models?type=all` and `GET /v1/api-models?type=text` require no key and do not validate one.
+Do not add `/api/v1` twice or use a Venice/OpenRouter key. Catalog protocols are native declarations: ordinary Chat-capable models can also use Responses and Messages via Gateway conversion. Authentication works across these surfaces, but model capabilities and each endpoint's supported subset still apply; the native translation route is distinct. Public `GET /api/v1/models?type=all` and `GET /v1/api-models?type=text` require no key and do not validate one.
 
 The user sets `ASKDODO_API_KEY` securely outside source code. Check presence without displaying it:
 

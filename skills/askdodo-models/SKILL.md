@@ -17,9 +17,12 @@ The SDK-compatible `/api/v1/models` returns a `data` array. The rich `/v1/api-mo
 
 ## Interpret each schema, not just the ID
 
+For text, **native protocol** and **client API surface** are separate dimensions. A `chat_completions` route also works through Gateway-converted Responses and Messages. A native Messages route need not use the same internal path as converted Messages, and web tools are Gateway executed. The native Responses-only translation route retains its own restricted contract; do not apply its no-tools/no-streaming constraints to ordinary converted text. Check the endpoint subset as well as model tools/vision/privacy/limits. A native-protocol filter returning no matches does not establish that a converted API is unavailable.
+
+
 | Category | Capability/limit fields | Price fields and grouping |
 | --- | --- | --- |
-| Text | `dodo.protocols`, `context_window`, `max_output_tokens`, `tools`, `vision`, `structured_output`, `thinking_levels` | `dodo.price`; preserve revision, price version and effective date |
+| Text | native `dodo.protocols`, `context_window`, `max_output_tokens`, `tools`, `vision`, `structured_output`, `thinking_levels` | `dodo.price`; preserve revision, price version and effective date |
 | Image | `capability`, `input_kind`, `input_limits`, `size`, input/output counts, `parameters` | Exact ID + operation + size + inputs; `pricing` and extra-input fees |
 | Video | `capability`, `input_kind`, `input_limits`, resolution, durations and parameters | Exact configuration + `durations[]`; do not multiply or interpolate tiers |
 | Audio | `capability`, formats/voices/controls, input limits | `pricing.billing`, `unit`, `billing_rule`; characters and seconds differ |

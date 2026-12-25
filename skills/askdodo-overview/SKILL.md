@@ -22,7 +22,7 @@ curl --fail-with-body -sS 'https://gateway.askdodo.com/v1/api-models?type=all'
 
 The SDK model list is for discovery; the richer catalog includes capabilities and prices. Select an exact `data[].id` and inspect its operation and protocol. Omitted `type` returns text models. Record the retrieval date; a failed lookup leaves availability unverified. Discovery does not validate credentials, account access, balance or output quality.
 
-Use the OpenAI-compatible base `https://gateway.askdodo.com/api/v1`; append an operation such as `/chat/completions` or `/responses` once. The Anthropic base is `https://gateway.askdodo.com/anthropic`, with Messages at `/anthropic/v1/messages`. Do not append `/api/v1` twice or assume every text model supports every protocol.
+Use the OpenAI-compatible base `https://gateway.askdodo.com/api/v1`; append an operation such as `/chat/completions` or `/responses` once. The Anthropic base is `https://gateway.askdodo.com/anthropic`, with Messages at `/anthropic/v1/messages`. Do not append `/api/v1` twice. `dodo.protocols` lists native upstream protocols: ordinary Chat-capable text models also work through Responses and Messages via Gateway conversion. Check the client-facing API subset and model capability separately; translation has its own native Responses contract.
 
 For images use `/images/generations` or `/images/edits`; video uses `/video/queue` and `/video/retrieve`. Audio, embeddings and decisions have separate payloads: consult the operation guide rather than converting Chat messages mechanically.
 
@@ -34,15 +34,15 @@ State which steps are public reads and which can spend Credits. Review current m
 
 ## Endpoint and workflow map
 
-OpenAI-compatible operation paths below are relative to `https://gateway.askdodo.com/api/v1`. Protocol compatibility is model-specific: at the 2026-12-25 catalog check, only `seed-translation-u` advertised Responses, and it did not advertise tools. Generic Responses endpoint documentation does not establish general agent or Codex backend support. Installing a skill and replacing a coding tool's inference backend are separate actions.
+OpenAI-compatible operation paths below are relative to `https://gateway.askdodo.com/api/v1`. The catalog's `dodo.protocols` describes **native** protocols, not the complete Gateway compatibility surface. Ordinary Chat-capable text models can use `/responses` and Messages through conversion, including supported tool/SSE workflows. `seed-translation-u` is the separate native translation-only Responses route. Conversion supports a documented subset, not every OpenAI/Anthropic feature. Installing a skill and replacing a coding tool's inference backend remain separate actions.
 
 | Intent | Endpoint | Skill by name |
 | --- | --- | --- |
 | Authentication and key lifecycle | Headers; signed-in `/askdodo-api/keys/` UI | [**askdodo-auth**](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-auth), [**askdodo-api-keys**](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-api-keys) |
 | Discovery / shortlist / ranking | Public `/models`; rich `/v1/api-models` at host root | [**askdodo-models**](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-models), [**askdodo-choose-model**](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-choose-model), [**askdodo-text-routing**](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-text-routing) |
 | Chat, function tools, SSE | `POST /chat/completions` | [**askdodo-chat**](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-chat) |
-| Constrained translation | `POST /responses`, only a verified matching route | [**askdodo-responses**](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-responses) |
-| Web search / page fetch | `POST https://gateway.askdodo.com/anthropic/v1/messages` | [**askdodo-web-search**](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-web-search) |
+| Text, tools, streaming / separate native translation | `POST /responses`; ordinary text converts, translation uses its own contract | [**askdodo-responses**](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-responses) |
+| Web search / page fetch | `POST /responses` with `web_search`, or Messages web tools | [**askdodo-web-search**](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-web-search) |
 | Retrieval vectors | `POST /embeddings`, `/embeddings/multimodal` | [**askdodo-embeddings**](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-embeddings) |
 | Typed classification | `POST /systemone` | [**askdodo-decisions**](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-decisions) |
 | Image generation / editing | `POST /images/generations`, `/images/edits`; `GET /images/{job_id}` | [**askdodo-image-generation**](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-image-generation), [**askdodo-image-editing**](https://github.com/fabledodo/askdodo-skills/tree/main/skills/askdodo-image-editing) |
