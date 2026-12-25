@@ -1,6 +1,6 @@
 ---
 name: askdodo-social-covers
-description: Deliver Askdodo social covers with platform sizes, readable copy and truthful visuals.
+description: Deliver Askdodo social covers and thumbnails with readable text and platform-safe crops.
 ---
 
 # Askdodo social covers
